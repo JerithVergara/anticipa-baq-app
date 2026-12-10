@@ -1,0 +1,10 @@
+{
+  "name": "anticipa-baq",
+  "private": true,
+  "description": "Anticipa BAQ: prevención del riesgo con IA de QVAC (Tether Caribe Hack 2026)",
+  "engines": { "node": ">=22.21" },
+  "scripts": {
+    "build": "cd anticipa-baq && npm install && npm run build && cd ../qvac && npm install",
+    "start": "cd qvac && npm run puente"
+  }
+}

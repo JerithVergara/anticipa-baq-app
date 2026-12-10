@@ -1,0 +1,20 @@
+services:
+  - type: web
+    name: anticipa-baq
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    envVars:
+      - key: QVAC_TOKEN
+        sync: false            # se escribe a mano en Render (secreto)
+      - key: QVAC_SERVIDOR
+        value: https://64.226.114.64
+      - key: QVAC_MODO
+        value: servidor
+      - key: WHISPER_MODELO
+        value: WHISPER_TINY    # el servidor gratis tiene poca memoria
+      - key: FUNCIONARIOS
+        sync: false            # ej. funcionario:anticipa2026:Funcionario de prevención
+      - key: NODE_VERSION
+        value: 22.21.0
