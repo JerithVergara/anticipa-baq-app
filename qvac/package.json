@@ -1,0 +1,11 @@
+{
+  "name": "anticipa-qvac",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "puente": "node --disable-warning=ExperimentalWarning puente.js"
+  },
+  "dependencies": {
+    "@qvac/sdk": "^0.26.0"
+  }
+}

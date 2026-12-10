@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anticipa · Gemelo digital del riesgo</title>
+  <link href="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="css/styles.css" rel="stylesheet">
+  <style>
+  #hoja {
+    display: none !important;
+  }
+</style>
+</head>
+<body>
+  <div id="mapa"></div>
+  <div class="velo"></div>
+
+  <!-- Barra superior -->
+  <header class="top">
+    <div class="fila">
+      <div class="marca"><span class="logo">A</span>Anticipa <small>Barranquilla</small></div>
+      <div class="sello" title="Gemelo digital del riesgo">◆</div>
+      <button class="avatar" id="avatar" title="Rol actual">F</button>
+    </div>
+    <div class="fila">
+      <div class="grupo">
+        <div class="menu">
+          <button class="pill" data-menu="mAmenaza"><span class="ico">◐</span><span id="txtAmenaza">Todas las amenazas</span> ▾</button>
+          <div class="lista-menu oculto" id="mAmenaza">
+            <button data-amenaza="todas">Todas las amenazas</button>
+            <button data-amenaza="inundacion">Inundación</button>
+            <button data-amenaza="deslizamiento">Deslizamiento</button>
+            <button data-amenaza="incendio_forestal">Incendio</button>
+          </div>
+        </div>
+        <div class="menu">
+          <button class="pill" data-menu="mRol"><span class="ico">●</span><span id="txtRol">Funcionario</span> ▾</button>
+          <div class="lista-menu oculto" id="mRol">
+            <button data-rol="funcionario">Funcionario</button>
+            <button data-rol="publico">Consulta pública</button>
+          </div>
+        </div>
+      </div>
+      <div class="grupo">
+        <button class="icono" id="btnCapa" title="Mapa / satélite">⧉</button>
+        <button class="icono" id="btnPanel" title="Mostrar u ocultar paneles">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Controles de cámara tipo Google Maps -->
+  <div class="camara">
+    <button id="camMas" title="Acercar">+</button>
+    <button id="camMenos" title="Alejar">−</button>
+    <button id="camIzq" title="Girar a la izquierda">⟲</button>
+    <button id="camDer" title="Girar a la derecha">⟳</button>
+    <button id="camNorte" title="Apuntar al norte"><span id="brujula">▲</span></button>
+    <button id="cam3D" title="Vista 2D / 3D">3D</button>
+    <button id="camInicio" title="Volver a la ciudad">⌂</button>
+  </div>
+  <div class="leyenda-mapa">
+    <b>Zonas</b><span><i style="background:#dc2626"></i>Prioridad alta</span><span><i style="background:#f97316"></i>Media</span><span><i style="background:#facc15"></i>Baja</span>
+    <b>Casas</b><span><i style="background:#f43f5e"></i>Crítico</span><span><i style="background:#fb923c"></i>Alto</span><span><i style="background:#fbbf24"></i>Medio</span><span><i style="background:#34d399"></i>Bajo</span>
+  </div>
+  <div class="ayuda">Arrastra para mover · Clic derecho y arrastra para girar e inclinar · Rueda para acercar</div>
+
+  <!-- Panel lateral: ficha de inmueble o zona -->
+  <aside class="lateral oculto" id="lateral"></aside>
+
+  <!-- Toast del plan -->
+  <div class="toast oculto" id="toast"></div>
+
+  <!-- Hoja inferior con tarjetas -->
+  <section class="hoja" id="hoja">
+    <div class="rejilla">
+      <article class="card">
+        <header><h3>Riesgo actual</h3><span class="mas">···</span></header>
+        <div class="dos">
+          <div><div class="grande" id="kCrit">–</div><div class="sub" id="kCritSub">inmuebles críticos</div></div>
+          <div class="mini-barras" id="barrasNivel"></div>
+        </div>
+        <div class="tiles">
+          <div class="tile"><span class="anillo" style="--c:#8b5cf6" id="aMen"></span><b id="kMen">–</b><small>Menores de 5 en crítico</small></div>
+          <div class="tile"><span class="anillo" style="--c:#0ea5e9" id="aMay"></span><b id="kMay">–</b><small>Adultos mayores</small></div>
+          <div class="tile"><span class="anillo" style="--c:#f43f5e" id="aDis"></span><b id="kDis">–</b><small>Con discapacidad</small></div>
+        </div>
+      </article>
+
+      <article class="card">
+        <header><h3>Plan de prevención</h3><span class="mas">···</span></header>
+        <div class="grande verde" id="metaCrit">–</div>
+        <div class="sub" id="metaSub"></div>
+        <div class="zonas-barras" id="zonasBarras"></div>
+        <div class="fila-btn">
+          <button class="btn primario" id="btnPlan">▶ Ejecutar plan</button>
+          <span class="sub" id="metaCosto"></span>
+        </div>
+      </article>
+
+      <article class="card">
+        <header><h3>Alertas por lluvia · septiembre 2026</h3><span class="mas">···</span></header>
+        <div class="dos">
+          <div><div class="grande" id="lluviaHora">–</div><div class="sub" id="lluviaSub">Motor de alertas: intensidad, acumulado y sequía</div></div>
+          <div class="grupo"><button class="btn btn-voz-alerta" id="btnVozAlerta">🔊</button><button class="btn ambar" id="btnLluvia">▶ Reproducir</button></div>
+        </div>
+        <canvas id="graficoLluvia" height="90"></canvas>
+        <div class="chips" id="chipsAlerta"></div>
+        <div class="sub" id="lluviaValid"></div>
+      </article>
+
+      <article class="card">
+        <header><h3>Zonas priorizadas</h3><span class="mas">···</span></header>
+        <div class="lista-zonas" id="listaPlan"></div>
+      </article>
+
+      <article class="card ancho solo-func" id="cardLista">
+        <header><h3>Lista priorizada de inmuebles</h3>
+          <div class="filtros">
+            <select id="fLocalidad"><option value="">Localidad</option></select>
+            <select id="fBarrio"><option value="">Barrio</option></select>
+            <select id="fZona"><option value="">Zona</option></select>
+            <select id="fNivel"><option value="">Nivel</option><option>Crítico</option><option>Alto</option><option>Medio</option><option>Bajo</option></select>
+            <span class="sub" id="cuentaLista"></span>
+          </div>
+        </header>
+        <div class="tabla-caja">
+          <table class="tabla">
+            <thead><tr><th>#</th><th>Inmueble</th><th>Barrio</th><th>Zona</th><th>Puntaje</th><th>Nivel</th><th>Medida del plan</th><th>Personas</th></tr></thead>
+            <tbody id="cuerpoLista"></tbody>
+          </table>
+        </div>
+      </article>
+
+      <article class="card ancho">
+        <header><h3>¿Por qué confiar en el modelo?</h3><span class="mas">···</span></header>
+        <div class="dos">
+          <div><div class="grande azul" id="valRazon">–</div><div class="sub">más emergencias reales a menos de 200 m en inmuebles críticos que en los de riesgo bajo (modelo calculado sin datos de eventos)</div></div>
+          <div class="mini-barras" id="barrasValid"></div>
+        </div>
+        <div class="sub" id="valSens"></div>
+      </article>
+    </div>
+  </section>
+
+  <script src="https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

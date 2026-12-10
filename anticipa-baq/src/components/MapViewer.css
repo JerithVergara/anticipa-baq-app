@@ -1,0 +1,203 @@
+
+/* VISOR DIGITAL ANTICIPA BAQ */
+
+.digital-city {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  background: radial-gradient(
+    ellipse at center,
+    #123f64,
+    #040c1d 80%
+  );
+}
+
+.city-label {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  z-index: 5;
+  color: #00d9ff;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.city-perspective {
+  position: absolute;
+  inset: 0;
+  perspective: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.city-ground {
+  position: relative;
+  width: 560px;
+  height: 460px;
+  flex-shrink: 0;
+  transform: rotateX(52deg) rotateZ(-30deg) scale(.85);
+  transform-style: preserve-3d;
+  background:
+    linear-gradient(#3d81aa50 1px, transparent 1px),
+    linear-gradient(90deg, #3d81aa50 1px, transparent 1px),
+    #091d33;
+  background-size: 53px 53px;
+  border: 2px solid #27648c;
+  box-shadow: 0 0 60px #1677ff40;
+}
+
+.city-building {
+  position: absolute;
+  width: 32px;
+  height: 32px;
+  margin: 10px;
+  transform-style: preserve-3d;
+}
+
+.building-roof,
+.building-front,
+.building-side {
+  position: absolute;
+  border: 1px solid #4a9dca;
+}
+
+.building-roof {
+  width: 32px;
+  height: 32px;
+  background: #367aa3;
+  transform: translateZ(var(--building-height));
+}
+
+.building-front {
+  width: 32px;
+  height: var(--building-height);
+  transform-origin: bottom;
+  bottom: 0;
+  transform: translateY(0) rotateX(-90deg);
+  background: repeating-linear-gradient(
+    0deg,
+    #143955 0px,
+    #143955 7px,
+    #3276a0 8px,
+    #3276a0 9px
+  );
+}
+
+.building-side {
+  width: var(--building-height);
+  height: 32px;
+  transform-origin: left;
+  transform: translateX(32px) rotateY(-90deg);
+  background: repeating-linear-gradient(
+    90deg,
+    #102e49 0px,
+    #102e49 7px,
+    #245d83 8px,
+    #245d83 9px
+  );
+}
+
+.building-risk .building-roof {
+  background: #ff405d;
+  border-color: #ff8394;
+  box-shadow: 0 0 15px #ff405d70;
+}
+
+.building-risk .building-front {
+  border-color: #ff405d;
+  background: #772c43;
+}
+
+.building-risk .building-side {
+  border-color: #ff405d;
+  background: #491d32;
+}
+
+.hazard-zone {
+  position: absolute;
+  width: 260px;
+  height: 220px;
+  left: 100px;
+  top: 140px;
+  border-radius: 45%;
+  opacity: 0.35;
+  transition: background 0.5s;
+}
+
+.city-information {
+  position: absolute;
+  bottom: 45px;
+  right: 20px;
+  z-index: 5;
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  background: #06162de8;
+  border: 1px solid #00d9ff;
+  padding: 15px;
+  box-shadow: 0 0 15px #00d9ff20;
+}
+
+.city-information span {
+  font-size: 9px;
+  letter-spacing: 1px;
+  color: #9cb8d3;
+}
+
+.city-information strong {
+  font-size: 20px;
+}
+
+.city-information small {
+  font-size: 10px;
+  color: #9cb8d3;
+}
+
+.map-label {
+  display: none;
+}
+
+.map-footer {
+  z-index: 6;
+  pointer-events: none;
+}
+
+/* MAPA INTERACTIVO INTEGRADO */
+
+.real-map-container {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  background: #061326;
+}
+
+.real-map-frame {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+.budget-exit-button {
+  width: 100%;
+  margin-top: 14px;
+  padding: 10px 8px;
+  background: rgba(0, 217, 255, 0.08);
+  border: 1px solid #00d9ff;
+  color: #00d9ff;
+  font-size: 11px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.budget-exit-button:hover {
+  background: rgba(0, 217, 255, 0.2);
+  box-shadow: 0 0 12px rgba(0, 217, 255, 0.3);
+}
+

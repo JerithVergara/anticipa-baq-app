@@ -1,0 +1,26 @@
+ANTICIPA BAQ — interfaz + Asistente IA (QVAC) + inicio de sesión por roles + alertas por WhatsApp (simuladas)
+
+VENTANA 1 (puente: IA de QVAC + base de datos de cuentas y alertas):
+  cd ...\Anticipa_con_IA\qvac
+  npm install          (solo la primera vez)
+  npm run puente       -> esperar "Whisper listo."
+
+VENTANA 2 (página):
+  cd ...\Anticipa_con_IA\anticipa-baq
+  npm install          (solo la primera vez)
+  npm run dev          -> abrir http://localhost:5173
+
+CÓMO SE USA
+- Ciudadano: "Soy ciudadano" -> escoge barrio, cómo quiere recibir alertas (WhatsApp, SMS o
+  correo), pone un dato de PRUEBA y autoriza (Ley 1581) -> entra en consulta pública (solo datos
+  por barrio). Abajo a la derecha aparece su WhatsApp, SMS o correo con lo que le llega.
+  O "Entrar sin alertas".
+- Funcionario: usuario  funcionario   contraseña  anticipa2026
+  -> vista completa + pestaña NOTIFICACIONES para enviar alertas por zona y ver la bandeja.
+
+BASE DE DATOS
+- qvac\anticipa.db (SQLite, se crea sola). Claves con hash; del celular solo se guarda
+  el número enmascarado (300***4567) y un hash. Para empezar de cero, borre anticipa.db.
+- Las cuentas de funcionario se configuran en qvac\.env (FUNCIONARIOS=usuario:clave:Nombre).
+
+IMPORTANTE: no subir a GitHub qvac\.env ni qvac\anticipa.db (ya están en .gitignore).

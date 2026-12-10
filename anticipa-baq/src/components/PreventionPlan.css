@@ -1,0 +1,375 @@
+
+/* PLAN PREVENTIVO ANTICIPA BAQ */
+
+.prevention-module {
+  position: absolute;
+  inset: 0;
+  padding: 18px 22px 35px;
+  overflow-y: auto;
+  background: radial-gradient(
+    ellipse at top,
+    #123858,
+    #050e21 80%
+  );
+}
+
+.prevention-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #00d9ff;
+  margin-bottom: 16px;
+}
+
+.prevention-header h2 {
+  font-size: 22px;
+  letter-spacing: 2px;
+}
+
+.prevention-header p {
+  color: #8fb6d4;
+  font-size: 12px;
+  margin-top: 5px;
+}
+
+.prevention-stats {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.prevention-stat {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  border: 1px solid #24618e;
+  background: #081b38;
+  padding: 12px;
+}
+
+.prevention-stat svg {
+  color: #00d9ff;
+}
+
+.prevention-stat span {
+  color: #9cb8d3;
+  font-size: 11px;
+}
+
+.prevention-stat strong {
+  color: #00d9ff;
+  font-size: 25px;
+}
+
+.budget-control {
+  padding: 12px;
+  border: 1px solid #24618e;
+  background: #081b38;
+  margin-bottom: 15px;
+}
+
+.budget-title {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #a8c8e1;
+  font-size: 12px;
+}
+
+.budget-title strong {
+  color: #00d9ff;
+}
+
+.budget-control input {
+  width: 100%;
+  margin: 15px 0 8px;
+  accent-color: #00d9ff;
+  cursor: pointer;
+}
+
+.budget-limits {
+  display: flex;
+  justify-content: space-between;
+  font-size: 10px;
+  color: #8fb6d4;
+}
+
+.prevention-table-container {
+  overflow-x: auto;
+  border: 1px solid #24618e;
+}
+
+.prevention-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 11px;
+  text-align: left;
+}
+
+.prevention-table th {
+  padding: 11px 8px;
+  background: #103052;
+  color: #00d9ff;
+  font-weight: 600;
+}
+
+.prevention-table td {
+  padding: 12px 8px;
+  color: #abcce5;
+  border-bottom: 1px solid #1d3c5a;
+}
+
+.prevention-table tr {
+  background: #08182e;
+}
+
+.prevention-table tr.zone-selected {
+  background: #0e2943;
+}
+
+.prevention-table tbody tr:hover {
+  background: #123b58;
+}
+
+.prevention-table input {
+  accent-color: #00d9ff;
+  cursor: pointer;
+}
+
+.prevention-table .zone-id {
+  color: #00d9ff;
+  font-weight: bold;
+}
+
+.budget-summary {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #9cb8d3;
+  margin-top: 14px;
+  margin-bottom: 8px;
+}
+
+.budget-track {
+  height: 6px;
+  background: #203e5c;
+  overflow: hidden;
+}
+
+.budget-track div {
+  height: 100%;
+  transition: width 0.3s ease;
+  box-shadow: 0 0 12px #00d9ff60;
+}
+
+.budget-warning {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ff405d;
+  font-size: 12px;
+  margin-top: 10px;
+}
+
+.prevention-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.simulate-button,
+.reset-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 12px;
+  border: 1px solid #00d9ff;
+  color: #e2f3ff;
+  font-size: 12px;
+  background: linear-gradient(
+    180deg,
+    #125d85,
+    #092c4a
+  );
+}
+
+.simulate-button {
+  flex: 1;
+}
+
+.reset-button {
+  background: #081b38;
+  border-color: #24618e;
+}
+
+.simulate-button:hover:not(:disabled),
+.reset-button:hover {
+  box-shadow: 0 0 18px #00d9ff40;
+  color: #00d9ff;
+}
+
+.simulate-button:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.prevention-result {
+  border: 1px solid #00d9a3;
+  background: #092b35;
+  padding: 14px;
+  margin-top: 15px;
+}
+
+.prevention-result h3 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+  color: #00d9a3;
+  margin-bottom: 14px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.result-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.result-grid strong {
+  color: #00d9a3;
+  font-size: 23px;
+}
+
+.result-grid span {
+  color: #9cb8d3;
+  font-size: 10px;
+}
+
+.prevention-result small,
+.prevention-note {
+  color: #8fb6d4;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+.prevention-note {
+  margin-top: 12px;
+}
+
+@media (max-width: 650px) {
+  .prevention-stats,
+  .result-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .prevention-module {
+    padding: 15px;
+  }
+
+  .budget-title {
+    flex-wrap: wrap;
+  }
+}
+/* TABLA DEL MODELO TERRITORIAL */
+
+.prevention-table-container {
+  max-height: 200px;
+  overflow: auto;
+}
+
+.prevention-table thead {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.prevention-table td {
+  padding: 8px;
+}
+
+.prevention-stat strong {
+  font-size: 20px;
+}
+
+.budget-details {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+  margin: 18px 0;
+}
+
+.budget-details > div {
+  background: #0b203b;
+  border: 1px solid #24618e;
+  padding: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.budget-details span {
+  font-size: 12px;
+  color: #8fb6d4;
+}
+
+.budget-details strong {
+  color: #00d9ff;
+  font-size: 22px;
+}
+
+.next-intervention {
+  background: rgba(251, 191, 36, 0.05);
+  border: 1px solid #fbbf24;
+  border-left: 3px solid #fbbf24;
+  padding: 14px;
+  margin: 15px 0;
+}
+
+.next-intervention h4 {
+  color: #fbbf24;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin: 0 0 10px;
+}
+
+.next-intervention p {
+  color: #a8cce9;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.next-intervention strong {
+  color: #ffffff;
+  font-size: 14px;
+}
+
+.prevention-actions {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  align-items: stretch;
+  margin-top: 20px;
+}
+
+.prevention-actions > button {
+  width: 100%;
+  height: 48px;
+  margin: 0;
+  padding: 0 12px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  font-size: 13px;
+  font-weight: 500;
+}

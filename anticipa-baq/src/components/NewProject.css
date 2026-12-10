@@ -1,0 +1,284 @@
+
+/* ANTICIPA URBAN */
+
+.urban-module {
+  position: absolute;
+  inset: 0;
+  padding: 25px;
+  overflow-y: auto;
+  background: radial-gradient(
+    ellipse at top,
+    #123858,
+    #050e21 80%
+  );
+}
+
+.urban-header {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: #00d9ff;
+  margin-bottom: 22px;
+}
+
+.urban-header h2 {
+  font-size: 25px;
+  letter-spacing: 3px;
+}
+
+.urban-header p {
+  color: #8fb6d4;
+  font-size: 12px;
+  margin-top: 6px;
+}
+
+.urban-location {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border: 1px solid #24618e;
+  background: #081b38;
+  padding: 12px;
+  color: #00d9ff;
+  font-size: 12px;
+  margin-bottom: 22px;
+}
+
+.urban-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.urban-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  color: #a8c8e1;
+  font-size: 12px;
+}
+
+.urban-form input,
+.urban-form select,
+.urban-threat {
+  width: 100%;
+  background: #06162d;
+  border: 1px solid #24618e;
+  color: #e2f3ff;
+  padding: 12px;
+  font-size: 14px;
+  min-height: 42px;
+}
+
+.urban-form input:focus,
+.urban-form select:focus {
+  outline: 1px solid #00d9ff;
+}
+
+.urban-threat {
+  color: #00d9ff;
+}
+
+.urban-button {
+  grid-column: 1 / -1;
+  background: linear-gradient(
+    180deg,
+    #125d85,
+    #092c4a
+  );
+  border: 1px solid #00d9ff;
+  color: #e2f3ff;
+  padding: 14px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  transition: 0.3s;
+}
+
+.urban-button:hover {
+  box-shadow: 0 0 22px #00d9ff40;
+  color: #00d9ff;
+}
+
+.urban-result {
+  margin-top: 20px;
+  border: 1px solid #c68f36;
+  background: #101e32;
+  padding: 18px;
+}
+
+.urban-result h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  color: #ffc857;
+  font-size: 15px;
+  margin-bottom: 12px;
+}
+
+.urban-result p {
+  color: #c0d8ec;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 12px;
+}
+
+.urban-result h4 {
+  color: #00d9ff;
+  font-size: 12px;
+  margin-bottom: 8px;
+}
+
+.urban-result small {
+  display: block;
+  color: #8aa8c3;
+  font-size: 10px;
+  line-height: 1.5;
+}
+
+@media (max-width: 600px) {
+  .urban-form {
+    grid-template-columns: 1fr;
+  }
+
+  .urban-module {
+    padding: 15px;
+  }
+}
+
+/* OPTIMIZACIÓN DEL FORMULARIO URBAN */
+
+.urban-module {
+  padding: 18px 22px 30px;
+}
+
+.urban-header {
+  margin-bottom: 12px;
+}
+
+.urban-header h2 {
+  font-size: 23px;
+}
+
+.urban-location {
+  padding: 8px 12px;
+  margin-bottom: 12px;
+}
+
+.urban-form {
+  gap: 10px 16px;
+}
+
+.urban-form label {
+  gap: 5px;
+}
+
+.urban-form input,
+.urban-form select,
+.urban-threat {
+  padding: 8px 12px;
+  min-height: 36px;
+}
+
+.urban-button {
+  padding: 10px;
+}
+
+.urban-result {
+  margin-top: 12px;
+  padding: 12px;
+}
+
+.urban-result h3 {
+  margin-bottom: 8px;
+}
+
+.urban-result p {
+  margin-bottom: 8px;
+}
+
+/* SELECCIÓN DE TERRENOS */
+
+.terrain-instruction {
+  position: absolute;
+  bottom: 35px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: 85%;
+  z-index: 20;
+  padding: 14px 20px;
+  background: #081b38f5;
+  border: 1px solid #00d9ff;
+  border-radius: 5px;
+  color: #00d9ff;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  box-shadow: 0 0 20px #00d9ff40;
+  pointer-events: none;
+}
+
+.budget-map-overlay {
+  position: absolute;
+  bottom: 45px;
+  left: 18px;
+  z-index: 20;
+  width: 265px;
+  padding: 16px;
+  background: rgba(6, 19, 38, 0.96);
+  border: 1px solid #00d9ff;
+  border-left: 3px solid #00d9ff;
+  color: #a8cce9;
+  box-shadow: 0 0 20px rgba(0, 217, 255, 0.15);
+}
+
+.budget-map-overlay h3 {
+  color: #00d9ff;
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin: 0 0 14px;
+}
+
+.budget-map-overlay span {
+  display: block;
+  font-size: 11px;
+}
+
+.budget-map-overlay strong {
+  display: block;
+  color: #00d9ff;
+  font-size: 23px;
+  margin: 6px 0 12px;
+}
+
+.budget-map-overlay p {
+  font-size: 12px;
+  margin: 8px 0;
+}
+
+.budget-map-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 11px;
+  margin-top: 15px;
+  color: #34d399;
+}
+
+.budget-map-legend i {
+  width: 12px;
+  height: 12px;
+  border: 2px solid #00e5a0;
+  box-shadow: 0 0 8px #00e5a0;
+}
+
+.budget-map-overlay small {
+  display: block;
+  font-size: 10px;
+  margin-top: 12px;
+  color: #8fb6d4;
+}
+
+
