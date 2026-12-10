@@ -1,0 +1,2242 @@
+{
+  "antes": {
+    "inmuebles_por_nivel": {
+      "Crítico": 93,
+      "Alto": 178,
+      "Medio": 352,
+      "Bajo": 287
+    },
+    "personas_por_nivel": {
+      "Crítico": 783,
+      "Alto": 1091,
+      "Medio": 1694,
+      "Bajo": 992
+    },
+    "criticos": 93,
+    "personas_en_critico": 783,
+    "menores_5_en_critico": 159,
+    "adultos_mayores_en_critico": 97,
+    "discapacidad_en_critico": 15,
+    "reubicados": 0,
+    "riesgo_total": 26328.0
+  },
+  "despues": {
+    "inmuebles_por_nivel": {
+      "Crítico": 0,
+      "Alto": 0,
+      "Medio": 203,
+      "Bajo": 657
+    },
+    "personas_por_nivel": {
+      "Crítico": 0,
+      "Alto": 0,
+      "Medio": 1216,
+      "Bajo": 2871
+    },
+    "criticos": 0,
+    "personas_en_critico": 0,
+    "menores_5_en_critico": 0,
+    "adultos_mayores_en_critico": 0,
+    "discapacidad_en_critico": 0,
+    "reubicados": 50,
+    "riesgo_total": 12676.7
+  },
+  "meta": {
+    "criticos_antes": 93,
+    "criticos_que_bajan_de_nivel": 93,
+    "porcentaje_criticos_que_bajan": 100.0,
+    "personas_que_salen_de_critico": 783,
+    "menores_5_que_salen_de_critico": 159,
+    "adultos_mayores_que_salen_de_critico": 97,
+    "discapacidad_que_salen_de_critico": 15,
+    "inmuebles_que_bajan_de_nivel_total": 533,
+    "personas_que_bajan_de_nivel_total": 3089,
+    "riesgo_reducido_puntos": 13651.3,
+    "riesgo_reducido_pct": 51.9,
+    "costo_total": 35683000000,
+    "costo_por_critico_que_baja": 383688172
+  },
+  "pasos": [
+    {
+      "paso": 1,
+      "accion": "ZI-01 · Reubicar 16 viviendas críticas",
+      "medida": "reubicar",
+      "zona": "ZI-01",
+      "detalle": "reubicación de 36 viviendas (una por hogar)",
+      "inmuebles_cubiertos": 16,
+      "personas_cubiertas": 163,
+      "costo": 4860000000,
+      "costo_acumulado": 4860000000,
+      "criticos_que_bajan_en_este_paso": 16,
+      "riesgo_reducido_en_este_paso": 997.7,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 77,
+          "Alto": 178,
+          "Medio": 352,
+          "Bajo": 287
+        },
+        "personas_por_nivel": {
+          "Crítico": 620,
+          "Alto": 1091,
+          "Medio": 1694,
+          "Bajo": 992
+        },
+        "criticos": 77,
+        "personas_en_critico": 620,
+        "menores_5_en_critico": 123,
+        "adultos_mayores_en_critico": 77,
+        "discapacidad_en_critico": 13,
+        "reubicados": 16,
+        "riesgo_total": 25330.3
+      }
+    },
+    {
+      "paso": 2,
+      "accion": "ZI-01 · Limpieza y mantenimiento del cauce",
+      "medida": "mitigar",
+      "zona": "ZI-01",
+      "detalle": "limpieza de 2,113 m de cauce (1 año)",
+      "inmuebles_cubiertos": 95,
+      "personas_cubiertas": 497,
+      "costo": 253560000,
+      "costo_acumulado": 5113560000,
+      "criticos_que_bajan_en_este_paso": 1,
+      "riesgo_reducido_en_este_paso": 431.3,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 76,
+          "Alto": 166,
+          "Medio": 357,
+          "Bajo": 295
+        },
+        "personas_por_nivel": {
+          "Crítico": 617,
+          "Alto": 1025,
+          "Medio": 1741,
+          "Bajo": 1014
+        },
+        "criticos": 76,
+        "personas_en_critico": 617,
+        "menores_5_en_critico": 122,
+        "adultos_mayores_en_critico": 76,
+        "discapacidad_en_critico": 13,
+        "reubicados": 16,
+        "riesgo_total": 24899.0
+      }
+    },
+    {
+      "paso": 3,
+      "accion": "ZI-01 · Mejorar 16 viviendas",
+      "medida": "mejorar",
+      "zona": "ZI-01",
+      "detalle": "mejoramiento estructural de 16 viviendas",
+      "inmuebles_cubiertos": 16,
+      "personas_cubiertas": 72,
+      "costo": 448000000,
+      "costo_acumulado": 5561560000,
+      "criticos_que_bajan_en_este_paso": 1,
+      "riesgo_reducido_en_este_paso": 121.9,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 75,
+          "Alto": 161,
+          "Medio": 362,
+          "Bajo": 296
+        },
+        "personas_por_nivel": {
+          "Crítico": 605,
+          "Alto": 1007,
+          "Medio": 1767,
+          "Bajo": 1018
+        },
+        "criticos": 75,
+        "personas_en_critico": 605,
+        "menores_5_en_critico": 120,
+        "adultos_mayores_en_critico": 76,
+        "discapacidad_en_critico": 13,
+        "reubicados": 16,
+        "riesgo_total": 24777.1
+      }
+    },
+    {
+      "paso": 4,
+      "accion": "ZI-01 · Visitar 2 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZI-01",
+      "detalle": "vigilancia y 2 visitas técnicas",
+      "inmuebles_cubiertos": 2,
+      "personas_cubiertas": 3,
+      "costo": 700000,
+      "costo_acumulado": 5562260000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 2.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 75,
+          "Alto": 161,
+          "Medio": 362,
+          "Bajo": 296
+        },
+        "personas_por_nivel": {
+          "Crítico": 605,
+          "Alto": 1007,
+          "Medio": 1767,
+          "Bajo": 1018
+        },
+        "criticos": 75,
+        "personas_en_critico": 605,
+        "menores_5_en_critico": 120,
+        "adultos_mayores_en_critico": 76,
+        "discapacidad_en_critico": 13,
+        "reubicados": 16,
+        "riesgo_total": 24774.7
+      }
+    },
+    {
+      "paso": 5,
+      "accion": "ZI-01 · Alertas y simulacro (49 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZI-01",
+      "detalle": "alertas, simulacro y ruta de evacuación para 65 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 49,
+      "personas_cubiertas": 245,
+      "costo": 22750000,
+      "costo_acumulado": 5585010000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 118.5,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 75,
+          "Alto": 160,
+          "Medio": 352,
+          "Bajo": 307
+        },
+        "personas_por_nivel": {
+          "Crítico": 605,
+          "Alto": 998,
+          "Medio": 1730,
+          "Bajo": 1064
+        },
+        "criticos": 75,
+        "personas_en_critico": 605,
+        "menores_5_en_critico": 120,
+        "adultos_mayores_en_critico": 76,
+        "discapacidad_en_critico": 13,
+        "reubicados": 16,
+        "riesgo_total": 24656.2
+      }
+    },
+    {
+      "paso": 6,
+      "accion": "ZI-05 · Reubicar 9 viviendas críticas",
+      "medida": "reubicar",
+      "zona": "ZI-05",
+      "detalle": "reubicación de 19 viviendas (una por hogar)",
+      "inmuebles_cubiertos": 9,
+      "personas_cubiertas": 86,
+      "costo": 2565000000,
+      "costo_acumulado": 8150010000,
+      "criticos_que_bajan_en_este_paso": 9,
+      "riesgo_reducido_en_este_paso": 588.3,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 66,
+          "Alto": 160,
+          "Medio": 352,
+          "Bajo": 307
+        },
+        "personas_por_nivel": {
+          "Crítico": 519,
+          "Alto": 998,
+          "Medio": 1730,
+          "Bajo": 1064
+        },
+        "criticos": 66,
+        "personas_en_critico": 519,
+        "menores_5_en_critico": 104,
+        "adultos_mayores_en_critico": 67,
+        "discapacidad_en_critico": 13,
+        "reubicados": 25,
+        "riesgo_total": 24067.9
+      }
+    },
+    {
+      "paso": 7,
+      "accion": "ZI-05 · Limpieza y mantenimiento del cauce",
+      "medida": "mitigar",
+      "zona": "ZI-05",
+      "detalle": "limpieza de 2,132 m de cauce (1 año)",
+      "inmuebles_cubiertos": 96,
+      "personas_cubiertas": 553,
+      "costo": 255840000,
+      "costo_acumulado": 8405850000,
+      "criticos_que_bajan_en_este_paso": 4,
+      "riesgo_reducido_en_este_paso": 487.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 62,
+          "Alto": 144,
+          "Medio": 362,
+          "Bajo": 317
+        },
+        "personas_por_nivel": {
+          "Crítico": 488,
+          "Alto": 911,
+          "Medio": 1795,
+          "Bajo": 1117
+        },
+        "criticos": 62,
+        "personas_en_critico": 488,
+        "menores_5_en_critico": 97,
+        "adultos_mayores_en_critico": 66,
+        "discapacidad_en_critico": 12,
+        "reubicados": 25,
+        "riesgo_total": 23580.5
+      }
+    },
+    {
+      "paso": 8,
+      "accion": "ZI-05 · Mejorar 23 viviendas",
+      "medida": "mejorar",
+      "zona": "ZI-05",
+      "detalle": "mejoramiento estructural de 23 viviendas",
+      "inmuebles_cubiertos": 23,
+      "personas_cubiertas": 145,
+      "costo": 644000000,
+      "costo_acumulado": 9049850000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 171.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 62,
+          "Alto": 137,
+          "Medio": 368,
+          "Bajo": 318
+        },
+        "personas_por_nivel": {
+          "Crítico": 488,
+          "Alto": 868,
+          "Medio": 1834,
+          "Bajo": 1121
+        },
+        "criticos": 62,
+        "personas_en_critico": 488,
+        "menores_5_en_critico": 97,
+        "adultos_mayores_en_critico": 66,
+        "discapacidad_en_critico": 12,
+        "reubicados": 25,
+        "riesgo_total": 23409.1
+      }
+    },
+    {
+      "paso": 9,
+      "accion": "ZI-05 · Visitar 2 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZI-05",
+      "detalle": "vigilancia y 2 visitas técnicas",
+      "inmuebles_cubiertos": 2,
+      "personas_cubiertas": 12,
+      "costo": 700000,
+      "costo_acumulado": 9050550000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 4.2,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 62,
+          "Alto": 137,
+          "Medio": 368,
+          "Bajo": 318
+        },
+        "personas_por_nivel": {
+          "Crítico": 488,
+          "Alto": 868,
+          "Medio": 1834,
+          "Bajo": 1121
+        },
+        "criticos": 62,
+        "personas_en_critico": 488,
+        "menores_5_en_critico": 97,
+        "adultos_mayores_en_critico": 66,
+        "discapacidad_en_critico": 12,
+        "reubicados": 25,
+        "riesgo_total": 23404.9
+      }
+    },
+    {
+      "paso": 10,
+      "accion": "ZI-05 · Alertas y simulacro (53 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZI-05",
+      "detalle": "alertas, simulacro y ruta de evacuación para 82 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 53,
+      "personas_cubiertas": 334,
+      "costo": 28700000,
+      "costo_acumulado": 9079250000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 129.7,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 62,
+          "Alto": 136,
+          "Medio": 363,
+          "Bajo": 324
+        },
+        "personas_por_nivel": {
+          "Crítico": 488,
+          "Alto": 858,
+          "Medio": 1811,
+          "Bajo": 1154
+        },
+        "criticos": 62,
+        "personas_en_critico": 488,
+        "menores_5_en_critico": 97,
+        "adultos_mayores_en_critico": 66,
+        "discapacidad_en_critico": 12,
+        "reubicados": 25,
+        "riesgo_total": 23275.2
+      }
+    },
+    {
+      "paso": 11,
+      "accion": "ZI-07 · Reubicar 10 viviendas críticas",
+      "medida": "reubicar",
+      "zona": "ZI-07",
+      "detalle": "reubicación de 19 viviendas (una por hogar)",
+      "inmuebles_cubiertos": 10,
+      "personas_cubiertas": 89,
+      "costo": 2565000000,
+      "costo_acumulado": 11644250000,
+      "criticos_que_bajan_en_este_paso": 10,
+      "riesgo_reducido_en_este_paso": 622.2,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 52,
+          "Alto": 136,
+          "Medio": 363,
+          "Bajo": 324
+        },
+        "personas_por_nivel": {
+          "Crítico": 399,
+          "Alto": 858,
+          "Medio": 1811,
+          "Bajo": 1154
+        },
+        "criticos": 52,
+        "personas_en_critico": 399,
+        "menores_5_en_critico": 81,
+        "adultos_mayores_en_critico": 53,
+        "discapacidad_en_critico": 11,
+        "reubicados": 35,
+        "riesgo_total": 22653.0
+      }
+    },
+    {
+      "paso": 12,
+      "accion": "ZI-07 · Limpieza y mantenimiento del cauce",
+      "medida": "mitigar",
+      "zona": "ZI-07",
+      "detalle": "limpieza de 1,559 m de cauce (1 año)",
+      "inmuebles_cubiertos": 60,
+      "personas_cubiertas": 284,
+      "costo": 187080000,
+      "costo_acumulado": 11831330000,
+      "criticos_que_bajan_en_este_paso": 2,
+      "riesgo_reducido_en_este_paso": 284.7,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 50,
+          "Alto": 128,
+          "Medio": 363,
+          "Bajo": 334
+        },
+        "personas_por_nivel": {
+          "Crítico": 387,
+          "Alto": 831,
+          "Medio": 1818,
+          "Bajo": 1186
+        },
+        "criticos": 50,
+        "personas_en_critico": 387,
+        "menores_5_en_critico": 78,
+        "adultos_mayores_en_critico": 49,
+        "discapacidad_en_critico": 11,
+        "reubicados": 35,
+        "riesgo_total": 22368.3
+      }
+    },
+    {
+      "paso": 13,
+      "accion": "ZI-07 · Mejorar 13 viviendas",
+      "medida": "mejorar",
+      "zona": "ZI-07",
+      "detalle": "mejoramiento estructural de 13 viviendas",
+      "inmuebles_cubiertos": 13,
+      "personas_cubiertas": 49,
+      "costo": 364000000,
+      "costo_acumulado": 12195330000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 118.7,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 50,
+          "Alto": 123,
+          "Medio": 367,
+          "Bajo": 335
+        },
+        "personas_por_nivel": {
+          "Crítico": 387,
+          "Alto": 810,
+          "Medio": 1835,
+          "Bajo": 1190
+        },
+        "criticos": 50,
+        "personas_en_critico": 387,
+        "menores_5_en_critico": 78,
+        "adultos_mayores_en_critico": 49,
+        "discapacidad_en_critico": 11,
+        "reubicados": 35,
+        "riesgo_total": 22249.6
+      }
+    },
+    {
+      "paso": 14,
+      "accion": "ZI-07 · Visitar 1 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZI-07",
+      "detalle": "vigilancia y 1 visitas técnicas",
+      "inmuebles_cubiertos": 1,
+      "personas_cubiertas": 4,
+      "costo": 350000,
+      "costo_acumulado": 12195680000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 1.6,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 50,
+          "Alto": 123,
+          "Medio": 367,
+          "Bajo": 335
+        },
+        "personas_por_nivel": {
+          "Crítico": 387,
+          "Alto": 810,
+          "Medio": 1835,
+          "Bajo": 1190
+        },
+        "criticos": 50,
+        "personas_en_critico": 387,
+        "menores_5_en_critico": 78,
+        "adultos_mayores_en_critico": 49,
+        "discapacidad_en_critico": 11,
+        "reubicados": 35,
+        "riesgo_total": 22248.0
+      }
+    },
+    {
+      "paso": 15,
+      "accion": "ZI-07 · Alertas y simulacro (33 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZI-07",
+      "detalle": "alertas, simulacro y ruta de evacuación para 39 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 33,
+      "personas_cubiertas": 136,
+      "costo": 13650000,
+      "costo_acumulado": 12209330000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 75.1,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 50,
+          "Alto": 121,
+          "Medio": 362,
+          "Bajo": 342
+        },
+        "personas_por_nivel": {
+          "Crítico": 387,
+          "Alto": 795,
+          "Medio": 1825,
+          "Bajo": 1215
+        },
+        "criticos": 50,
+        "personas_en_critico": 387,
+        "menores_5_en_critico": 78,
+        "adultos_mayores_en_critico": 49,
+        "discapacidad_en_critico": 11,
+        "reubicados": 35,
+        "riesgo_total": 22172.9
+      }
+    },
+    {
+      "paso": 16,
+      "accion": "ZI-04 · Reubicar 6 viviendas críticas",
+      "medida": "reubicar",
+      "zona": "ZI-04",
+      "detalle": "reubicación de 13 viviendas (una por hogar)",
+      "inmuebles_cubiertos": 6,
+      "personas_cubiertas": 55,
+      "costo": 1755000000,
+      "costo_acumulado": 13964330000,
+      "criticos_que_bajan_en_este_paso": 6,
+      "riesgo_reducido_en_este_paso": 369.3,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 44,
+          "Alto": 121,
+          "Medio": 362,
+          "Bajo": 342
+        },
+        "personas_por_nivel": {
+          "Crítico": 332,
+          "Alto": 795,
+          "Medio": 1825,
+          "Bajo": 1215
+        },
+        "criticos": 44,
+        "personas_en_critico": 332,
+        "menores_5_en_critico": 69,
+        "adultos_mayores_en_critico": 40,
+        "discapacidad_en_critico": 8,
+        "reubicados": 41,
+        "riesgo_total": 21803.6
+      }
+    },
+    {
+      "paso": 17,
+      "accion": "ZI-04 · Limpieza y mantenimiento del cauce",
+      "medida": "mitigar",
+      "zona": "ZI-04",
+      "detalle": "limpieza de 2,136 m de cauce (1 año)",
+      "inmuebles_cubiertos": 90,
+      "personas_cubiertas": 462,
+      "costo": 256320000,
+      "costo_acumulado": 14220650000,
+      "criticos_que_bajan_en_este_paso": 1,
+      "riesgo_reducido_en_este_paso": 471.5,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 43,
+          "Alto": 108,
+          "Medio": 360,
+          "Bajo": 358
+        },
+        "personas_por_nivel": {
+          "Crítico": 328,
+          "Alto": 730,
+          "Medio": 1836,
+          "Bajo": 1273
+        },
+        "criticos": 43,
+        "personas_en_critico": 328,
+        "menores_5_en_critico": 68,
+        "adultos_mayores_en_critico": 40,
+        "discapacidad_en_critico": 8,
+        "reubicados": 41,
+        "riesgo_total": 21332.1
+      }
+    },
+    {
+      "paso": 18,
+      "accion": "ZI-04 · Mejorar 19 viviendas",
+      "medida": "mejorar",
+      "zona": "ZI-04",
+      "detalle": "mejoramiento estructural de 19 viviendas",
+      "inmuebles_cubiertos": 19,
+      "personas_cubiertas": 110,
+      "costo": 532000000,
+      "costo_acumulado": 14752650000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 140.6,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 43,
+          "Alto": 102,
+          "Medio": 365,
+          "Bajo": 359
+        },
+        "personas_por_nivel": {
+          "Crítico": 328,
+          "Alto": 679,
+          "Medio": 1882,
+          "Bajo": 1278
+        },
+        "criticos": 43,
+        "personas_en_critico": 328,
+        "menores_5_en_critico": 68,
+        "adultos_mayores_en_critico": 40,
+        "discapacidad_en_critico": 8,
+        "reubicados": 41,
+        "riesgo_total": 21191.5
+      }
+    },
+    {
+      "paso": 19,
+      "accion": "ZI-04 · Visitar 2 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZI-04",
+      "detalle": "vigilancia y 2 visitas técnicas",
+      "inmuebles_cubiertos": 2,
+      "personas_cubiertas": 6,
+      "costo": 700000,
+      "costo_acumulado": 14753350000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 2.9,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 43,
+          "Alto": 102,
+          "Medio": 365,
+          "Bajo": 359
+        },
+        "personas_por_nivel": {
+          "Crítico": 328,
+          "Alto": 679,
+          "Medio": 1882,
+          "Bajo": 1278
+        },
+        "criticos": 43,
+        "personas_en_critico": 328,
+        "menores_5_en_critico": 68,
+        "adultos_mayores_en_critico": 40,
+        "discapacidad_en_critico": 8,
+        "reubicados": 41,
+        "riesgo_total": 21188.6
+      }
+    },
+    {
+      "paso": 20,
+      "accion": "ZI-04 · Alertas y simulacro (54 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZI-04",
+      "detalle": "alertas, simulacro y ruta de evacuación para 75 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 54,
+      "personas_cubiertas": 297,
+      "costo": 26250000,
+      "costo_acumulado": 14779600000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 132.5,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 43,
+          "Alto": 100,
+          "Medio": 357,
+          "Bajo": 369
+        },
+        "personas_por_nivel": {
+          "Crítico": 328,
+          "Alto": 666,
+          "Medio": 1831,
+          "Bajo": 1342
+        },
+        "criticos": 43,
+        "personas_en_critico": 328,
+        "menores_5_en_critico": 68,
+        "adultos_mayores_en_critico": 40,
+        "discapacidad_en_critico": 8,
+        "reubicados": 41,
+        "riesgo_total": 21056.1
+      }
+    },
+    {
+      "paso": 21,
+      "accion": "ZD-01 · Muro de contención y drenaje",
+      "medida": "mitigar",
+      "zona": "ZD-01",
+      "detalle": "muro de contención + drenaje en 672 m de ladera",
+      "inmuebles_cubiertos": 70,
+      "personas_cubiertas": 360,
+      "costo": 2589125000,
+      "costo_acumulado": 17368725000,
+      "criticos_que_bajan_en_este_paso": 12,
+      "riesgo_reducido_en_este_paso": 1138.9,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 31,
+          "Alto": 92,
+          "Medio": 345,
+          "Bajo": 401
+        },
+        "personas_por_nivel": {
+          "Crítico": 224,
+          "Alto": 629,
+          "Medio": 1823,
+          "Bajo": 1491
+        },
+        "criticos": 31,
+        "personas_en_critico": 224,
+        "menores_5_en_critico": 46,
+        "adultos_mayores_en_critico": 28,
+        "discapacidad_en_critico": 5,
+        "reubicados": 41,
+        "riesgo_total": 19917.2
+      }
+    },
+    {
+      "paso": 22,
+      "accion": "ZD-01 · Mejorar 23 viviendas",
+      "medida": "mejorar",
+      "zona": "ZD-01",
+      "detalle": "mejoramiento estructural de 23 viviendas",
+      "inmuebles_cubiertos": 23,
+      "personas_cubiertas": 169,
+      "costo": 644000000,
+      "costo_acumulado": 18012725000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 143.9,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 31,
+          "Alto": 89,
+          "Medio": 344,
+          "Bajo": 405
+        },
+        "personas_por_nivel": {
+          "Crítico": 224,
+          "Alto": 601,
+          "Medio": 1820,
+          "Bajo": 1522
+        },
+        "criticos": 31,
+        "personas_en_critico": 224,
+        "menores_5_en_critico": 46,
+        "adultos_mayores_en_critico": 28,
+        "discapacidad_en_critico": 5,
+        "reubicados": 41,
+        "riesgo_total": 19773.3
+      }
+    },
+    {
+      "paso": 23,
+      "accion": "ZD-01 · Visitar 4 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZD-01",
+      "detalle": "vigilancia y 4 visitas técnicas",
+      "inmuebles_cubiertos": 4,
+      "personas_cubiertas": 18,
+      "costo": 1400000,
+      "costo_acumulado": 18014125000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 3.1,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 31,
+          "Alto": 89,
+          "Medio": 344,
+          "Bajo": 405
+        },
+        "personas_por_nivel": {
+          "Crítico": 224,
+          "Alto": 601,
+          "Medio": 1820,
+          "Bajo": 1522
+        },
+        "criticos": 31,
+        "personas_en_critico": 224,
+        "menores_5_en_critico": 46,
+        "adultos_mayores_en_critico": 28,
+        "discapacidad_en_critico": 5,
+        "reubicados": 41,
+        "riesgo_total": 19770.2
+      }
+    },
+    {
+      "paso": 24,
+      "accion": "ZD-01 · Alertas y simulacro (43 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZD-01",
+      "detalle": "alertas, simulacro y ruta de evacuación para 67 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 43,
+      "personas_cubiertas": 263,
+      "costo": 23450000,
+      "costo_acumulado": 18037575000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 72.2,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 31,
+          "Alto": 89,
+          "Medio": 339,
+          "Bajo": 410
+        },
+        "personas_por_nivel": {
+          "Crítico": 224,
+          "Alto": 601,
+          "Medio": 1778,
+          "Bajo": 1564
+        },
+        "criticos": 31,
+        "personas_en_critico": 224,
+        "menores_5_en_critico": 46,
+        "adultos_mayores_en_critico": 28,
+        "discapacidad_en_critico": 5,
+        "reubicados": 41,
+        "riesgo_total": 19698.0
+      }
+    },
+    {
+      "paso": 25,
+      "accion": "ZD-04 · Muro de contención y drenaje",
+      "medida": "mitigar",
+      "zona": "ZD-04",
+      "detalle": "muro de contención + drenaje en 708 m de ladera",
+      "inmuebles_cubiertos": 78,
+      "personas_cubiertas": 430,
+      "costo": 2725800000,
+      "costo_acumulado": 20763375000,
+      "criticos_que_bajan_en_este_paso": 5,
+      "riesgo_reducido_en_este_paso": 992.0,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 26,
+          "Alto": 74,
+          "Medio": 321,
+          "Bajo": 448
+        },
+        "personas_por_nivel": {
+          "Crítico": 185,
+          "Alto": 502,
+          "Medio": 1717,
+          "Bajo": 1763
+        },
+        "criticos": 26,
+        "personas_en_critico": 185,
+        "menores_5_en_critico": 39,
+        "adultos_mayores_en_critico": 21,
+        "discapacidad_en_critico": 4,
+        "reubicados": 41,
+        "riesgo_total": 18706.0
+      }
+    },
+    {
+      "paso": 26,
+      "accion": "ZD-04 · Mejorar 23 viviendas",
+      "medida": "mejorar",
+      "zona": "ZD-04",
+      "detalle": "mejoramiento estructural de 23 viviendas",
+      "inmuebles_cubiertos": 23,
+      "personas_cubiertas": 157,
+      "costo": 644000000,
+      "costo_acumulado": 21407375000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 131.2,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 26,
+          "Alto": 73,
+          "Medio": 314,
+          "Bajo": 456
+        },
+        "personas_por_nivel": {
+          "Crítico": 185,
+          "Alto": 494,
+          "Medio": 1662,
+          "Bajo": 1826
+        },
+        "criticos": 26,
+        "personas_en_critico": 185,
+        "menores_5_en_critico": 39,
+        "adultos_mayores_en_critico": 21,
+        "discapacidad_en_critico": 4,
+        "reubicados": 41,
+        "riesgo_total": 18574.8
+      }
+    },
+    {
+      "paso": 27,
+      "accion": "ZD-04 · Visitar 4 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZD-04",
+      "detalle": "vigilancia y 4 visitas técnicas",
+      "inmuebles_cubiertos": 4,
+      "personas_cubiertas": 27,
+      "costo": 1400000,
+      "costo_acumulado": 21408775000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 3.5,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 26,
+          "Alto": 73,
+          "Medio": 313,
+          "Bajo": 457
+        },
+        "personas_por_nivel": {
+          "Crítico": 185,
+          "Alto": 494,
+          "Medio": 1653,
+          "Bajo": 1835
+        },
+        "criticos": 26,
+        "personas_en_critico": 185,
+        "menores_5_en_critico": 39,
+        "adultos_mayores_en_critico": 21,
+        "discapacidad_en_critico": 4,
+        "reubicados": 41,
+        "riesgo_total": 18571.3
+      }
+    },
+    {
+      "paso": 28,
+      "accion": "ZD-04 · Alertas y simulacro (50 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZD-04",
+      "detalle": "alertas, simulacro y ruta de evacuación para 78 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 50,
+      "personas_cubiertas": 315,
+      "costo": 27300000,
+      "costo_acumulado": 21436075000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 80.0,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 26,
+          "Alto": 72,
+          "Medio": 314,
+          "Bajo": 457
+        },
+        "personas_por_nivel": {
+          "Crítico": 185,
+          "Alto": 483,
+          "Medio": 1664,
+          "Bajo": 1835
+        },
+        "criticos": 26,
+        "personas_en_critico": 185,
+        "menores_5_en_critico": 39,
+        "adultos_mayores_en_critico": 21,
+        "discapacidad_en_critico": 4,
+        "reubicados": 41,
+        "riesgo_total": 18491.3
+      }
+    },
+    {
+      "paso": 29,
+      "accion": "ZD-03 · Muro de contención y drenaje",
+      "medida": "mitigar",
+      "zona": "ZD-03",
+      "detalle": "muro de contención + drenaje en 796 m de ladera",
+      "inmuebles_cubiertos": 80,
+      "personas_cubiertas": 369,
+      "costo": 3066525000,
+      "costo_acumulado": 24502600000,
+      "criticos_que_bajan_en_este_paso": 7,
+      "riesgo_reducido_en_este_paso": 1136.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 19,
+          "Alto": 60,
+          "Medio": 299,
+          "Bajo": 491
+        },
+        "personas_por_nivel": {
+          "Crítico": 147,
+          "Alto": 387,
+          "Medio": 1627,
+          "Bajo": 2006
+        },
+        "criticos": 19,
+        "personas_en_critico": 147,
+        "menores_5_en_critico": 27,
+        "adultos_mayores_en_critico": 15,
+        "discapacidad_en_critico": 3,
+        "reubicados": 41,
+        "riesgo_total": 17354.9
+      }
+    },
+    {
+      "paso": 30,
+      "accion": "ZD-03 · Mejorar 16 viviendas",
+      "medida": "mejorar",
+      "zona": "ZD-03",
+      "detalle": "mejoramiento estructural de 16 viviendas",
+      "inmuebles_cubiertos": 16,
+      "personas_cubiertas": 110,
+      "costo": 448000000,
+      "costo_acumulado": 24950600000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 91.0,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 19,
+          "Alto": 60,
+          "Medio": 288,
+          "Bajo": 502
+        },
+        "personas_por_nivel": {
+          "Crítico": 147,
+          "Alto": 387,
+          "Medio": 1539,
+          "Bajo": 2094
+        },
+        "criticos": 19,
+        "personas_en_critico": 147,
+        "menores_5_en_critico": 27,
+        "adultos_mayores_en_critico": 15,
+        "discapacidad_en_critico": 3,
+        "reubicados": 41,
+        "riesgo_total": 17263.9
+      }
+    },
+    {
+      "paso": 31,
+      "accion": "ZD-03 · Visitar 5 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZD-03",
+      "detalle": "vigilancia y 5 visitas técnicas",
+      "inmuebles_cubiertos": 5,
+      "personas_cubiertas": 33,
+      "costo": 1750000,
+      "costo_acumulado": 24952350000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 4.1,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 19,
+          "Alto": 60,
+          "Medio": 288,
+          "Bajo": 502
+        },
+        "personas_por_nivel": {
+          "Crítico": 147,
+          "Alto": 387,
+          "Medio": 1539,
+          "Bajo": 2094
+        },
+        "criticos": 19,
+        "personas_en_critico": 147,
+        "menores_5_en_critico": 27,
+        "adultos_mayores_en_critico": 15,
+        "discapacidad_en_critico": 3,
+        "reubicados": 41,
+        "riesgo_total": 17259.8
+      }
+    },
+    {
+      "paso": 32,
+      "accion": "ZD-03 · Alertas y simulacro (39 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZD-03",
+      "detalle": "alertas, simulacro y ruta de evacuación para 60 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 39,
+      "personas_cubiertas": 239,
+      "costo": 21000000,
+      "costo_acumulado": 24973350000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 61.9,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 19,
+          "Alto": 60,
+          "Medio": 285,
+          "Bajo": 505
+        },
+        "personas_por_nivel": {
+          "Crítico": 147,
+          "Alto": 387,
+          "Medio": 1527,
+          "Bajo": 2106
+        },
+        "criticos": 19,
+        "personas_en_critico": 147,
+        "menores_5_en_critico": 27,
+        "adultos_mayores_en_critico": 15,
+        "discapacidad_en_critico": 3,
+        "reubicados": 41,
+        "riesgo_total": 17197.9
+      }
+    },
+    {
+      "paso": 33,
+      "accion": "ZI-03 · Reubicar 3 viviendas críticas",
+      "medida": "reubicar",
+      "zona": "ZI-03",
+      "detalle": "reubicación de 8 viviendas (una por hogar)",
+      "inmuebles_cubiertos": 3,
+      "personas_cubiertas": 33,
+      "costo": 1080000000,
+      "costo_acumulado": 26053350000,
+      "criticos_que_bajan_en_este_paso": 3,
+      "riesgo_reducido_en_este_paso": 175.8,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 16,
+          "Alto": 60,
+          "Medio": 285,
+          "Bajo": 505
+        },
+        "personas_por_nivel": {
+          "Crítico": 114,
+          "Alto": 387,
+          "Medio": 1527,
+          "Bajo": 2106
+        },
+        "criticos": 16,
+        "personas_en_critico": 114,
+        "menores_5_en_critico": 23,
+        "adultos_mayores_en_critico": 9,
+        "discapacidad_en_critico": 3,
+        "reubicados": 44,
+        "riesgo_total": 17022.1
+      }
+    },
+    {
+      "paso": 34,
+      "accion": "ZI-03 · Limpieza y mantenimiento del cauce",
+      "medida": "mitigar",
+      "zona": "ZI-03",
+      "detalle": "limpieza de 1,860 m de cauce (1 año)",
+      "inmuebles_cubiertos": 50,
+      "personas_cubiertas": 265,
+      "costo": 223200000,
+      "costo_acumulado": 26276550000,
+      "criticos_que_bajan_en_este_paso": 1,
+      "riesgo_reducido_en_este_paso": 247.7,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 15,
+          "Alto": 50,
+          "Medio": 292,
+          "Bajo": 509
+        },
+        "personas_por_nivel": {
+          "Crítico": 109,
+          "Alto": 323,
+          "Medio": 1581,
+          "Bajo": 2121
+        },
+        "criticos": 15,
+        "personas_en_critico": 109,
+        "menores_5_en_critico": 20,
+        "adultos_mayores_en_critico": 9,
+        "discapacidad_en_critico": 3,
+        "reubicados": 44,
+        "riesgo_total": 16774.4
+      }
+    },
+    {
+      "paso": 35,
+      "accion": "ZI-03 · Mejorar 12 viviendas",
+      "medida": "mejorar",
+      "zona": "ZI-03",
+      "detalle": "mejoramiento estructural de 12 viviendas",
+      "inmuebles_cubiertos": 12,
+      "personas_cubiertas": 68,
+      "costo": 336000000,
+      "costo_acumulado": 26612550000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 94.5,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 15,
+          "Alto": 46,
+          "Medio": 294,
+          "Bajo": 511
+        },
+        "personas_por_nivel": {
+          "Crítico": 109,
+          "Alto": 298,
+          "Medio": 1598,
+          "Bajo": 2129
+        },
+        "criticos": 15,
+        "personas_en_critico": 109,
+        "menores_5_en_critico": 20,
+        "adultos_mayores_en_critico": 9,
+        "discapacidad_en_critico": 3,
+        "reubicados": 44,
+        "riesgo_total": 16679.9
+      }
+    },
+    {
+      "paso": 36,
+      "accion": "ZI-03 · Visitar 2 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZI-03",
+      "detalle": "vigilancia y 2 visitas técnicas",
+      "inmuebles_cubiertos": 2,
+      "personas_cubiertas": 6,
+      "costo": 700000,
+      "costo_acumulado": 26613250000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 1.9,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 15,
+          "Alto": 46,
+          "Medio": 294,
+          "Bajo": 511
+        },
+        "personas_por_nivel": {
+          "Crítico": 109,
+          "Alto": 298,
+          "Medio": 1598,
+          "Bajo": 2129
+        },
+        "criticos": 15,
+        "personas_en_critico": 109,
+        "menores_5_en_critico": 20,
+        "adultos_mayores_en_critico": 9,
+        "discapacidad_en_critico": 3,
+        "reubicados": 44,
+        "riesgo_total": 16678.0
+      }
+    },
+    {
+      "paso": 37,
+      "accion": "ZI-03 · Alertas y simulacro (28 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZI-03",
+      "detalle": "alertas, simulacro y ruta de evacuación para 41 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 28,
+      "personas_cubiertas": 168,
+      "costo": 14350000,
+      "costo_acumulado": 26627600000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 67.5,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 15,
+          "Alto": 46,
+          "Medio": 290,
+          "Bajo": 515
+        },
+        "personas_por_nivel": {
+          "Crítico": 109,
+          "Alto": 298,
+          "Medio": 1574,
+          "Bajo": 2153
+        },
+        "criticos": 15,
+        "personas_en_critico": 109,
+        "menores_5_en_critico": 20,
+        "adultos_mayores_en_critico": 9,
+        "discapacidad_en_critico": 3,
+        "reubicados": 44,
+        "riesgo_total": 16610.5
+      }
+    },
+    {
+      "paso": 38,
+      "accion": "ZI-06 · Reubicar 3 viviendas críticas",
+      "medida": "reubicar",
+      "zona": "ZI-06",
+      "detalle": "reubicación de 8 viviendas (una por hogar)",
+      "inmuebles_cubiertos": 3,
+      "personas_cubiertas": 29,
+      "costo": 1080000000,
+      "costo_acumulado": 27707600000,
+      "criticos_que_bajan_en_este_paso": 3,
+      "riesgo_reducido_en_este_paso": 182.7,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 12,
+          "Alto": 46,
+          "Medio": 290,
+          "Bajo": 515
+        },
+        "personas_por_nivel": {
+          "Crítico": 80,
+          "Alto": 298,
+          "Medio": 1574,
+          "Bajo": 2153
+        },
+        "criticos": 12,
+        "personas_en_critico": 80,
+        "menores_5_en_critico": 16,
+        "adultos_mayores_en_critico": 7,
+        "discapacidad_en_critico": 2,
+        "reubicados": 47,
+        "riesgo_total": 16427.8
+      }
+    },
+    {
+      "paso": 39,
+      "accion": "ZI-06 · Limpieza y mantenimiento del cauce",
+      "medida": "mitigar",
+      "zona": "ZI-06",
+      "detalle": "limpieza de 2,025 m de cauce (1 año)",
+      "inmuebles_cubiertos": 45,
+      "personas_cubiertas": 243,
+      "costo": 243000000,
+      "costo_acumulado": 27950600000,
+      "criticos_que_bajan_en_este_paso": 1,
+      "riesgo_reducido_en_este_paso": 221.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 11,
+          "Alto": 35,
+          "Medio": 296,
+          "Bajo": 521
+        },
+        "personas_por_nivel": {
+          "Crítico": 73,
+          "Alto": 229,
+          "Medio": 1619,
+          "Bajo": 2184
+        },
+        "criticos": 11,
+        "personas_en_critico": 73,
+        "menores_5_en_critico": 13,
+        "adultos_mayores_en_critico": 7,
+        "discapacidad_en_critico": 2,
+        "reubicados": 47,
+        "riesgo_total": 16206.4
+      }
+    },
+    {
+      "paso": 40,
+      "accion": "ZI-06 · Mejorar 12 viviendas",
+      "medida": "mejorar",
+      "zona": "ZI-06",
+      "detalle": "mejoramiento estructural de 12 viviendas",
+      "inmuebles_cubiertos": 12,
+      "personas_cubiertas": 78,
+      "costo": 336000000,
+      "costo_acumulado": 28286600000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 84.6,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 11,
+          "Alto": 34,
+          "Medio": 295,
+          "Bajo": 523
+        },
+        "personas_por_nivel": {
+          "Crítico": 73,
+          "Alto": 222,
+          "Medio": 1615,
+          "Bajo": 2195
+        },
+        "criticos": 11,
+        "personas_en_critico": 73,
+        "menores_5_en_critico": 13,
+        "adultos_mayores_en_critico": 7,
+        "discapacidad_en_critico": 2,
+        "reubicados": 47,
+        "riesgo_total": 16121.8
+      }
+    },
+    {
+      "paso": 41,
+      "accion": "ZI-06 · Visitar 1 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZI-06",
+      "detalle": "vigilancia y 1 visitas técnicas",
+      "inmuebles_cubiertos": 1,
+      "personas_cubiertas": 5,
+      "costo": 350000,
+      "costo_acumulado": 28286950000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 1.7,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 11,
+          "Alto": 34,
+          "Medio": 295,
+          "Bajo": 523
+        },
+        "personas_por_nivel": {
+          "Crítico": 73,
+          "Alto": 222,
+          "Medio": 1615,
+          "Bajo": 2195
+        },
+        "criticos": 11,
+        "personas_en_critico": 73,
+        "menores_5_en_critico": 13,
+        "adultos_mayores_en_critico": 7,
+        "discapacidad_en_critico": 2,
+        "reubicados": 47,
+        "riesgo_total": 16120.1
+      }
+    },
+    {
+      "paso": 42,
+      "accion": "ZI-06 · Alertas y simulacro (25 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZI-06",
+      "detalle": "alertas, simulacro y ruta de evacuación para 33 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 25,
+      "personas_cubiertas": 155,
+      "costo": 11550000,
+      "costo_acumulado": 28298500000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 59.0,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 11,
+          "Alto": 33,
+          "Medio": 292,
+          "Bajo": 527
+        },
+        "personas_por_nivel": {
+          "Crítico": 73,
+          "Alto": 209,
+          "Medio": 1607,
+          "Bajo": 2216
+        },
+        "criticos": 11,
+        "personas_en_critico": 73,
+        "menores_5_en_critico": 13,
+        "adultos_mayores_en_critico": 7,
+        "discapacidad_en_critico": 2,
+        "reubicados": 47,
+        "riesgo_total": 16061.1
+      }
+    },
+    {
+      "paso": 43,
+      "accion": "ZI-02 · Reubicar 3 viviendas críticas",
+      "medida": "reubicar",
+      "zona": "ZI-02",
+      "detalle": "reubicación de 5 viviendas (una por hogar)",
+      "inmuebles_cubiertos": 3,
+      "personas_cubiertas": 18,
+      "costo": 675000000,
+      "costo_acumulado": 28973500000,
+      "criticos_que_bajan_en_este_paso": 3,
+      "riesgo_reducido_en_este_paso": 185.1,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 8,
+          "Alto": 33,
+          "Medio": 292,
+          "Bajo": 527
+        },
+        "personas_por_nivel": {
+          "Crítico": 55,
+          "Alto": 209,
+          "Medio": 1607,
+          "Bajo": 2216
+        },
+        "criticos": 8,
+        "personas_en_critico": 55,
+        "menores_5_en_critico": 7,
+        "adultos_mayores_en_critico": 7,
+        "discapacidad_en_critico": 1,
+        "reubicados": 50,
+        "riesgo_total": 15876.0
+      }
+    },
+    {
+      "paso": 44,
+      "accion": "ZI-02 · Limpieza y mantenimiento del cauce",
+      "medida": "mitigar",
+      "zona": "ZI-02",
+      "detalle": "limpieza de 2,195 m de cauce (1 año)",
+      "inmuebles_cubiertos": 55,
+      "personas_cubiertas": 254,
+      "costo": 263400000,
+      "costo_acumulado": 29236900000,
+      "criticos_que_bajan_en_este_paso": 2,
+      "riesgo_reducido_en_este_paso": 261.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 6,
+          "Alto": 28,
+          "Medio": 288,
+          "Bajo": 538
+        },
+        "personas_por_nivel": {
+          "Crítico": 43,
+          "Alto": 179,
+          "Medio": 1605,
+          "Bajo": 2260
+        },
+        "criticos": 6,
+        "personas_en_critico": 43,
+        "menores_5_en_critico": 4,
+        "adultos_mayores_en_critico": 6,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 15614.6
+      }
+    },
+    {
+      "paso": 45,
+      "accion": "ZI-02 · Mejorar 8 viviendas",
+      "medida": "mejorar",
+      "zona": "ZI-02",
+      "detalle": "mejoramiento estructural de 8 viviendas",
+      "inmuebles_cubiertos": 8,
+      "personas_cubiertas": 47,
+      "costo": 224000000,
+      "costo_acumulado": 29460900000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 89.1,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 6,
+          "Alto": 26,
+          "Medio": 287,
+          "Bajo": 541
+        },
+        "personas_por_nivel": {
+          "Crítico": 43,
+          "Alto": 167,
+          "Medio": 1602,
+          "Bajo": 2275
+        },
+        "criticos": 6,
+        "personas_en_critico": 43,
+        "menores_5_en_critico": 4,
+        "adultos_mayores_en_critico": 6,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 15525.5
+      }
+    },
+    {
+      "paso": 46,
+      "accion": "ZI-02 · Visitar 2 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZI-02",
+      "detalle": "vigilancia y 2 visitas técnicas",
+      "inmuebles_cubiertos": 2,
+      "personas_cubiertas": 10,
+      "costo": 700000,
+      "costo_acumulado": 29461600000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 2.6,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 6,
+          "Alto": 26,
+          "Medio": 287,
+          "Bajo": 541
+        },
+        "personas_por_nivel": {
+          "Crítico": 43,
+          "Alto": 167,
+          "Medio": 1602,
+          "Bajo": 2275
+        },
+        "criticos": 6,
+        "personas_en_critico": 43,
+        "menores_5_en_critico": 4,
+        "adultos_mayores_en_critico": 6,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 15522.9
+      }
+    },
+    {
+      "paso": 47,
+      "accion": "ZI-02 · Alertas y simulacro (27 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZI-02",
+      "detalle": "alertas, simulacro y ruta de evacuación para 36 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 27,
+      "personas_cubiertas": 144,
+      "costo": 12600000,
+      "costo_acumulado": 29474200000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 63.5,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 6,
+          "Alto": 25,
+          "Medio": 284,
+          "Bajo": 545
+        },
+        "personas_por_nivel": {
+          "Crítico": 43,
+          "Alto": 159,
+          "Medio": 1588,
+          "Bajo": 2297
+        },
+        "criticos": 6,
+        "personas_en_critico": 43,
+        "menores_5_en_critico": 4,
+        "adultos_mayores_en_critico": 6,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 15459.4
+      }
+    },
+    {
+      "paso": 48,
+      "accion": "ZD-02 · Muro de contención y drenaje",
+      "medida": "mitigar",
+      "zona": "ZD-02",
+      "detalle": "muro de contención + drenaje en 744 m de ladera",
+      "inmuebles_cubiertos": 75,
+      "personas_cubiertas": 342,
+      "costo": 2862475000,
+      "costo_acumulado": 32336675000,
+      "criticos_que_bajan_en_este_paso": 4,
+      "riesgo_reducido_en_este_paso": 975.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 2,
+          "Alto": 18,
+          "Medio": 252,
+          "Bajo": 588
+        },
+        "personas_por_nivel": {
+          "Crítico": 20,
+          "Alto": 113,
+          "Medio": 1443,
+          "Bajo": 2511
+        },
+        "criticos": 2,
+        "personas_en_critico": 20,
+        "menores_5_en_critico": 1,
+        "adultos_mayores_en_critico": 3,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 14484.0
+      }
+    },
+    {
+      "paso": 49,
+      "accion": "ZD-02 · Mejorar 11 viviendas",
+      "medida": "mejorar",
+      "zona": "ZD-02",
+      "detalle": "mejoramiento estructural de 11 viviendas",
+      "inmuebles_cubiertos": 11,
+      "personas_cubiertas": 69,
+      "costo": 308000000,
+      "costo_acumulado": 32644675000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 61.2,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 2,
+          "Alto": 18,
+          "Medio": 247,
+          "Bajo": 593
+        },
+        "personas_por_nivel": {
+          "Crítico": 20,
+          "Alto": 113,
+          "Medio": 1408,
+          "Bajo": 2546
+        },
+        "criticos": 2,
+        "personas_en_critico": 20,
+        "menores_5_en_critico": 1,
+        "adultos_mayores_en_critico": 3,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 14422.8
+      }
+    },
+    {
+      "paso": 50,
+      "accion": "ZD-02 · Visitar 5 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZD-02",
+      "detalle": "vigilancia y 5 visitas técnicas",
+      "inmuebles_cubiertos": 5,
+      "personas_cubiertas": 17,
+      "costo": 1750000,
+      "costo_acumulado": 32646425000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 4.1,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 2,
+          "Alto": 18,
+          "Medio": 247,
+          "Bajo": 593
+        },
+        "personas_por_nivel": {
+          "Crítico": 20,
+          "Alto": 113,
+          "Medio": 1408,
+          "Bajo": 2546
+        },
+        "criticos": 2,
+        "personas_en_critico": 20,
+        "menores_5_en_critico": 1,
+        "adultos_mayores_en_critico": 3,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 14418.7
+      }
+    },
+    {
+      "paso": 51,
+      "accion": "ZD-02 · Alertas y simulacro (38 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZD-02",
+      "detalle": "alertas, simulacro y ruta de evacuación para 61 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 38,
+      "personas_cubiertas": 217,
+      "costo": 21350000,
+      "costo_acumulado": 32667775000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 47.9,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 2,
+          "Alto": 18,
+          "Medio": 247,
+          "Bajo": 593
+        },
+        "personas_por_nivel": {
+          "Crítico": 20,
+          "Alto": 113,
+          "Medio": 1408,
+          "Bajo": 2546
+        },
+        "criticos": 2,
+        "personas_en_critico": 20,
+        "menores_5_en_critico": 1,
+        "adultos_mayores_en_critico": 3,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 14370.8
+      }
+    },
+    {
+      "paso": 52,
+      "accion": "ZD-05 · Muro de contención y drenaje",
+      "medida": "mitigar",
+      "zona": "ZD-05",
+      "detalle": "muro de contención + drenaje en 620 m de ladera",
+      "inmuebles_cubiertos": 45,
+      "personas_cubiertas": 191,
+      "costo": 2385075000,
+      "costo_acumulado": 35052850000,
+      "criticos_que_bajan_en_este_paso": 1,
+      "riesgo_reducido_en_este_paso": 614.7,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 1,
+          "Alto": 11,
+          "Medio": 231,
+          "Bajo": 617
+        },
+        "personas_por_nivel": {
+          "Crítico": 10,
+          "Alto": 83,
+          "Medio": 1339,
+          "Bajo": 2655
+        },
+        "criticos": 1,
+        "personas_en_critico": 10,
+        "menores_5_en_critico": 1,
+        "adultos_mayores_en_critico": 1,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 13756.1
+      }
+    },
+    {
+      "paso": 53,
+      "accion": "ZD-05 · Mejorar 6 viviendas",
+      "medida": "mejorar",
+      "zona": "ZD-05",
+      "detalle": "mejoramiento estructural de 6 viviendas",
+      "inmuebles_cubiertos": 6,
+      "personas_cubiertas": 28,
+      "costo": 168000000,
+      "costo_acumulado": 35220850000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 36.3,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 1,
+          "Alto": 10,
+          "Medio": 230,
+          "Bajo": 619
+        },
+        "personas_por_nivel": {
+          "Crítico": 10,
+          "Alto": 73,
+          "Medio": 1343,
+          "Bajo": 2661
+        },
+        "criticos": 1,
+        "personas_en_critico": 10,
+        "menores_5_en_critico": 1,
+        "adultos_mayores_en_critico": 1,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 13719.8
+      }
+    },
+    {
+      "paso": 54,
+      "accion": "ZD-05 · Visitar 3 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZD-05",
+      "detalle": "vigilancia y 3 visitas técnicas",
+      "inmuebles_cubiertos": 3,
+      "personas_cubiertas": 7,
+      "costo": 1050000,
+      "costo_acumulado": 35221900000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 2.5,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 1,
+          "Alto": 10,
+          "Medio": 230,
+          "Bajo": 619
+        },
+        "personas_por_nivel": {
+          "Crítico": 10,
+          "Alto": 73,
+          "Medio": 1343,
+          "Bajo": 2661
+        },
+        "criticos": 1,
+        "personas_en_critico": 10,
+        "menores_5_en_critico": 1,
+        "adultos_mayores_en_critico": 1,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 13717.3
+      }
+    },
+    {
+      "paso": 55,
+      "accion": "ZD-05 · Alertas y simulacro (21 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZD-05",
+      "detalle": "alertas, simulacro y ruta de evacuación para 31 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 21,
+      "personas_cubiertas": 112,
+      "costo": 10850000,
+      "costo_acumulado": 35232750000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 28.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 1,
+          "Alto": 10,
+          "Medio": 229,
+          "Bajo": 620
+        },
+        "personas_por_nivel": {
+          "Crítico": 10,
+          "Alto": 73,
+          "Medio": 1336,
+          "Bajo": 2668
+        },
+        "criticos": 1,
+        "personas_en_critico": 10,
+        "menores_5_en_critico": 1,
+        "adultos_mayores_en_critico": 1,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 13688.9
+      }
+    },
+    {
+      "paso": 56,
+      "accion": "ZF-01 · Franja cortafuego",
+      "medida": "mitigar",
+      "zona": "ZF-01",
+      "detalle": "franja cortafuego en 17.2 ha",
+      "inmuebles_cubiertos": 50,
+      "personas_cubiertas": 231,
+      "costo": 77400000,
+      "costo_acumulado": 35310150000,
+      "criticos_que_bajan_en_este_paso": 1,
+      "riesgo_reducido_en_este_paso": 558.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 0,
+          "Alto": 3,
+          "Medio": 214,
+          "Bajo": 643
+        },
+        "personas_por_nivel": {
+          "Crítico": 0,
+          "Alto": 23,
+          "Medio": 1271,
+          "Bajo": 2793
+        },
+        "criticos": 0,
+        "personas_en_critico": 0,
+        "menores_5_en_critico": 0,
+        "adultos_mayores_en_critico": 0,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 13130.5
+      }
+    },
+    {
+      "paso": 57,
+      "accion": "ZF-01 · Mejorar 7 viviendas",
+      "medida": "mejorar",
+      "zona": "ZF-01",
+      "detalle": "mejoramiento estructural de 7 viviendas",
+      "inmuebles_cubiertos": 7,
+      "personas_cubiertas": 50,
+      "costo": 196000000,
+      "costo_acumulado": 35506150000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 30.1,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 0,
+          "Alto": 3,
+          "Medio": 212,
+          "Bajo": 645
+        },
+        "personas_por_nivel": {
+          "Crítico": 0,
+          "Alto": 23,
+          "Medio": 1258,
+          "Bajo": 2806
+        },
+        "criticos": 0,
+        "personas_en_critico": 0,
+        "menores_5_en_critico": 0,
+        "adultos_mayores_en_critico": 0,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 13100.4
+      }
+    },
+    {
+      "paso": 58,
+      "accion": "ZF-01 · Visitar 1 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZF-01",
+      "detalle": "vigilancia y 1 visitas técnicas",
+      "inmuebles_cubiertos": 1,
+      "personas_cubiertas": 6,
+      "costo": 350000,
+      "costo_acumulado": 35506500000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 1.0,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 0,
+          "Alto": 3,
+          "Medio": 212,
+          "Bajo": 645
+        },
+        "personas_por_nivel": {
+          "Crítico": 0,
+          "Alto": 23,
+          "Medio": 1258,
+          "Bajo": 2806
+        },
+        "criticos": 0,
+        "personas_en_critico": 0,
+        "menores_5_en_critico": 0,
+        "adultos_mayores_en_critico": 0,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 13099.4
+      }
+    },
+    {
+      "paso": 59,
+      "accion": "ZF-01 · Alertas y simulacro (24 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZF-01",
+      "detalle": "alertas, simulacro y ruta de evacuación para 38 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 24,
+      "personas_cubiertas": 139,
+      "costo": 13300000,
+      "costo_acumulado": 35519800000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 34.1,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 0,
+          "Alto": 3,
+          "Medio": 212,
+          "Bajo": 645
+        },
+        "personas_por_nivel": {
+          "Crítico": 0,
+          "Alto": 23,
+          "Medio": 1258,
+          "Bajo": 2806
+        },
+        "criticos": 0,
+        "personas_en_critico": 0,
+        "menores_5_en_critico": 0,
+        "adultos_mayores_en_critico": 0,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 13065.3
+      }
+    },
+    {
+      "paso": 60,
+      "accion": "ZF-02 · Franja cortafuego",
+      "medida": "mitigar",
+      "zona": "ZF-02",
+      "detalle": "franja cortafuego en 22.5 ha",
+      "inmuebles_cubiertos": 40,
+      "personas_cubiertas": 199,
+      "costo": 101250000,
+      "costo_acumulado": 35621050000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 362.7,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 0,
+          "Alto": 0,
+          "Medio": 204,
+          "Bajo": 656
+        },
+        "personas_por_nivel": {
+          "Crítico": 0,
+          "Alto": 0,
+          "Medio": 1220,
+          "Bajo": 2867
+        },
+        "criticos": 0,
+        "personas_en_critico": 0,
+        "menores_5_en_critico": 0,
+        "adultos_mayores_en_critico": 0,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 12702.6
+      }
+    },
+    {
+      "paso": 61,
+      "accion": "ZF-02 · Mejorar 2 viviendas",
+      "medida": "mejorar",
+      "zona": "ZF-02",
+      "detalle": "mejoramiento estructural de 2 viviendas",
+      "inmuebles_cubiertos": 2,
+      "personas_cubiertas": 13,
+      "costo": 56000000,
+      "costo_acumulado": 35677050000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 8.5,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 0,
+          "Alto": 0,
+          "Medio": 203,
+          "Bajo": 657
+        },
+        "personas_por_nivel": {
+          "Crítico": 0,
+          "Alto": 0,
+          "Medio": 1216,
+          "Bajo": 2871
+        },
+        "criticos": 0,
+        "personas_en_critico": 0,
+        "menores_5_en_critico": 0,
+        "adultos_mayores_en_critico": 0,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 12694.1
+      }
+    },
+    {
+      "paso": 62,
+      "accion": "ZF-02 · Visitar 1 construcciones nuevas",
+      "medida": "vigilar",
+      "zona": "ZF-02",
+      "detalle": "vigilancia y 1 visitas técnicas",
+      "inmuebles_cubiertos": 1,
+      "personas_cubiertas": 4,
+      "costo": 350000,
+      "costo_acumulado": 35677400000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 1.0,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 0,
+          "Alto": 0,
+          "Medio": 203,
+          "Bajo": 657
+        },
+        "personas_por_nivel": {
+          "Crítico": 0,
+          "Alto": 0,
+          "Medio": 1216,
+          "Bajo": 2871
+        },
+        "criticos": 0,
+        "personas_en_critico": 0,
+        "menores_5_en_critico": 0,
+        "adultos_mayores_en_critico": 0,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 12693.1
+      }
+    },
+    {
+      "paso": 63,
+      "accion": "ZF-02 · Alertas y simulacro (12 inmuebles)",
+      "medida": "comunicar",
+      "zona": "ZF-02",
+      "detalle": "alertas, simulacro y ruta de evacuación para 16 hogares (1 visita por hogar)",
+      "inmuebles_cubiertos": 12,
+      "personas_cubiertas": 70,
+      "costo": 5600000,
+      "costo_acumulado": 35683000000,
+      "criticos_que_bajan_en_este_paso": 0,
+      "riesgo_reducido_en_este_paso": 16.4,
+      "estado_despues": {
+        "inmuebles_por_nivel": {
+          "Crítico": 0,
+          "Alto": 0,
+          "Medio": 203,
+          "Bajo": 657
+        },
+        "personas_por_nivel": {
+          "Crítico": 0,
+          "Alto": 0,
+          "Medio": 1216,
+          "Bajo": 2871
+        },
+        "criticos": 0,
+        "personas_en_critico": 0,
+        "menores_5_en_critico": 0,
+        "adultos_mayores_en_critico": 0,
+        "discapacidad_en_critico": 0,
+        "reubicados": 50,
+        "riesgo_total": 12676.7
+      }
+    }
+  ],
+  "supuestos": {
+    "efectos": {
+      "reubicar": {
+        "mult_E": 0.0
+      },
+      "mitigar": {
+        "mult_A": 0.5
+      },
+      "mitigar_limpieza": {
+        "mult_A": 0.8
+      },
+      "mejorar": {
+        "material_predominante": "Bloque/concreto",
+        "estado_estructural": "Bueno"
+      },
+      "comunicar": {
+        "mult_VS": 0.85
+      },
+      "vigilar": {
+        "mult_VS": 0.9
+      }
+    },
+    "costos": {
+      "reubicacion_vivienda": 135000000,
+      "mejoramiento_vivienda": 28000000,
+      "muro_m": 3200000,
+      "drenaje_ladera_m": 650000,
+      "canalizacion_m": 18000000,
+      "limpieza_cauce_m_anio": 120000,
+      "cortafuego_ha": 4500000,
+      "visita_tecnica": 350000
+    },
+    "costeo": {
+      "canalizacion_fraccion_cauce": 1.0,
+      "muro_fraccion_perimetro_alta": 0.5,
+      "cortafuego_area": "alta",
+      "comunicar_por_hogar": 350000
+    }
+  }
+}

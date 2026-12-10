@@ -1,0 +1,176 @@
+{
+  "espacial_eventos_200m_promedio_por_nivel_modelo_sin_eventos": {
+    "Crítico": 2.7,
+    "Alto": 1.84,
+    "Medio": 1.53,
+    "Bajo": 0.7
+  },
+  "espacial_razon_critico_vs_bajo": 3.9,
+  "espacial_spearman_puntaje_sin_eventos_vs_eventos_200m": 0.356,
+  "puntaje_sin_eventos_vs_eventos_previos_spearman": 0.156,
+  "A_sin_eventos_vs_eventos_previos_spearman": 0.244,
+  "eventos_previos_promedio_por_quintil_de_puntaje_sin_eventos": {
+    "Q1 (menor)": 1.38,
+    "Q2": 1.48,
+    "Q3": 1.49,
+    "Q4": 1.86,
+    "Q5 (mayor)": 1.96
+  },
+  "zonas_estabilidad_eventos_2015_2020_vs_2021_2026_spearman": 0.139,
+  "zonas_validacion": [
+    {
+      "id_zona": "ZI-07",
+      "inmuebles": 60,
+      "riesgo_prom": 34.1,
+      "criticos": 12,
+      "eventos": 9,
+      "viviendas_afectadas": 37,
+      "personas_afectadas": 142,
+      "eventos_por_100_inm": 15.0
+    },
+    {
+      "id_zona": "ZI-01",
+      "inmuebles": 95,
+      "riesgo_prom": 33.2,
+      "criticos": 18,
+      "eventos": 11,
+      "viviendas_afectadas": 55,
+      "personas_afectadas": 237,
+      "eventos_por_100_inm": 11.6
+    },
+    {
+      "id_zona": "ZI-05",
+      "inmuebles": 85,
+      "riesgo_prom": 33.1,
+      "criticos": 12,
+      "eventos": 15,
+      "viviendas_afectadas": 107,
+      "personas_afectadas": 474,
+      "eventos_por_100_inm": 17.6
+    },
+    {
+      "id_zona": "ZD-01",
+      "inmuebles": 70,
+      "riesgo_prom": 31.1,
+      "criticos": 12,
+      "eventos": 10,
+      "viviendas_afectadas": 88,
+      "personas_afectadas": 323,
+      "eventos_por_100_inm": 14.3
+    },
+    {
+      "id_zona": "ZD-04",
+      "inmuebles": 70,
+      "riesgo_prom": 31.0,
+      "criticos": 6,
+      "eventos": 12,
+      "viviendas_afectadas": 62,
+      "personas_afectadas": 236,
+      "eventos_por_100_inm": 17.1
+    },
+    {
+      "id_zona": "ZI-04",
+      "inmuebles": 90,
+      "riesgo_prom": 30.3,
+      "criticos": 7,
+      "eventos": 11,
+      "viviendas_afectadas": 50,
+      "personas_afectadas": 204,
+      "eventos_por_100_inm": 12.2
+    },
+    {
+      "id_zona": "ZI-06",
+      "inmuebles": 45,
+      "riesgo_prom": 28.7,
+      "criticos": 4,
+      "eventos": 7,
+      "viviendas_afectadas": 71,
+      "personas_afectadas": 226,
+      "eventos_por_100_inm": 15.6
+    },
+    {
+      "id_zona": "ZI-03",
+      "inmuebles": 50,
+      "riesgo_prom": 28.3,
+      "criticos": 4,
+      "eventos": 5,
+      "viviendas_afectadas": 20,
+      "personas_afectadas": 73,
+      "eventos_por_100_inm": 10.0
+    },
+    {
+      "id_zona": "ZI-02",
+      "inmuebles": 55,
+      "riesgo_prom": 27.2,
+      "criticos": 5,
+      "eventos": 9,
+      "viviendas_afectadas": 45,
+      "personas_afectadas": 190,
+      "eventos_por_100_inm": 16.4
+    },
+    {
+      "id_zona": "ZD-03",
+      "inmuebles": 80,
+      "riesgo_prom": 27.2,
+      "criticos": 7,
+      "eventos": 11,
+      "viviendas_afectadas": 98,
+      "personas_afectadas": 387,
+      "eventos_por_100_inm": 13.8
+    },
+    {
+      "id_zona": "ZD-05",
+      "inmuebles": 45,
+      "riesgo_prom": 26.0,
+      "criticos": 1,
+      "eventos": 10,
+      "viviendas_afectadas": 47,
+      "personas_afectadas": 174,
+      "eventos_por_100_inm": 22.2
+    },
+    {
+      "id_zona": "ZD-02",
+      "inmuebles": 75,
+      "riesgo_prom": 24.7,
+      "criticos": 4,
+      "eventos": 11,
+      "viviendas_afectadas": 70,
+      "personas_afectadas": 283,
+      "eventos_por_100_inm": 14.7
+    },
+    {
+      "id_zona": "ZF-01",
+      "inmuebles": 50,
+      "riesgo_prom": 22.3,
+      "criticos": 1,
+      "eventos": 14,
+      "viviendas_afectadas": 88,
+      "personas_afectadas": 334,
+      "eventos_por_100_inm": 28.0
+    },
+    {
+      "id_zona": "ZF-02",
+      "inmuebles": 40,
+      "riesgo_prom": 18.1,
+      "criticos": 0,
+      "eventos": 4,
+      "viviendas_afectadas": 63,
+      "personas_afectadas": 232,
+      "eventos_por_100_inm": 10.0
+    }
+  ],
+  "sensibilidad_pesos_mas_menos_20pct": {
+    "spearman_p5_mediana": [
+      0.993,
+      0.997
+    ],
+    "top50_coincidencia_p5_mediana": [
+      0.88,
+      0.94
+    ],
+    "criticos_jaccard_p5_mediana": [
+      0.817,
+      0.893
+    ]
+  }
+}

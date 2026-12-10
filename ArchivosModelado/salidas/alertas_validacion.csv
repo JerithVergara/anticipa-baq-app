@@ -1,0 +1,6 @@
+id_evento,fecha,id_zona,tipo_evento,alerta_max,detectado,horas_de_anticipacion,detectado_solo_intensidad
+EVT-0030,2026-09-09,ZD-04,Agrietamiento de viviendas,Naranja,True,34.0,True
+EVT-0041,2026-09-10,ZD-03,Deslizamiento,Amarilla,True,58.0,False
+EVT-0084,2026-09-15,ZD-03,Deslizamiento,Amarilla,True,59.0,False
+EVT-0052,2026-09-16,ZI-01,Inundación,Roja,True,6.0,True
+EVT-0124,2026-09-30,ZD-04,Deslizamiento,Sin alerta,False,,False

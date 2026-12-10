@@ -1,0 +1,911 @@
+id_inmueble,id_zona,barrio,puntaje_antes,nivel_antes,puntaje_despues,nivel_despues,num_personas,menores_5,adultos_mayores,personas_discapacidad,medidas,baja_de_nivel
+INM-00001,ZI-01,San Isidro,15.1,Bajo,12.0,Bajo,3,2,0,0,mitigar,False
+INM-00002,ZI-01,La Esperanza,34.7,Medio,27.8,Medio,4,0,0,0,mitigar,False
+INM-00003,ZI-01,Villa del Sol,21.9,Medio,16.2,Bajo,6,1,0,0,"mitigar, comunicar",True
+INM-00004,ZI-01,La Esperanza,25.2,Medio,18.6,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00005,ZI-01,Villa del Sol,33.8,Medio,24.0,Medio,10,3,0,0,"mitigar, comunicar",False
+INM-00006,ZI-01,La Esperanza,26.8,Medio,19.5,Bajo,2,1,1,0,"mitigar, comunicar",True
+INM-00007,ZI-01,La Esperanza,22.7,Medio,16.8,Bajo,3,0,1,0,"mitigar, comunicar",True
+INM-00008,ZI-01,Villa del Sol,26.9,Medio,19.0,Bajo,3,2,0,0,"mitigar, comunicar",True
+INM-00009,ZI-01,La Esperanza,33.6,Medio,25.0,Medio,6,2,0,1,"mitigar, comunicar",False
+INM-00010,ZI-01,La Esperanza,61.4,Crítico,0.0,Reubicado,10,2,1,0,"reubicar, mitigar",True
+INM-00011,ZI-01,La Esperanza,26.1,Medio,18.8,Bajo,5,0,1,0,"mitigar, comunicar",True
+INM-00012,ZI-01,Villa del Sol,13.9,Bajo,11.1,Bajo,4,0,1,0,mitigar,False
+INM-00013,ZI-01,La Esperanza,19.9,Bajo,15.9,Bajo,3,0,0,0,mitigar,False
+INM-00014,ZI-01,La Esperanza,46.8,Alto,33.3,Medio,9,1,0,0,"mitigar, comunicar",True
+INM-00015,ZI-01,Villa del Sol,10.2,Bajo,8.2,Bajo,4,1,1,0,mitigar,False
+INM-00016,ZI-01,Villa del Sol,18.1,Bajo,13.8,Bajo,0,0,0,0,"mitigar, vigilar",False
+INM-00017,ZI-01,La Esperanza,30.4,Medio,22.4,Medio,3,0,2,0,"mitigar, comunicar",False
+INM-00018,ZI-01,San Isidro,14.1,Bajo,11.3,Bajo,4,0,0,0,mitigar,False
+INM-00019,ZI-01,San Isidro,54.3,Crítico,0.0,Reubicado,9,3,2,0,"reubicar, mitigar",True
+INM-00020,ZI-01,La Esperanza,74.2,Crítico,0.0,Reubicado,9,3,1,0,"reubicar, mitigar",True
+INM-00021,ZI-01,La Esperanza,34.0,Medio,25.2,Medio,5,0,1,0,"mitigar, comunicar",False
+INM-00022,ZI-01,Villa del Sol,5.2,Bajo,4.2,Bajo,0,0,0,0,mitigar,False
+INM-00023,ZI-01,San Isidro,14.0,Bajo,11.2,Bajo,4,1,0,0,mitigar,False
+INM-00024,ZI-01,San Isidro,51.3,Crítico,26.1,Medio,3,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00025,ZI-01,La Esperanza,61.1,Crítico,0.0,Reubicado,9,1,0,0,"reubicar, mitigar",True
+INM-00026,ZI-01,La Esperanza,34.8,Medio,25.6,Medio,3,0,1,0,"mitigar, comunicar",False
+INM-00027,ZI-01,La Esperanza,43.0,Alto,24.8,Medio,7,3,0,0,"mitigar, mejorar, comunicar",True
+INM-00028,ZI-01,San Isidro,17.1,Bajo,13.7,Bajo,3,0,0,0,mitigar,False
+INM-00029,ZI-01,San Isidro,37.9,Alto,18.6,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00030,ZI-01,La Esperanza,23.4,Medio,18.7,Bajo,2,0,0,0,mitigar,True
+INM-00031,ZI-01,Villa del Sol,31.4,Medio,22.2,Medio,10,4,1,0,"mitigar, comunicar",False
+INM-00032,ZI-01,Villa del Sol,47.8,Alto,26.4,Medio,4,3,0,0,"mitigar, mejorar, comunicar",True
+INM-00033,ZI-01,San Isidro,19.9,Bajo,15.9,Bajo,3,1,1,0,mitigar,False
+INM-00034,ZI-01,San Isidro,33.8,Medio,24.4,Medio,8,3,0,0,"mitigar, comunicar",False
+INM-00035,ZI-01,La Esperanza,22.4,Medio,16.1,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00036,ZI-01,La Esperanza,35.3,Alto,20.2,Medio,3,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00037,ZI-01,La Esperanza,40.3,Alto,22.4,Medio,5,2,2,0,"mitigar, mejorar, comunicar",True
+INM-00038,ZI-01,San Isidro,56.9,Crítico,0.0,Reubicado,5,0,1,0,"reubicar, mitigar",True
+INM-00039,ZI-01,San Isidro,54.7,Crítico,0.0,Reubicado,11,3,1,0,"reubicar, mitigar",True
+INM-00040,ZI-01,La Esperanza,34.8,Medio,26.5,Medio,3,1,0,0,"mitigar, comunicar",False
+INM-00041,ZI-01,San Isidro,34.8,Medio,25.3,Medio,2,1,0,0,"mitigar, comunicar",False
+INM-00042,ZI-01,Villa del Sol,26.1,Medio,18.2,Bajo,6,1,3,0,"mitigar, comunicar",True
+INM-00043,ZI-01,San Isidro,13.1,Bajo,10.5,Bajo,5,3,0,0,mitigar,False
+INM-00044,ZI-01,Villa del Sol,32.9,Medio,23.9,Medio,6,0,0,1,"mitigar, comunicar",False
+INM-00045,ZI-01,Villa del Sol,64.0,Crítico,0.0,Reubicado,5,2,1,0,"reubicar, mitigar",True
+INM-00046,ZI-01,San Isidro,37.0,Alto,21.6,Medio,4,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00047,ZI-01,Villa del Sol,25.1,Medio,17.9,Bajo,4,0,2,0,"mitigar, comunicar",True
+INM-00048,ZI-01,La Esperanza,25.9,Medio,18.6,Bajo,6,3,1,0,"mitigar, comunicar",True
+INM-00049,ZI-01,Villa del Sol,45.8,Alto,24.0,Medio,4,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00050,ZI-01,La Esperanza,12.9,Bajo,10.3,Bajo,7,2,0,0,mitigar,False
+INM-00051,ZI-01,Villa del Sol,38.5,Alto,17.5,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00052,ZI-01,La Esperanza,34.7,Medio,24.6,Medio,4,1,1,0,"mitigar, comunicar",False
+INM-00053,ZI-01,Villa del Sol,6.4,Bajo,5.1,Bajo,3,0,1,0,mitigar,False
+INM-00054,ZI-01,La Esperanza,37.6,Alto,23.8,Medio,5,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00055,ZI-01,San Isidro,35.9,Alto,18.7,Bajo,3,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00056,ZI-01,La Esperanza,56.3,Crítico,0.0,Reubicado,14,2,1,0,"reubicar, mitigar",True
+INM-00057,ZI-01,San Isidro,21.2,Medio,15.3,Bajo,3,0,1,1,"mitigar, comunicar",True
+INM-00058,ZI-01,Villa del Sol,56.5,Crítico,0.0,Reubicado,11,2,1,1,"reubicar, mitigar",True
+INM-00059,ZI-01,La Esperanza,43.5,Alto,30.9,Medio,8,2,0,0,"mitigar, comunicar",True
+INM-00060,ZI-01,La Esperanza,9.1,Bajo,7.3,Bajo,0,0,0,0,mitigar,False
+INM-00061,ZI-01,Villa del Sol,21.4,Medio,17.1,Bajo,1,0,0,0,mitigar,True
+INM-00062,ZI-01,Villa del Sol,71.7,Crítico,0.0,Reubicado,15,4,2,0,"reubicar, mitigar",True
+INM-00063,ZI-01,Villa del Sol,41.7,Alto,25.8,Medio,3,0,1,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00064,ZI-01,La Esperanza,23.3,Medio,18.6,Bajo,2,0,0,0,mitigar,True
+INM-00065,ZI-01,La Esperanza,25.2,Medio,18.7,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00066,ZI-01,San Isidro,80.4,Crítico,0.0,Reubicado,10,1,1,0,"reubicar, mitigar",True
+INM-00067,ZI-01,Villa del Sol,59.2,Crítico,0.0,Reubicado,14,4,5,0,"reubicar, mitigar",True
+INM-00068,ZI-01,La Esperanza,44.9,Alto,29.5,Medio,4,4,0,0,"mitigar, mejorar, comunicar",True
+INM-00069,ZI-01,San Isidro,12.2,Bajo,9.7,Bajo,6,0,0,0,mitigar,False
+INM-00070,ZI-01,Villa del Sol,5.3,Bajo,4.3,Bajo,2,0,0,0,mitigar,False
+INM-00071,ZI-01,San Isidro,44.2,Alto,26.0,Medio,3,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00072,ZI-01,San Isidro,27.3,Medio,19.8,Bajo,5,0,1,0,"mitigar, comunicar",True
+INM-00073,ZI-01,San Isidro,8.5,Bajo,6.8,Bajo,3,1,0,0,mitigar,False
+INM-00074,ZI-01,Villa del Sol,16.5,Bajo,13.2,Bajo,1,0,0,0,mitigar,False
+INM-00075,ZI-01,La Esperanza,13.8,Bajo,11.0,Bajo,4,0,1,0,mitigar,False
+INM-00076,ZI-01,La Esperanza,30.0,Medio,22.4,Medio,5,2,0,0,"mitigar, comunicar",False
+INM-00077,ZI-01,Villa del Sol,72.2,Crítico,0.0,Reubicado,12,2,0,1,"reubicar, mitigar",True
+INM-00078,ZI-01,San Isidro,35.2,Alto,25.4,Medio,11,0,0,0,"mitigar, comunicar",True
+INM-00079,ZI-01,La Esperanza,29.9,Medio,23.9,Medio,2,0,0,0,mitigar,False
+INM-00080,ZI-01,La Esperanza,19.5,Bajo,15.6,Bajo,1,0,0,0,mitigar,False
+INM-00081,ZI-01,San Isidro,59.6,Crítico,0.0,Reubicado,11,2,0,0,"reubicar, mitigar",True
+INM-00082,ZI-01,La Esperanza,39.6,Alto,27.8,Medio,8,2,1,0,"mitigar, comunicar",True
+INM-00083,ZI-01,La Esperanza,19.3,Bajo,15.4,Bajo,5,2,1,0,mitigar,False
+INM-00084,ZI-01,La Esperanza,64.3,Crítico,30.2,Medio,12,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00085,ZI-01,Villa del Sol,16.4,Bajo,13.1,Bajo,5,1,0,0,mitigar,False
+INM-00086,ZI-01,San Isidro,15.0,Bajo,12.0,Bajo,2,0,0,0,mitigar,False
+INM-00087,ZI-01,La Esperanza,58.6,Crítico,0.0,Reubicado,5,3,1,0,"reubicar, mitigar",True
+INM-00088,ZI-01,La Esperanza,32.3,Medio,24.2,Medio,7,1,0,0,"mitigar, comunicar",False
+INM-00089,ZI-01,San Isidro,36.8,Alto,23.1,Medio,4,1,1,1,"mitigar, mejorar, comunicar",True
+INM-00090,ZI-01,San Isidro,27.0,Medio,20.0,Medio,1,1,0,0,"mitigar, comunicar",False
+INM-00091,ZI-01,La Esperanza,22.4,Medio,16.3,Bajo,3,0,1,0,"mitigar, comunicar",True
+INM-00092,ZI-01,La Esperanza,56.6,Crítico,0.0,Reubicado,13,2,2,0,"reubicar, mitigar",True
+INM-00093,ZI-01,Villa del Sol,10.6,Bajo,8.5,Bajo,2,0,1,0,mitigar,False
+INM-00094,ZI-01,San Isidro,17.8,Bajo,14.2,Bajo,4,2,0,0,mitigar,False
+INM-00095,ZI-01,La Esperanza,29.5,Medio,20.9,Medio,8,0,3,0,"mitigar, comunicar",False
+INM-00096,ZI-02,El Carmen,68.2,Crítico,0.0,Reubicado,7,1,0,1,"reubicar, mitigar",True
+INM-00097,ZI-02,El Carmen,18.3,Bajo,14.6,Bajo,9,0,0,0,mitigar,False
+INM-00098,ZI-02,El Carmen,61.3,Crítico,0.0,Reubicado,6,2,0,0,"reubicar, mitigar",True
+INM-00099,ZI-02,El Carmen,24.3,Medio,17.5,Bajo,4,0,1,0,"mitigar, comunicar",True
+INM-00100,ZI-02,El Carmen,33.9,Medio,23.4,Medio,7,2,0,1,"mitigar, vigilar, comunicar",False
+INM-00101,ZI-02,El Carmen,41.1,Alto,19.6,Bajo,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00102,ZI-02,El Centro,25.7,Medio,18.0,Bajo,7,2,1,0,"mitigar, comunicar",True
+INM-00103,ZI-02,El Centro,21.4,Medio,15.8,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00104,ZI-02,El Carmen,37.5,Alto,20.5,Medio,8,2,0,1,"mitigar, mejorar, comunicar",True
+INM-00105,ZI-02,El Centro,23.5,Medio,17.7,Bajo,5,0,2,0,"mitigar, comunicar",True
+INM-00106,ZI-02,El Centro,12.3,Bajo,9.9,Bajo,3,0,0,0,mitigar,False
+INM-00107,ZI-02,El Carmen,21.0,Medio,16.8,Bajo,2,0,0,0,mitigar,True
+INM-00108,ZI-02,El Carmen,25.6,Medio,20.5,Medio,3,0,0,0,mitigar,False
+INM-00109,ZI-02,El Centro,18.6,Bajo,14.9,Bajo,4,2,0,0,mitigar,False
+INM-00110,ZI-02,El Centro,56.3,Crítico,29.4,Medio,5,2,0,1,"mitigar, mejorar, comunicar",True
+INM-00111,ZI-02,El Centro,28.9,Medio,20.8,Medio,6,0,1,0,"mitigar, comunicar",False
+INM-00112,ZI-02,El Centro,39.8,Alto,17.5,Bajo,5,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00113,ZI-02,El Centro,12.7,Bajo,10.2,Bajo,3,0,0,0,mitigar,False
+INM-00114,ZI-02,El Carmen,21.7,Medio,15.2,Bajo,5,1,1,0,"mitigar, comunicar",True
+INM-00115,ZI-02,El Centro,13.3,Bajo,10.6,Bajo,2,1,0,0,mitigar,False
+INM-00116,ZI-02,El Carmen,33.2,Medio,26.6,Medio,5,0,0,0,mitigar,False
+INM-00117,ZI-02,El Carmen,30.3,Medio,24.3,Medio,2,0,0,0,mitigar,False
+INM-00118,ZI-02,El Carmen,21.9,Medio,15.5,Bajo,4,1,1,0,"mitigar, comunicar",True
+INM-00119,ZI-02,El Carmen,13.2,Bajo,10.6,Bajo,3,0,0,0,mitigar,False
+INM-00120,ZI-02,El Centro,19.7,Bajo,14.8,Bajo,3,1,0,0,"mitigar, vigilar",False
+INM-00121,ZI-02,El Centro,14.1,Bajo,11.3,Bajo,2,2,0,0,mitigar,False
+INM-00122,ZI-02,El Centro,14.6,Bajo,11.7,Bajo,4,1,1,0,mitigar,False
+INM-00123,ZI-02,El Carmen,16.5,Bajo,13.2,Bajo,5,0,0,0,mitigar,False
+INM-00124,ZI-02,El Centro,38.3,Alto,18.7,Bajo,7,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00125,ZI-02,El Centro,20.8,Medio,15.1,Bajo,3,0,2,0,"mitigar, comunicar",True
+INM-00126,ZI-02,El Centro,27.9,Medio,20.7,Medio,6,1,0,0,"mitigar, comunicar",False
+INM-00127,ZI-02,El Carmen,28.5,Medio,20.0,Medio,4,2,0,0,"mitigar, comunicar",False
+INM-00128,ZI-02,El Centro,14.3,Bajo,11.4,Bajo,5,2,1,0,mitigar,False
+INM-00129,ZI-02,El Centro,39.3,Alto,15.7,Bajo,6,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00130,ZI-02,El Centro,44.3,Alto,31.4,Medio,8,2,1,0,"mitigar, comunicar",True
+INM-00131,ZI-02,El Centro,7.6,Bajo,6.1,Bajo,3,1,1,0,mitigar,False
+INM-00132,ZI-02,El Carmen,38.4,Alto,16.4,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00133,ZI-02,El Centro,18.6,Bajo,14.9,Bajo,3,0,1,0,mitigar,False
+INM-00134,ZI-02,El Centro,24.7,Medio,18.1,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00135,ZI-02,El Centro,22.9,Medio,18.3,Bajo,5,0,0,0,mitigar,True
+INM-00136,ZI-02,El Centro,9.7,Bajo,7.7,Bajo,5,1,0,0,mitigar,False
+INM-00137,ZI-02,El Carmen,55.3,Crítico,29.2,Medio,7,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00138,ZI-02,El Carmen,9.2,Bajo,7.3,Bajo,2,0,0,0,mitigar,False
+INM-00139,ZI-02,El Centro,15.9,Bajo,12.7,Bajo,7,2,1,0,mitigar,False
+INM-00140,ZI-02,El Centro,17.0,Bajo,13.6,Bajo,3,0,0,0,mitigar,False
+INM-00141,ZI-02,El Centro,26.7,Medio,19.7,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00142,ZI-02,El Centro,15.9,Bajo,12.8,Bajo,1,0,0,0,mitigar,False
+INM-00143,ZI-02,El Carmen,34.6,Medio,24.4,Medio,4,2,1,0,"mitigar, comunicar",False
+INM-00144,ZI-02,El Carmen,55.6,Crítico,0.0,Reubicado,5,3,0,0,"reubicar, mitigar",True
+INM-00145,ZI-02,El Centro,29.2,Medio,20.7,Medio,5,1,1,0,"mitigar, comunicar",False
+INM-00146,ZI-02,El Carmen,30.6,Medio,21.9,Medio,9,0,1,0,"mitigar, comunicar",False
+INM-00147,ZI-02,El Centro,16.8,Bajo,13.4,Bajo,2,1,0,0,mitigar,False
+INM-00148,ZI-02,El Centro,20.0,Medio,16.0,Bajo,6,0,0,0,mitigar,True
+INM-00149,ZI-02,El Centro,39.4,Alto,27.7,Medio,7,3,0,1,"mitigar, comunicar",True
+INM-00150,ZI-02,El Centro,23.1,Medio,17.0,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00151,ZI-03,Santa Inés,33.3,Medio,24.4,Medio,4,1,0,0,"mitigar, comunicar",False
+INM-00152,ZI-03,Santa Inés,29.3,Medio,21.3,Medio,3,1,1,0,"mitigar, comunicar",False
+INM-00153,ZI-03,Santa Inés,35.8,Alto,19.9,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00154,ZI-03,Santa Inés,66.1,Crítico,0.0,Reubicado,9,2,1,0,"reubicar, mitigar",True
+INM-00155,ZI-03,Santa Inés,8.3,Bajo,6.7,Bajo,3,1,0,0,mitigar,False
+INM-00156,ZI-03,Santa Inés,18.0,Bajo,14.4,Bajo,10,0,1,0,mitigar,False
+INM-00157,ZI-03,San Rafael,43.4,Alto,30.6,Medio,14,3,1,0,"mitigar, comunicar",True
+INM-00158,ZI-03,Santa Inés,7.2,Bajo,5.7,Bajo,2,0,1,0,mitigar,False
+INM-00159,ZI-03,San Rafael,29.0,Medio,21.1,Medio,7,2,1,0,"mitigar, comunicar",False
+INM-00160,ZI-03,Santa Inés,38.6,Alto,19.3,Bajo,11,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00161,ZI-03,San Rafael,20.0,Medio,14.2,Bajo,3,0,1,0,"mitigar, comunicar",True
+INM-00162,ZI-03,Santa Inés,36.0,Alto,20.7,Medio,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00163,ZI-03,Santa Inés,51.8,Crítico,0.0,Reubicado,12,1,2,0,"reubicar, mitigar",True
+INM-00164,ZI-03,San Rafael,16.6,Bajo,13.2,Bajo,5,2,0,0,mitigar,False
+INM-00165,ZI-03,Santa Inés,33.1,Medio,23.3,Medio,15,2,1,0,"mitigar, comunicar",False
+INM-00166,ZI-03,Santa Inés,40.2,Alto,28.6,Medio,7,3,0,0,"mitigar, comunicar",True
+INM-00167,ZI-03,San Rafael,12.7,Bajo,10.2,Bajo,5,2,1,1,mitigar,False
+INM-00168,ZI-03,Santa Inés,16.5,Bajo,13.2,Bajo,4,1,0,0,mitigar,False
+INM-00169,ZI-03,Santa Inés,48.2,Alto,26.9,Medio,8,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00170,ZI-03,San Rafael,42.5,Alto,24.2,Medio,6,1,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00171,ZI-03,San Rafael,26.6,Medio,18.5,Bajo,3,1,1,0,"mitigar, comunicar",True
+INM-00172,ZI-03,San Rafael,41.3,Alto,22.4,Medio,3,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00173,ZI-03,San Rafael,33.3,Medio,23.9,Medio,9,0,2,0,"mitigar, comunicar",False
+INM-00174,ZI-03,Santa Inés,46.6,Alto,26.6,Medio,7,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00175,ZI-03,San Rafael,9.5,Bajo,7.6,Bajo,0,0,0,0,mitigar,False
+INM-00176,ZI-03,San Rafael,6.8,Bajo,5.4,Bajo,0,0,0,0,mitigar,False
+INM-00177,ZI-03,Santa Inés,18.1,Bajo,14.5,Bajo,3,0,1,0,mitigar,False
+INM-00178,ZI-03,San Rafael,57.9,Crítico,0.0,Reubicado,12,1,3,0,"reubicar, mitigar",True
+INM-00179,ZI-03,San Rafael,16.5,Bajo,13.2,Bajo,2,1,0,0,mitigar,False
+INM-00180,ZI-03,San Rafael,20.5,Medio,15.2,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00181,ZI-03,Santa Inés,5.8,Bajo,4.5,Bajo,0,0,0,0,"mitigar, vigilar",False
+INM-00182,ZI-03,Santa Inés,36.1,Alto,17.7,Bajo,6,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00183,ZI-03,Santa Inés,12.4,Bajo,9.9,Bajo,5,0,0,0,mitigar,False
+INM-00184,ZI-03,Santa Inés,16.0,Bajo,12.8,Bajo,8,0,0,0,mitigar,False
+INM-00185,ZI-03,San Rafael,12.4,Bajo,9.9,Bajo,6,1,0,0,mitigar,False
+INM-00186,ZI-03,Santa Inés,34.0,Medio,25.9,Medio,4,1,0,0,"mitigar, comunicar",False
+INM-00187,ZI-03,San Rafael,33.9,Medio,24.9,Medio,6,1,0,0,"mitigar, comunicar",False
+INM-00188,ZI-03,Santa Inés,31.1,Medio,23.2,Medio,7,0,1,0,"mitigar, comunicar",False
+INM-00189,ZI-03,Santa Inés,14.3,Bajo,11.5,Bajo,3,0,1,0,mitigar,False
+INM-00190,ZI-03,Santa Inés,29.1,Medio,21.5,Medio,5,1,1,0,"mitigar, comunicar",False
+INM-00191,ZI-03,Santa Inés,36.3,Alto,19.7,Bajo,6,0,2,0,"mitigar, mejorar, comunicar",True
+INM-00192,ZI-03,San Rafael,7.2,Bajo,5.8,Bajo,1,0,0,0,mitigar,False
+INM-00193,ZI-03,Santa Inés,25.3,Medio,20.3,Medio,1,0,0,0,mitigar,False
+INM-00194,ZI-03,San Rafael,21.3,Medio,15.5,Bajo,6,2,1,0,"mitigar, comunicar",True
+INM-00195,ZI-03,San Rafael,36.9,Alto,26.6,Medio,5,1,1,0,"mitigar, comunicar",True
+INM-00196,ZI-03,San Rafael,37.6,Alto,17.5,Bajo,2,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00197,ZI-03,San Rafael,45.8,Alto,27.3,Medio,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00198,ZI-03,San Rafael,21.4,Medio,17.2,Bajo,4,0,0,0,mitigar,True
+INM-00199,ZI-03,San Rafael,50.1,Crítico,27.3,Medio,5,3,0,0,"mitigar, mejorar, comunicar",True
+INM-00200,ZI-03,San Rafael,4.9,Bajo,4.0,Bajo,2,1,0,0,mitigar,False
+INM-00201,ZI-04,Brisas del Sur,35.0,Alto,21.8,Medio,5,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00202,ZI-04,Brisas del Sur,31.5,Medio,25.2,Medio,5,0,0,0,mitigar,False
+INM-00203,ZI-04,Brisas del Sur,33.4,Medio,24.8,Medio,3,1,0,0,"mitigar, comunicar",False
+INM-00204,ZI-04,Brisas del Sur,36.3,Alto,19.3,Bajo,3,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00205,ZI-04,Brisas del Sur,46.6,Alto,28.4,Medio,19,1,1,1,"mitigar, mejorar, comunicar",True
+INM-00206,ZI-04,Brisas del Sur,18.5,Bajo,14.8,Bajo,5,1,1,0,mitigar,False
+INM-00207,ZI-04,Brisas del Sur,26.7,Medio,19.5,Bajo,7,1,0,0,"mitigar, comunicar",True
+INM-00208,ZI-04,Brisas del Sur,23.2,Medio,18.5,Bajo,3,0,0,0,mitigar,True
+INM-00209,ZI-04,Brisas del Sur,17.3,Bajo,13.9,Bajo,6,0,0,0,mitigar,False
+INM-00210,ZI-04,Los Almendros,14.2,Bajo,11.4,Bajo,4,0,0,0,mitigar,False
+INM-00211,ZI-04,Los Almendros,21.5,Medio,17.2,Bajo,2,0,0,0,mitigar,True
+INM-00212,ZI-04,Brisas del Sur,35.8,Alto,22.7,Medio,7,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00213,ZI-04,Brisas del Sur,16.4,Bajo,13.1,Bajo,14,5,2,0,mitigar,False
+INM-00214,ZI-04,Los Almendros,23.9,Medio,17.1,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00215,ZI-04,Brisas del Sur,42.3,Alto,20.3,Medio,3,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00216,ZI-04,Brisas del Sur,20.2,Medio,15.1,Bajo,3,0,1,0,"mitigar, comunicar",True
+INM-00217,ZI-04,Brisas del Sur,31.9,Medio,23.8,Medio,3,0,1,0,"mitigar, comunicar",False
+INM-00218,ZI-04,Los Almendros,21.3,Medio,15.8,Bajo,2,0,1,0,"mitigar, comunicar",True
+INM-00219,ZI-04,Brisas del Sur,29.7,Medio,22.0,Medio,3,1,0,0,"mitigar, comunicar",False
+INM-00220,ZI-04,Brisas del Sur,31.7,Medio,22.5,Medio,8,0,1,0,"mitigar, comunicar",False
+INM-00221,ZI-04,Los Almendros,21.3,Medio,17.0,Bajo,3,0,0,0,mitigar,True
+INM-00222,ZI-04,Los Almendros,24.8,Medio,19.8,Bajo,2,0,0,0,mitigar,True
+INM-00223,ZI-04,Brisas del Sur,19.6,Bajo,15.7,Bajo,6,1,1,0,mitigar,False
+INM-00224,ZI-04,Brisas del Sur,20.6,Medio,14.4,Bajo,6,0,0,1,"mitigar, comunicar",True
+INM-00225,ZI-04,Los Almendros,47.8,Alto,34.1,Medio,7,0,2,1,"mitigar, comunicar",True
+INM-00226,ZI-04,Los Almendros,46.7,Alto,23.0,Medio,10,3,0,1,"mitigar, mejorar, comunicar",True
+INM-00227,ZI-04,Brisas del Sur,48.7,Alto,27.8,Medio,6,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00228,ZI-04,Los Almendros,21.8,Medio,15.3,Bajo,3,3,0,0,"mitigar, comunicar",True
+INM-00229,ZI-04,Brisas del Sur,39.4,Alto,25.6,Medio,4,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00230,ZI-04,Los Almendros,46.6,Alto,25.8,Medio,6,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00231,ZI-04,Brisas del Sur,35.1,Alto,17.4,Bajo,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00232,ZI-04,Los Almendros,27.2,Medio,19.6,Bajo,5,1,1,0,"mitigar, comunicar",True
+INM-00233,ZI-04,Los Almendros,13.5,Bajo,10.8,Bajo,3,1,0,0,mitigar,False
+INM-00234,ZI-04,Brisas del Sur,15.8,Bajo,12.6,Bajo,4,3,0,0,mitigar,False
+INM-00235,ZI-04,Los Almendros,18.5,Bajo,14.8,Bajo,2,0,0,1,mitigar,False
+INM-00236,ZI-04,Los Almendros,32.9,Medio,25.4,Medio,2,0,0,0,"mitigar, vigilar",False
+INM-00237,ZI-04,Los Almendros,43.3,Alto,21.6,Medio,5,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00238,ZI-04,Los Almendros,64.5,Crítico,0.0,Reubicado,12,1,3,1,"reubicar, mitigar",True
+INM-00239,ZI-04,Brisas del Sur,36.7,Alto,22.8,Medio,7,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00240,ZI-04,Los Almendros,19.7,Bajo,15.7,Bajo,4,3,1,0,mitigar,False
+INM-00241,ZI-04,Brisas del Sur,14.9,Bajo,11.9,Bajo,4,1,0,0,mitigar,False
+INM-00242,ZI-04,Los Almendros,26.8,Medio,19.4,Bajo,6,1,0,0,"mitigar, comunicar",True
+INM-00243,ZI-04,Los Almendros,37.5,Alto,26.8,Medio,12,1,1,0,"mitigar, comunicar",True
+INM-00244,ZI-04,Los Almendros,34.9,Medio,25.8,Medio,6,1,1,0,"mitigar, comunicar",False
+INM-00245,ZI-04,Los Almendros,60.3,Crítico,0.0,Reubicado,9,2,1,1,"reubicar, mitigar",True
+INM-00246,ZI-04,Los Almendros,9.9,Bajo,7.9,Bajo,0,0,0,0,mitigar,False
+INM-00247,ZI-04,Brisas del Sur,33.6,Medio,24.4,Medio,5,1,0,0,"mitigar, comunicar",False
+INM-00248,ZI-04,Brisas del Sur,33.9,Medio,25.4,Medio,3,1,0,0,"mitigar, comunicar",False
+INM-00249,ZI-04,Los Almendros,43.5,Alto,23.8,Medio,2,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00250,ZI-04,Brisas del Sur,17.5,Bajo,14.0,Bajo,6,2,0,1,mitigar,False
+INM-00251,ZI-04,Los Almendros,23.2,Medio,18.6,Bajo,4,0,0,0,mitigar,True
+INM-00252,ZI-04,Brisas del Sur,72.6,Crítico,0.0,Reubicado,12,0,3,1,"reubicar, mitigar",True
+INM-00253,ZI-04,Los Almendros,60.4,Crítico,0.0,Reubicado,8,2,1,0,"reubicar, mitigar",True
+INM-00254,ZI-04,Los Almendros,21.3,Medio,15.5,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00255,ZI-04,Los Almendros,21.2,Medio,14.8,Bajo,4,2,1,0,"mitigar, comunicar",True
+INM-00256,ZI-04,Los Almendros,37.7,Alto,19.9,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00257,ZI-04,Brisas del Sur,26.6,Medio,19.4,Bajo,6,1,0,0,"mitigar, comunicar",True
+INM-00258,ZI-04,Los Almendros,8.3,Bajo,6.7,Bajo,1,0,0,0,mitigar,False
+INM-00259,ZI-04,Los Almendros,12.1,Bajo,9.7,Bajo,2,0,0,1,mitigar,False
+INM-00260,ZI-04,Los Almendros,31.8,Medio,23.6,Medio,2,1,0,0,"mitigar, comunicar",False
+INM-00261,ZI-04,Los Almendros,13.0,Bajo,10.4,Bajo,3,0,0,0,mitigar,False
+INM-00262,ZI-04,Los Almendros,17.8,Bajo,14.3,Bajo,3,1,0,0,mitigar,False
+INM-00263,ZI-04,Brisas del Sur,47.9,Alto,26.0,Medio,6,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00264,ZI-04,Los Almendros,51.1,Crítico,0.0,Reubicado,7,3,0,0,"reubicar, mitigar",True
+INM-00265,ZI-04,Brisas del Sur,10.6,Bajo,8.4,Bajo,2,0,0,0,mitigar,False
+INM-00266,ZI-04,Los Almendros,24.9,Medio,19.9,Bajo,6,0,0,0,mitigar,True
+INM-00267,ZI-04,Los Almendros,39.6,Alto,18.7,Bajo,5,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00268,ZI-04,Los Almendros,43.0,Alto,23.8,Medio,3,1,0,1,"mitigar, mejorar, comunicar",True
+INM-00269,ZI-04,Brisas del Sur,48.2,Alto,30.8,Medio,6,4,1,0,"mitigar, mejorar, comunicar",True
+INM-00270,ZI-04,Los Almendros,25.6,Medio,20.4,Medio,4,0,0,0,mitigar,False
+INM-00271,ZI-04,Brisas del Sur,11.0,Bajo,8.8,Bajo,1,0,1,0,mitigar,False
+INM-00272,ZI-04,Brisas del Sur,60.4,Crítico,0.0,Reubicado,7,1,1,0,"reubicar, mitigar",True
+INM-00273,ZI-04,Brisas del Sur,24.0,Medio,18.2,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00274,ZI-04,Brisas del Sur,33.0,Medio,23.6,Medio,9,4,0,0,"mitigar, comunicar",False
+INM-00275,ZI-04,Los Almendros,27.5,Medio,19.5,Bajo,17,6,1,0,"mitigar, comunicar",True
+INM-00276,ZI-04,Los Almendros,24.7,Medio,18.0,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00277,ZI-04,Brisas del Sur,29.9,Medio,22.4,Medio,4,0,1,0,"mitigar, comunicar",False
+INM-00278,ZI-04,Brisas del Sur,30.3,Medio,21.3,Medio,6,2,1,0,"mitigar, comunicar",False
+INM-00279,ZI-04,Los Almendros,30.4,Medio,21.5,Medio,5,2,0,0,"mitigar, comunicar",False
+INM-00280,ZI-04,Los Almendros,30.0,Medio,21.6,Medio,4,2,0,1,"mitigar, comunicar",False
+INM-00281,ZI-04,Brisas del Sur,25.8,Medio,18.0,Bajo,9,3,2,0,"mitigar, comunicar",True
+INM-00282,ZI-04,Los Almendros,27.0,Medio,19.8,Bajo,2,0,1,1,"mitigar, comunicar",True
+INM-00283,ZI-04,Brisas del Sur,9.8,Bajo,7.8,Bajo,4,0,0,1,mitigar,False
+INM-00284,ZI-04,Brisas del Sur,33.5,Medio,23.6,Medio,6,1,1,0,"mitigar, comunicar",False
+INM-00285,ZI-04,Brisas del Sur,21.0,Medio,14.6,Bajo,4,0,0,1,"mitigar, comunicar",True
+INM-00286,ZI-04,Brisas del Sur,17.6,Bajo,14.1,Bajo,1,1,0,0,mitigar,False
+INM-00287,ZI-04,Los Almendros,34.5,Medio,24.4,Medio,7,2,1,1,"mitigar, comunicar",False
+INM-00288,ZI-04,Los Almendros,12.5,Bajo,10.0,Bajo,4,2,0,0,mitigar,False
+INM-00289,ZI-04,Brisas del Sur,41.7,Alto,29.3,Medio,4,1,0,1,"mitigar, comunicar",True
+INM-00290,ZI-04,Los Almendros,51.9,Crítico,28.1,Medio,4,1,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00291,ZI-05,Villa Paraíso,81.2,Crítico,0.0,Reubicado,8,3,1,0,"reubicar, mitigar",True
+INM-00292,ZI-05,El Porvenir,3.3,Bajo,2.6,Bajo,0,0,0,0,mitigar,False
+INM-00293,ZI-05,Villa Paraíso,51.6,Crítico,0.0,Reubicado,14,1,1,0,"reubicar, mitigar",True
+INM-00294,ZI-05,El Porvenir,30.2,Medio,22.4,Medio,3,1,0,0,"mitigar, comunicar",False
+INM-00295,ZI-05,El Porvenir,37.5,Alto,26.9,Medio,8,0,2,0,"mitigar, comunicar",True
+INM-00296,ZI-05,Villa Paraíso,51.3,Crítico,0.0,Reubicado,7,2,1,0,"reubicar, mitigar",True
+INM-00297,ZI-05,El Porvenir,32.7,Medio,24.1,Medio,2,1,0,0,"mitigar, comunicar",False
+INM-00298,ZI-05,Villa Paraíso,14.1,Bajo,11.3,Bajo,4,0,1,0,mitigar,False
+INM-00299,ZI-05,El Porvenir,10.2,Bajo,8.2,Bajo,3,0,0,0,mitigar,False
+INM-00300,ZI-05,Villa Paraíso,32.2,Medio,23.5,Medio,3,0,1,0,"mitigar, comunicar",False
+INM-00301,ZI-05,Villa Paraíso,46.0,Alto,22.2,Medio,7,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00302,ZI-05,El Porvenir,24.0,Medio,17.8,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00303,ZI-05,Villa Paraíso,38.2,Alto,21.3,Medio,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00304,ZI-05,El Porvenir,19.0,Bajo,15.2,Bajo,1,1,0,0,mitigar,False
+INM-00305,ZI-05,El Porvenir,38.7,Alto,24.7,Medio,8,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00306,ZI-05,Villa Paraíso,39.9,Alto,21.1,Medio,6,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00307,ZI-05,Villa Paraíso,23.8,Medio,17.3,Bajo,2,0,0,1,"mitigar, comunicar",True
+INM-00308,ZI-05,Villa Paraíso,28.5,Medio,20.3,Medio,4,1,2,0,"mitigar, comunicar",False
+INM-00309,ZI-05,Villa Paraíso,40.6,Alto,22.1,Medio,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00310,ZI-05,Villa Paraíso,30.7,Medio,21.7,Medio,9,2,1,0,"mitigar, comunicar",False
+INM-00311,ZI-05,El Porvenir,25.8,Medio,20.6,Medio,1,0,0,0,mitigar,False
+INM-00312,ZI-05,Villa Paraíso,15.2,Bajo,12.1,Bajo,1,0,0,0,mitigar,False
+INM-00313,ZI-05,El Porvenir,39.6,Alto,28.3,Medio,5,0,2,0,"mitigar, comunicar",True
+INM-00314,ZI-05,El Porvenir,16.8,Bajo,13.4,Bajo,8,0,1,0,mitigar,False
+INM-00315,ZI-05,Villa Paraíso,73.3,Crítico,0.0,Reubicado,10,2,1,0,"reubicar, mitigar",True
+INM-00316,ZI-05,Villa Paraíso,4.4,Bajo,3.5,Bajo,0,0,0,0,mitigar,False
+INM-00317,ZI-05,Villa Paraíso,17.4,Bajo,13.9,Bajo,4,0,0,0,mitigar,False
+INM-00318,ZI-05,Villa Paraíso,50.2,Crítico,28.2,Medio,10,2,0,1,"mitigar, mejorar, comunicar",True
+INM-00319,ZI-05,El Porvenir,8.2,Bajo,6.6,Bajo,0,0,0,0,mitigar,False
+INM-00320,ZI-05,El Porvenir,27.1,Medio,20.3,Medio,2,1,0,0,"mitigar, comunicar",False
+INM-00321,ZI-05,El Porvenir,23.0,Medio,18.4,Bajo,1,0,0,0,mitigar,True
+INM-00322,ZI-05,Villa Paraíso,40.3,Alto,20.7,Medio,7,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00323,ZI-05,Villa Paraíso,10.5,Bajo,8.4,Bajo,3,1,0,0,mitigar,False
+INM-00324,ZI-05,El Porvenir,40.0,Alto,28.7,Medio,7,0,1,0,"mitigar, comunicar",True
+INM-00325,ZI-05,El Porvenir,54.0,Crítico,26.7,Medio,5,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00326,ZI-05,Villa Paraíso,39.1,Alto,22.7,Medio,8,5,1,1,"mitigar, mejorar, comunicar",True
+INM-00327,ZI-05,Villa Paraíso,55.9,Crítico,0.0,Reubicado,5,2,0,0,"reubicar, mitigar",True
+INM-00328,ZI-05,El Porvenir,37.2,Alto,20.8,Medio,6,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00329,ZI-05,Villa Paraíso,75.2,Crítico,0.0,Reubicado,13,0,3,0,"reubicar, mitigar",True
+INM-00330,ZI-05,Villa Paraíso,9.6,Bajo,7.7,Bajo,4,0,0,0,mitigar,False
+INM-00331,ZI-05,El Porvenir,35.2,Alto,18.4,Bajo,5,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00332,ZI-05,El Porvenir,16.3,Bajo,13.1,Bajo,3,1,0,0,mitigar,False
+INM-00333,ZI-05,El Porvenir,34.7,Medio,25.2,Medio,11,2,1,0,"mitigar, comunicar",False
+INM-00334,ZI-05,Villa Paraíso,23.7,Medio,17.4,Bajo,4,2,0,0,"mitigar, comunicar",True
+INM-00335,ZI-05,El Porvenir,28.8,Medio,21.4,Medio,6,1,0,0,"mitigar, comunicar",False
+INM-00336,ZI-05,El Porvenir,18.4,Bajo,14.7,Bajo,9,1,0,0,mitigar,False
+INM-00337,ZI-05,El Porvenir,25.8,Medio,20.6,Medio,5,0,0,0,mitigar,False
+INM-00338,ZI-05,El Porvenir,32.5,Medio,23.7,Medio,6,1,0,0,"mitigar, comunicar",False
+INM-00339,ZI-05,Villa Paraíso,33.7,Medio,23.9,Medio,15,4,2,0,"mitigar, comunicar",False
+INM-00340,ZI-05,El Porvenir,35.4,Alto,21.8,Medio,6,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00341,ZI-05,El Porvenir,22.5,Medio,18.0,Bajo,3,0,0,0,mitigar,True
+INM-00342,ZI-05,Villa Paraíso,12.0,Bajo,9.6,Bajo,5,0,0,0,mitigar,False
+INM-00343,ZI-05,El Porvenir,50.8,Crítico,0.0,Reubicado,7,2,0,0,"reubicar, mitigar",True
+INM-00344,ZI-05,El Porvenir,45.5,Alto,27.0,Medio,2,0,1,1,"mitigar, mejorar, vigilar, comunicar",True
+INM-00345,ZI-05,Villa Paraíso,8.5,Bajo,6.8,Bajo,4,2,0,0,mitigar,False
+INM-00346,ZI-05,El Porvenir,33.7,Medio,24.0,Medio,13,1,1,0,"mitigar, comunicar",False
+INM-00347,ZI-05,Villa Paraíso,35.5,Alto,22.6,Medio,5,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00348,ZI-05,Villa Paraíso,49.8,Alto,31.3,Medio,10,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00349,ZI-05,El Porvenir,44.6,Alto,25.7,Medio,10,1,1,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00350,ZI-05,El Porvenir,27.6,Medio,20.1,Medio,5,1,1,0,"mitigar, comunicar",False
+INM-00351,ZI-05,El Porvenir,37.0,Alto,15.2,Bajo,4,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00352,ZI-05,El Porvenir,84.3,Crítico,0.0,Reubicado,15,3,1,0,"reubicar, mitigar",True
+INM-00353,ZI-05,Villa Paraíso,37.9,Alto,24.4,Medio,9,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00354,ZI-05,Villa Paraíso,32.2,Medio,24.2,Medio,7,2,0,0,"mitigar, comunicar",False
+INM-00355,ZI-05,Villa Paraíso,22.1,Medio,16.2,Bajo,13,3,0,0,"mitigar, comunicar",True
+INM-00356,ZI-05,Villa Paraíso,44.1,Alto,26.1,Medio,4,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00357,ZI-05,El Porvenir,42.5,Alto,23.0,Medio,6,0,2,0,"mitigar, mejorar, comunicar",True
+INM-00358,ZI-05,Villa Paraíso,64.7,Crítico,0.0,Reubicado,7,1,1,0,"reubicar, mitigar",True
+INM-00359,ZI-05,Villa Paraíso,33.5,Medio,24.0,Medio,11,1,2,0,"mitigar, comunicar",False
+INM-00360,ZI-05,Villa Paraíso,30.4,Medio,22.8,Medio,3,1,1,0,"mitigar, comunicar",False
+INM-00361,ZI-05,El Porvenir,24.7,Medio,17.2,Bajo,6,1,2,0,"mitigar, comunicar",True
+INM-00362,ZI-05,Villa Paraíso,26.3,Medio,19.1,Bajo,6,1,0,0,"mitigar, comunicar",True
+INM-00363,ZI-05,El Porvenir,32.5,Medio,24.1,Medio,6,1,0,0,"mitigar, comunicar",False
+INM-00364,ZI-05,El Porvenir,26.1,Medio,19.2,Bajo,7,1,1,0,"mitigar, comunicar",True
+INM-00365,ZI-05,Villa Paraíso,29.5,Medio,23.6,Medio,2,0,0,0,mitigar,False
+INM-00366,ZI-05,El Porvenir,52.3,Crítico,25.2,Medio,5,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00367,ZI-05,Villa Paraíso,21.4,Medio,17.1,Bajo,6,0,0,0,mitigar,True
+INM-00368,ZI-05,Villa Paraíso,27.2,Medio,19.2,Bajo,3,1,2,0,"mitigar, comunicar",True
+INM-00369,ZI-05,El Porvenir,18.5,Bajo,14.8,Bajo,3,1,0,0,mitigar,False
+INM-00370,ZI-05,Villa Paraíso,13.9,Bajo,11.1,Bajo,3,0,0,0,mitigar,False
+INM-00371,ZI-05,El Porvenir,20.0,Medio,14.2,Bajo,11,2,2,0,"mitigar, comunicar",True
+INM-00372,ZI-05,Villa Paraíso,32.3,Medio,23.8,Medio,4,2,0,0,"mitigar, comunicar",False
+INM-00373,ZI-05,El Porvenir,38.4,Alto,18.4,Bajo,2,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00374,ZI-05,El Porvenir,35.6,Alto,18.6,Bajo,10,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00375,ZI-05,Villa Paraíso,34.1,Medio,24.5,Medio,3,1,0,0,"mitigar, comunicar",False
+INM-00376,ZI-06,Puerto Nuevo,32.0,Medio,25.6,Medio,9,0,0,0,mitigar,False
+INM-00377,ZI-06,Puerto Nuevo,37.4,Alto,19.5,Bajo,3,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00378,ZI-06,Puerto Nuevo,31.1,Medio,22.0,Medio,6,1,1,0,"mitigar, comunicar",False
+INM-00379,ZI-06,Puerto Nuevo,59.0,Crítico,0.0,Reubicado,13,2,1,0,"reubicar, mitigar",True
+INM-00380,ZI-06,Puerto Nuevo,36.3,Alto,26.0,Medio,5,2,0,0,"mitigar, comunicar",True
+INM-00381,ZI-06,Puerto Nuevo,22.8,Medio,16.8,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00382,ZI-06,Puerto Nuevo,24.7,Medio,18.0,Bajo,6,1,0,0,"mitigar, comunicar",True
+INM-00383,ZI-06,Puerto Nuevo,3.5,Bajo,2.8,Bajo,1,0,0,0,mitigar,False
+INM-00384,ZI-06,Puerto Nuevo,20.6,Medio,15.2,Bajo,10,1,1,0,"mitigar, comunicar",True
+INM-00385,ZI-06,Puerto Nuevo,33.5,Medio,25.0,Medio,2,1,0,0,"mitigar, comunicar",False
+INM-00386,ZI-06,Puerto Nuevo,14.2,Bajo,11.4,Bajo,2,1,1,0,mitigar,False
+INM-00387,ZI-06,Puerto Nuevo,41.5,Alto,20.3,Medio,6,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00388,ZI-06,Puerto Nuevo,36.7,Alto,21.5,Medio,9,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00389,ZI-06,Puerto Nuevo,40.8,Alto,18.6,Bajo,4,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00390,ZI-06,Puerto Nuevo,29.8,Medio,21.9,Medio,3,0,1,0,"mitigar, comunicar",False
+INM-00391,ZI-06,Puerto Nuevo,19.5,Bajo,15.6,Bajo,4,0,1,0,mitigar,False
+INM-00392,ZI-06,Puerto Nuevo,35.6,Alto,18.3,Bajo,6,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00393,ZI-06,Puerto Nuevo,22.5,Medio,16.2,Bajo,3,1,1,0,"mitigar, comunicar",True
+INM-00394,ZI-06,Puerto Nuevo,9.3,Bajo,7.4,Bajo,2,2,0,0,mitigar,False
+INM-00395,ZI-06,Puerto Nuevo,9.5,Bajo,7.6,Bajo,4,1,1,1,mitigar,False
+INM-00396,ZI-06,Puerto Nuevo,13.8,Bajo,11.0,Bajo,1,0,0,0,mitigar,False
+INM-00397,ZI-06,Puerto Nuevo,51.0,Crítico,29.7,Medio,7,3,0,0,"mitigar, mejorar, comunicar",True
+INM-00398,ZI-06,Puerto Nuevo,13.5,Bajo,10.8,Bajo,3,0,1,0,mitigar,False
+INM-00399,ZI-06,Puerto Nuevo,32.3,Medio,23.5,Medio,10,0,2,0,"mitigar, comunicar",False
+INM-00400,ZI-06,Puerto Nuevo,19.2,Bajo,15.4,Bajo,5,2,0,0,mitigar,False
+INM-00401,ZI-06,Puerto Nuevo,38.8,Alto,20.1,Medio,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00402,ZI-06,Puerto Nuevo,13.6,Bajo,10.9,Bajo,5,1,0,0,mitigar,False
+INM-00403,ZI-06,Puerto Nuevo,20.4,Medio,16.3,Bajo,3,0,0,0,mitigar,True
+INM-00404,ZI-06,Puerto Nuevo,35.3,Alto,17.7,Bajo,5,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00405,ZI-06,Puerto Nuevo,61.5,Crítico,0.0,Reubicado,9,2,1,0,"reubicar, mitigar",True
+INM-00406,ZI-06,Puerto Nuevo,24.9,Medio,18.7,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00407,ZI-06,Puerto Nuevo,7.0,Bajo,5.6,Bajo,4,1,0,0,mitigar,False
+INM-00408,ZI-06,Puerto Nuevo,16.8,Bajo,13.5,Bajo,4,1,2,0,mitigar,False
+INM-00409,ZI-06,Puerto Nuevo,35.0,Alto,18.1,Bajo,8,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00410,ZI-06,Puerto Nuevo,62.2,Crítico,0.0,Reubicado,7,0,0,1,"reubicar, mitigar",True
+INM-00411,ZI-06,Puerto Nuevo,48.9,Alto,34.3,Medio,13,2,2,0,"mitigar, comunicar",True
+INM-00412,ZI-06,Puerto Nuevo,26.0,Medio,18.4,Bajo,6,1,1,0,"mitigar, comunicar",True
+INM-00413,ZI-06,Puerto Nuevo,16.9,Bajo,13.6,Bajo,4,1,0,0,mitigar,False
+INM-00414,ZI-06,Puerto Nuevo,36.0,Alto,24.8,Medio,5,1,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00415,ZI-06,Puerto Nuevo,12.4,Bajo,9.9,Bajo,4,1,0,0,mitigar,False
+INM-00416,ZI-06,Puerto Nuevo,34.9,Medio,26.4,Medio,4,1,0,0,"mitigar, comunicar",False
+INM-00417,ZI-06,Puerto Nuevo,14.9,Bajo,11.9,Bajo,1,0,0,0,mitigar,False
+INM-00418,ZI-06,Puerto Nuevo,38.3,Alto,22.2,Medio,13,4,2,0,"mitigar, mejorar, comunicar",True
+INM-00419,ZI-06,Puerto Nuevo,14.5,Bajo,11.6,Bajo,3,0,1,0,mitigar,False
+INM-00420,ZI-06,Puerto Nuevo,41.8,Alto,26.7,Medio,7,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00421,ZI-07,Las Garzas,65.7,Crítico,0.0,Reubicado,13,0,2,1,"reubicar, mitigar",True
+INM-00422,ZI-07,Las Garzas,38.2,Alto,20.8,Medio,6,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00423,ZI-07,Las Garzas,40.5,Alto,29.1,Medio,6,2,0,0,"mitigar, comunicar",True
+INM-00424,ZI-07,Las Garzas,26.7,Medio,19.4,Bajo,6,1,0,0,"mitigar, comunicar",True
+INM-00425,ZI-07,Las Garzas,5.0,Bajo,4.0,Bajo,2,1,0,0,mitigar,False
+INM-00426,ZI-07,Las Garzas,22.5,Medio,18.0,Bajo,1,0,0,0,mitigar,True
+INM-00427,ZI-07,Las Garzas,61.0,Crítico,0.0,Reubicado,10,0,1,0,"reubicar, mitigar",True
+INM-00428,ZI-07,Las Garzas,18.6,Bajo,14.8,Bajo,4,1,1,0,mitigar,False
+INM-00429,ZI-07,Las Garzas,18.8,Bajo,15.0,Bajo,3,1,1,0,mitigar,False
+INM-00430,ZI-07,Las Garzas,65.9,Crítico,0.0,Reubicado,8,2,1,0,"reubicar, mitigar",True
+INM-00431,ZI-07,Las Garzas,26.8,Medio,21.4,Medio,3,0,0,0,mitigar,False
+INM-00432,ZI-07,Las Garzas,21.7,Medio,15.6,Bajo,3,3,0,0,"mitigar, comunicar",True
+INM-00433,ZI-07,Las Garzas,44.6,Alto,21.8,Medio,2,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00434,ZI-07,Las Garzas,24.9,Medio,17.9,Bajo,3,0,1,0,"mitigar, comunicar",True
+INM-00435,ZI-07,Las Garzas,40.6,Alto,17.4,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00436,ZI-07,Las Garzas,21.4,Medio,15.9,Bajo,1,1,0,0,"mitigar, comunicar",True
+INM-00437,ZI-07,Las Garzas,42.1,Alto,21.5,Medio,2,0,0,1,"mitigar, mejorar, comunicar",True
+INM-00438,ZI-07,Las Garzas,46.4,Alto,26.1,Medio,3,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00439,ZI-07,Las Garzas,45.2,Alto,20.9,Medio,4,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00440,ZI-07,Las Garzas,67.8,Crítico,0.0,Reubicado,12,1,3,0,"reubicar, mitigar",True
+INM-00441,ZI-07,Las Garzas,46.0,Alto,32.6,Medio,6,0,3,1,"mitigar, comunicar",True
+INM-00442,ZI-07,Las Garzas,27.8,Medio,22.3,Medio,3,0,0,0,mitigar,False
+INM-00443,ZI-07,Las Garzas,78.3,Crítico,0.0,Reubicado,12,3,0,0,"reubicar, mitigar",True
+INM-00444,ZI-07,Las Garzas,25.1,Medio,17.7,Bajo,6,2,0,0,"mitigar, comunicar",True
+INM-00445,ZI-07,Las Garzas,12.4,Bajo,9.9,Bajo,3,0,0,0,mitigar,False
+INM-00446,ZI-07,Las Garzas,17.0,Bajo,13.6,Bajo,6,3,0,0,mitigar,False
+INM-00447,ZI-07,Las Garzas,50.5,Crítico,26.0,Medio,6,3,2,0,"mitigar, mejorar, comunicar",True
+INM-00448,ZI-07,Las Garzas,28.5,Medio,21.0,Medio,3,2,1,0,"mitigar, comunicar",False
+INM-00449,ZI-07,Las Garzas,26.0,Medio,19.2,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00450,ZI-07,Las Garzas,38.0,Alto,18.0,Bajo,3,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00451,ZI-07,Las Garzas,42.1,Alto,23.2,Medio,4,1,1,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00452,ZI-07,Las Garzas,22.6,Medio,18.0,Bajo,4,0,0,0,mitigar,True
+INM-00453,ZI-07,Las Garzas,23.3,Medio,17.0,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00454,ZI-07,Las Garzas,29.5,Medio,21.0,Medio,2,1,1,0,"mitigar, comunicar",False
+INM-00455,ZI-07,Las Garzas,50.0,Crítico,30.0,Medio,6,0,2,0,"mitigar, mejorar, comunicar",True
+INM-00456,ZI-07,Las Garzas,31.8,Medio,24.0,Medio,7,1,1,0,"mitigar, comunicar",False
+INM-00457,ZI-07,Las Garzas,36.0,Alto,18.8,Bajo,2,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00458,ZI-07,Las Garzas,50.4,Crítico,0.0,Reubicado,6,3,0,0,"reubicar, mitigar",True
+INM-00459,ZI-07,Las Garzas,11.3,Bajo,9.0,Bajo,3,0,0,0,mitigar,False
+INM-00460,ZI-07,Las Garzas,21.8,Medio,15.6,Bajo,4,2,0,1,"mitigar, comunicar",True
+INM-00461,ZI-07,Las Garzas,22.4,Medio,16.7,Bajo,5,1,0,1,"mitigar, comunicar",True
+INM-00462,ZI-07,Las Garzas,15.6,Bajo,12.5,Bajo,10,1,0,0,mitigar,False
+INM-00463,ZI-07,Las Garzas,14.0,Bajo,11.2,Bajo,4,0,0,0,mitigar,False
+INM-00464,ZI-07,Las Garzas,53.5,Crítico,0.0,Reubicado,9,3,0,0,"reubicar, mitigar",True
+INM-00465,ZI-07,Las Garzas,18.7,Bajo,15.0,Bajo,2,0,0,0,mitigar,False
+INM-00466,ZI-07,Las Garzas,31.9,Medio,23.9,Medio,6,1,0,0,"mitigar, comunicar",False
+INM-00467,ZI-07,Las Garzas,21.3,Medio,15.6,Bajo,3,0,0,1,"mitigar, comunicar",True
+INM-00468,ZI-07,Las Garzas,12.9,Bajo,10.3,Bajo,1,0,0,0,mitigar,False
+INM-00469,ZI-07,Las Garzas,26.6,Medio,19.5,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00470,ZI-07,Las Garzas,50.3,Crítico,0.0,Reubicado,3,0,2,0,"reubicar, mitigar",True
+INM-00471,ZI-07,Las Garzas,19.7,Bajo,15.8,Bajo,4,0,0,0,mitigar,False
+INM-00472,ZI-07,Las Garzas,40.0,Alto,22.6,Medio,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00473,ZI-07,Las Garzas,77.7,Crítico,0.0,Reubicado,12,3,3,0,"reubicar, mitigar",True
+INM-00474,ZI-07,Las Garzas,7.7,Bajo,6.2,Bajo,2,0,0,0,mitigar,False
+INM-00475,ZI-07,Las Garzas,51.6,Crítico,0.0,Reubicado,4,1,1,0,"reubicar, mitigar",True
+INM-00476,ZI-07,Las Garzas,24.6,Medio,19.7,Bajo,4,0,0,0,mitigar,True
+INM-00477,ZI-07,Las Garzas,49.2,Alto,34.8,Medio,9,2,1,0,"mitigar, comunicar",True
+INM-00478,ZI-07,Las Garzas,37.4,Alto,26.8,Medio,5,0,1,0,"mitigar, comunicar",True
+INM-00479,ZI-07,Las Garzas,37.5,Alto,21.7,Medio,2,0,1,1,"mitigar, mejorar, comunicar",True
+INM-00480,ZI-07,Las Garzas,20.7,Medio,15.0,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00481,ZD-01,Alto Bonito,37.1,Alto,11.9,Bajo,3,0,0,1,"mitigar, mejorar, comunicar",True
+INM-00482,ZD-01,Alto Bonito,33.0,Medio,15.5,Bajo,5,0,0,0,mitigar,True
+INM-00483,ZD-01,Alto Bonito,74.1,Crítico,21.9,Medio,11,4,2,1,"mitigar, mejorar, comunicar",True
+INM-00484,ZD-01,Alto Bonito,13.4,Bajo,6.0,Bajo,5,1,0,0,mitigar,False
+INM-00485,ZD-01,Alto Bonito,14.4,Bajo,6.9,Bajo,0,0,0,0,mitigar,False
+INM-00486,ZD-01,Alto Bonito,19.0,Bajo,9.5,Bajo,4,0,0,0,mitigar,False
+INM-00487,ZD-01,Alto Bonito,55.8,Crítico,14.8,Bajo,6,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00488,ZD-01,Alto Bonito,27.8,Medio,11.5,Bajo,11,2,0,0,"mitigar, comunicar",True
+INM-00489,ZD-01,Alto Bonito,4.4,Bajo,2.2,Bajo,0,0,0,0,mitigar,False
+INM-00490,ZD-01,Alto Bonito,21.3,Medio,9.2,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00491,ZD-01,Alto Bonito,16.9,Bajo,8.0,Bajo,7,1,1,0,mitigar,False
+INM-00492,ZD-01,Alto Bonito,17.1,Bajo,8.0,Bajo,7,1,1,0,mitigar,False
+INM-00493,ZD-01,Alto Bonito,66.2,Crítico,22.6,Medio,9,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00494,ZD-01,Alto Bonito,30.4,Medio,13.4,Bajo,2,0,1,0,"mitigar, comunicar",True
+INM-00495,ZD-01,Alto Bonito,13.6,Bajo,6.8,Bajo,2,1,1,0,mitigar,False
+INM-00496,ZD-01,Alto Bonito,9.7,Bajo,4.6,Bajo,0,0,0,0,mitigar,False
+INM-00497,ZD-01,Alto Bonito,20.7,Medio,9.4,Bajo,11,2,3,0,"mitigar, comunicar",True
+INM-00498,ZD-01,Alto Bonito,57.2,Crítico,17.9,Bajo,11,3,1,0,"mitigar, mejorar, comunicar",True
+INM-00499,ZD-01,Alto Bonito,40.1,Alto,12.5,Bajo,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00500,ZD-01,Alto Bonito,15.9,Bajo,7.3,Bajo,5,1,0,0,mitigar,False
+INM-00501,ZD-01,Alto Bonito,11.8,Bajo,5.5,Bajo,1,0,0,0,mitigar,False
+INM-00502,ZD-01,Alto Bonito,15.3,Bajo,7.7,Bajo,2,1,1,0,mitigar,False
+INM-00503,ZD-01,Alto Bonito,15.8,Bajo,7.3,Bajo,5,0,1,0,mitigar,False
+INM-00504,ZD-01,Alto Bonito,14.6,Bajo,7.3,Bajo,4,1,0,0,mitigar,False
+INM-00505,ZD-01,Alto Bonito,14.2,Bajo,6.7,Bajo,2,1,0,0,mitigar,False
+INM-00506,ZD-01,Alto Bonito,37.4,Alto,9.3,Bajo,6,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00507,ZD-01,Alto Bonito,34.1,Medio,15.1,Bajo,4,0,1,0,"mitigar, comunicar",True
+INM-00508,ZD-01,Alto Bonito,62.8,Crítico,19.5,Bajo,8,4,0,0,"mitigar, mejorar, comunicar",True
+INM-00509,ZD-01,Alto Bonito,44.9,Alto,17.1,Bajo,7,0,3,0,"mitigar, mejorar, comunicar",True
+INM-00510,ZD-01,Alto Bonito,59.2,Crítico,19.1,Bajo,5,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00511,ZD-01,Alto Bonito,11.8,Bajo,5.5,Bajo,4,0,0,0,mitigar,False
+INM-00512,ZD-01,Alto Bonito,17.5,Bajo,8.2,Bajo,4,0,1,0,mitigar,False
+INM-00513,ZD-01,Alto Bonito,22.4,Medio,10.5,Bajo,2,0,0,0,mitigar,True
+INM-00514,ZD-01,Alto Bonito,24.3,Medio,10.3,Bajo,5,1,2,0,"mitigar, comunicar",True
+INM-00515,ZD-01,Alto Bonito,30.1,Medio,12.7,Bajo,3,1,0,1,"mitigar, comunicar",True
+INM-00516,ZD-01,Alto Bonito,34.0,Medio,15.2,Bajo,7,2,1,0,"mitigar, comunicar",True
+INM-00517,ZD-01,Alto Bonito,33.0,Medio,13.9,Bajo,2,0,1,1,"mitigar, comunicar",True
+INM-00518,ZD-01,Alto Bonito,15.3,Bajo,7.3,Bajo,4,2,0,0,mitigar,False
+INM-00519,ZD-01,Alto Bonito,15.8,Bajo,7.3,Bajo,7,0,1,0,mitigar,False
+INM-00520,ZD-01,Alto Bonito,21.0,Medio,10.5,Bajo,4,0,0,0,mitigar,True
+INM-00521,ZD-01,Alto Bonito,18.0,Bajo,9.0,Bajo,6,1,0,0,mitigar,False
+INM-00522,ZD-01,Alto Bonito,33.6,Medio,14.3,Bajo,3,2,0,0,"mitigar, comunicar",True
+INM-00523,ZD-01,Alto Bonito,25.6,Medio,10.8,Bajo,5,1,1,1,"mitigar, comunicar",True
+INM-00524,ZD-01,Alto Bonito,59.7,Crítico,19.0,Bajo,10,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00525,ZD-01,Alto Bonito,7.5,Bajo,3.4,Bajo,1,1,0,0,mitigar,False
+INM-00526,ZD-01,Alto Bonito,27.3,Medio,12.0,Bajo,4,0,1,0,"mitigar, comunicar",True
+INM-00527,ZD-01,Alto Bonito,25.5,Medio,10.6,Bajo,8,1,1,0,"mitigar, comunicar",True
+INM-00528,ZD-01,Alto Bonito,43.0,Alto,13.9,Bajo,9,2,2,0,"mitigar, mejorar, comunicar",True
+INM-00529,ZD-01,Alto Bonito,36.1,Alto,14.2,Bajo,5,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00530,ZD-01,Alto Bonito,23.5,Medio,10.9,Bajo,4,0,0,0,mitigar,True
+INM-00531,ZD-01,Alto Bonito,35.4,Alto,11.5,Bajo,9,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00532,ZD-01,Alto Bonito,59.7,Crítico,18.6,Bajo,8,1,2,0,"mitigar, mejorar, comunicar",True
+INM-00533,ZD-01,Alto Bonito,28.3,Medio,12.2,Bajo,3,0,1,0,"mitigar, comunicar",True
+INM-00534,ZD-01,Alto Bonito,44.0,Alto,16.2,Bajo,9,1,2,0,"mitigar, mejorar, comunicar",True
+INM-00535,ZD-01,Alto Bonito,39.0,Alto,13.5,Bajo,3,0,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00536,ZD-01,Alto Bonito,6.8,Bajo,3.1,Bajo,3,0,1,0,mitigar,False
+INM-00537,ZD-01,Alto Bonito,15.4,Bajo,7.1,Bajo,4,1,0,0,mitigar,False
+INM-00538,ZD-01,Alto Bonito,14.3,Bajo,6.8,Bajo,5,1,1,0,mitigar,False
+INM-00539,ZD-01,Alto Bonito,73.5,Crítico,22.1,Medio,8,3,1,1,"mitigar, mejorar, comunicar",True
+INM-00540,ZD-01,Alto Bonito,22.7,Medio,9.7,Bajo,5,0,1,0,"mitigar, comunicar",True
+INM-00541,ZD-01,Alto Bonito,22.3,Medio,9.9,Bajo,2,0,1,0,"mitigar, comunicar",True
+INM-00542,ZD-01,Alto Bonito,30.2,Medio,12.6,Bajo,4,0,1,0,"mitigar, comunicar",True
+INM-00543,ZD-01,Alto Bonito,22.3,Medio,9.2,Bajo,4,1,1,0,"mitigar, comunicar",True
+INM-00544,ZD-01,Alto Bonito,72.2,Crítico,24.4,Medio,9,2,2,1,"mitigar, mejorar, comunicar",True
+INM-00545,ZD-01,Alto Bonito,28.2,Medio,11.7,Bajo,6,3,0,0,"mitigar, vigilar, comunicar",True
+INM-00546,ZD-01,Alto Bonito,20.0,Medio,9.2,Bajo,3,2,0,0,"mitigar, comunicar",True
+INM-00547,ZD-01,Alto Bonito,39.9,Alto,10.9,Bajo,3,0,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00548,ZD-01,Alto Bonito,71.8,Crítico,20.4,Medio,8,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00549,ZD-01,Alto Bonito,38.7,Alto,13.5,Bajo,6,1,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00550,ZD-01,Alto Bonito,72.2,Crítico,25.4,Medio,11,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00551,ZD-02,Loma Verde,15.5,Bajo,7.2,Bajo,2,1,0,0,mitigar,False
+INM-00552,ZD-02,Loma Verde,26.0,Medio,11.6,Bajo,6,1,0,0,"mitigar, comunicar",True
+INM-00553,ZD-02,Loma Verde,59.1,Crítico,17.8,Bajo,5,0,2,0,"mitigar, mejorar, comunicar",True
+INM-00554,ZD-02,Loma Verde,10.0,Bajo,4.6,Bajo,3,1,0,0,mitigar,False
+INM-00555,ZD-02,Loma Verde,25.5,Medio,11.5,Bajo,4,2,0,1,"mitigar, comunicar",True
+INM-00556,ZD-02,Loma Verde,21.1,Medio,9.4,Bajo,4,0,0,0,mitigar,True
+INM-00557,ZD-02,Loma Verde,17.7,Bajo,8.0,Bajo,7,0,0,0,mitigar,False
+INM-00558,ZD-02,Loma Verde,35.1,Alto,9.7,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00559,ZD-02,Loma Verde,12.3,Bajo,5.8,Bajo,1,0,0,0,mitigar,False
+INM-00560,ZD-02,Loma Verde,21.8,Medio,9.5,Bajo,6,2,1,0,"mitigar, comunicar",True
+INM-00561,ZD-02,Loma Verde,9.7,Bajo,4.4,Bajo,3,0,0,0,mitigar,False
+INM-00562,ZD-02,Loma Verde,25.8,Medio,10.8,Bajo,1,1,0,0,"mitigar, vigilar, comunicar",True
+INM-00563,ZD-02,Loma Verde,21.5,Medio,9.9,Bajo,7,0,2,0,"mitigar, comunicar",True
+INM-00564,ZD-02,Loma Verde,26.6,Medio,11.1,Bajo,6,1,0,1,"mitigar, comunicar",True
+INM-00565,ZD-02,Loma Verde,56.0,Crítico,18.0,Bajo,6,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00566,ZD-02,Loma Verde,31.3,Medio,13.4,Bajo,8,1,2,0,"mitigar, comunicar",True
+INM-00567,ZD-02,Loma Verde,16.8,Bajo,8.0,Bajo,4,1,0,1,mitigar,False
+INM-00568,ZD-02,Loma Verde,42.7,Alto,15.2,Bajo,11,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00569,ZD-02,Loma Verde,5.8,Bajo,2.8,Bajo,0,0,0,0,mitigar,False
+INM-00570,ZD-02,Loma Verde,19.7,Bajo,9.2,Bajo,3,0,0,0,mitigar,False
+INM-00571,ZD-02,Loma Verde,57.2,Crítico,16.8,Bajo,6,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00572,ZD-02,Loma Verde,14.1,Bajo,6.4,Bajo,1,1,0,0,mitigar,False
+INM-00573,ZD-02,Loma Verde,35.4,Alto,10.1,Bajo,3,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00574,ZD-02,Loma Verde,23.0,Medio,10.4,Bajo,3,0,0,0,mitigar,True
+INM-00575,ZD-02,Loma Verde,30.6,Medio,14.4,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00576,ZD-02,Loma Verde,23.1,Medio,10.8,Bajo,2,0,0,0,mitigar,True
+INM-00577,ZD-02,Loma Verde,13.2,Bajo,6.6,Bajo,3,1,0,0,mitigar,False
+INM-00578,ZD-02,Loma Verde,34.3,Medio,15.1,Bajo,3,0,2,0,"mitigar, comunicar",True
+INM-00579,ZD-02,Loma Verde,21.6,Medio,10.1,Bajo,2,0,0,0,mitigar,True
+INM-00580,ZD-02,Loma Verde,23.7,Medio,11.1,Bajo,4,0,0,0,mitigar,True
+INM-00581,ZD-02,Loma Verde,23.6,Medio,9.6,Bajo,10,1,0,1,"mitigar, comunicar",True
+INM-00582,ZD-02,Loma Verde,22.1,Medio,10.0,Bajo,2,0,1,0,"mitigar, comunicar",True
+INM-00583,ZD-02,Loma Verde,33.3,Medio,15.8,Bajo,3,0,0,0,mitigar,True
+INM-00584,ZD-02,Loma Verde,26.9,Medio,11.5,Bajo,9,5,0,0,"mitigar, comunicar",True
+INM-00585,ZD-02,Loma Verde,30.1,Medio,13.4,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00586,ZD-02,Loma Verde,24.3,Medio,10.7,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00587,ZD-02,Loma Verde,18.1,Bajo,8.4,Bajo,3,2,0,0,mitigar,False
+INM-00588,ZD-02,Loma Verde,22.2,Medio,9.3,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00589,ZD-02,Loma Verde,8.1,Bajo,3.6,Bajo,2,1,0,0,mitigar,False
+INM-00590,ZD-02,Loma Verde,29.2,Medio,11.7,Bajo,4,2,0,0,"mitigar, vigilar, comunicar",True
+INM-00591,ZD-02,Loma Verde,29.4,Medio,12.2,Bajo,8,1,0,0,"mitigar, comunicar",True
+INM-00592,ZD-02,Loma Verde,10.2,Bajo,4.7,Bajo,2,1,0,0,mitigar,False
+INM-00593,ZD-02,Loma Verde,24.0,Medio,10.7,Bajo,5,0,0,0,"mitigar, vigilar",True
+INM-00594,ZD-02,Loma Verde,35.4,Alto,11.0,Bajo,9,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00595,ZD-02,Loma Verde,9.3,Bajo,4.2,Bajo,4,0,1,0,mitigar,False
+INM-00596,ZD-02,Loma Verde,30.1,Medio,14.0,Bajo,3,0,0,0,mitigar,True
+INM-00597,ZD-02,Loma Verde,7.4,Bajo,3.3,Bajo,5,0,0,0,mitigar,False
+INM-00598,ZD-02,Loma Verde,39.7,Alto,12.2,Bajo,9,3,1,0,"mitigar, mejorar, comunicar",True
+INM-00599,ZD-02,Loma Verde,16.4,Bajo,7.5,Bajo,7,1,0,0,mitigar,False
+INM-00600,ZD-02,Loma Verde,18.5,Bajo,8.8,Bajo,9,2,2,0,mitigar,False
+INM-00601,ZD-02,Loma Verde,11.1,Bajo,5.5,Bajo,2,0,0,0,mitigar,False
+INM-00602,ZD-02,Loma Verde,18.2,Bajo,8.6,Bajo,4,2,0,0,mitigar,False
+INM-00603,ZD-02,Loma Verde,43.4,Alto,12.9,Bajo,7,0,2,0,"mitigar, mejorar, comunicar",True
+INM-00604,ZD-02,Loma Verde,8.9,Bajo,4.1,Bajo,1,0,0,0,mitigar,False
+INM-00605,ZD-02,Loma Verde,30.6,Medio,14.5,Bajo,5,0,0,0,mitigar,True
+INM-00606,ZD-02,Loma Verde,28.6,Medio,12.4,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00607,ZD-02,Loma Verde,11.0,Bajo,5.1,Bajo,5,3,0,0,mitigar,False
+INM-00608,ZD-02,Loma Verde,18.4,Bajo,8.7,Bajo,6,1,0,0,mitigar,False
+INM-00609,ZD-02,Loma Verde,24.7,Medio,11.6,Bajo,4,0,0,0,mitigar,True
+INM-00610,ZD-02,Loma Verde,24.0,Medio,10.6,Bajo,4,1,1,0,"mitigar, comunicar",True
+INM-00611,ZD-02,Loma Verde,26.1,Medio,11.1,Bajo,4,1,1,0,"mitigar, comunicar",True
+INM-00612,ZD-02,Loma Verde,23.3,Medio,10.8,Bajo,3,0,0,0,mitigar,True
+INM-00613,ZD-02,Loma Verde,28.4,Medio,12.0,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00614,ZD-02,Loma Verde,19.2,Bajo,9.1,Bajo,0,0,0,0,mitigar,False
+INM-00615,ZD-02,Loma Verde,16.4,Bajo,7.4,Bajo,1,0,0,0,mitigar,False
+INM-00616,ZD-02,Loma Verde,21.3,Medio,8.9,Bajo,11,3,1,1,"mitigar, comunicar",True
+INM-00617,ZD-02,Loma Verde,32.3,Medio,13.6,Bajo,1,0,1,1,"mitigar, vigilar, comunicar",True
+INM-00618,ZD-02,Loma Verde,12.2,Bajo,5.8,Bajo,4,0,1,0,mitigar,False
+INM-00619,ZD-02,Loma Verde,30.6,Medio,13.2,Bajo,5,3,0,0,"mitigar, comunicar",True
+INM-00620,ZD-02,Loma Verde,23.0,Medio,10.0,Bajo,6,1,1,0,"mitigar, comunicar",True
+INM-00621,ZD-02,Loma Verde,60.0,Crítico,20.4,Medio,6,0,1,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00622,ZD-02,Loma Verde,26.4,Medio,11.2,Bajo,4,1,1,0,"mitigar, comunicar",True
+INM-00623,ZD-02,Loma Verde,21.6,Medio,9.8,Bajo,10,0,2,0,"mitigar, comunicar",True
+INM-00624,ZD-02,Loma Verde,40.7,Alto,15.3,Bajo,3,3,0,0,"mitigar, mejorar, comunicar",True
+INM-00625,ZD-02,Loma Verde,15.9,Bajo,7.3,Bajo,5,0,1,0,mitigar,False
+INM-00626,ZD-03,La Colina,41.0,Alto,14.4,Bajo,9,1,0,1,"mitigar, mejorar, vigilar, comunicar",True
+INM-00627,ZD-03,Los Pinos,20.9,Medio,9.6,Bajo,6,0,0,0,mitigar,True
+INM-00628,ZD-03,Los Pinos,24.4,Medio,11.3,Bajo,4,0,0,0,mitigar,True
+INM-00629,ZD-03,Los Pinos,26.4,Medio,11.5,Bajo,9,1,1,0,"mitigar, comunicar",True
+INM-00630,ZD-03,La Colina,22.3,Medio,9.5,Bajo,11,3,1,0,"mitigar, comunicar",True
+INM-00631,ZD-03,Los Pinos,5.8,Bajo,2.9,Bajo,1,0,0,0,mitigar,False
+INM-00632,ZD-03,La Colina,24.6,Medio,10.0,Bajo,6,1,0,1,"mitigar, comunicar",True
+INM-00633,ZD-03,Los Pinos,6.3,Bajo,2.8,Bajo,4,0,0,0,mitigar,False
+INM-00634,ZD-03,La Colina,31.9,Medio,15.2,Bajo,4,0,0,0,mitigar,True
+INM-00635,ZD-03,Los Pinos,16.0,Bajo,7.5,Bajo,6,1,0,0,mitigar,False
+INM-00636,ZD-03,Los Pinos,17.7,Bajo,8.4,Bajo,4,0,0,0,mitigar,False
+INM-00637,ZD-03,Los Pinos,24.7,Medio,10.8,Bajo,1,0,0,1,"mitigar, comunicar",True
+INM-00638,ZD-03,La Colina,20.7,Medio,9.4,Bajo,5,0,0,0,mitigar,True
+INM-00639,ZD-03,Los Pinos,16.3,Bajo,7.7,Bajo,6,0,2,0,mitigar,False
+INM-00640,ZD-03,La Colina,19.4,Bajo,9.3,Bajo,3,2,1,0,mitigar,False
+INM-00641,ZD-03,La Colina,9.3,Bajo,4.2,Bajo,3,0,0,0,mitigar,False
+INM-00642,ZD-03,La Colina,24.3,Medio,10.2,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00643,ZD-03,La Colina,16.1,Bajo,8.0,Bajo,1,0,0,0,mitigar,False
+INM-00644,ZD-03,La Colina,16.7,Bajo,7.3,Bajo,2,0,1,0,mitigar,False
+INM-00645,ZD-03,La Colina,44.4,Alto,15.2,Bajo,8,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00646,ZD-03,La Colina,17.3,Bajo,8.2,Bajo,4,2,0,1,mitigar,False
+INM-00647,ZD-03,La Colina,11.5,Bajo,5.7,Bajo,4,0,0,0,mitigar,False
+INM-00648,ZD-03,La Colina,27.3,Medio,11.6,Bajo,3,2,0,1,"mitigar, comunicar",True
+INM-00649,ZD-03,La Colina,38.9,Alto,15.5,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00650,ZD-03,La Colina,19.1,Bajo,9.5,Bajo,3,1,0,0,mitigar,False
+INM-00651,ZD-03,La Colina,38.8,Alto,11.5,Bajo,6,1,0,1,"mitigar, mejorar, comunicar",True
+INM-00652,ZD-03,Los Pinos,18.9,Bajo,8.8,Bajo,1,0,0,0,mitigar,False
+INM-00653,ZD-03,Los Pinos,8.1,Bajo,3.6,Bajo,5,0,0,0,mitigar,False
+INM-00654,ZD-03,La Colina,21.0,Medio,9.8,Bajo,2,0,0,0,mitigar,True
+INM-00655,ZD-03,La Colina,9.0,Bajo,4.5,Bajo,2,0,1,0,mitigar,False
+INM-00656,ZD-03,Los Pinos,57.0,Crítico,16.3,Bajo,4,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00657,ZD-03,Los Pinos,15.9,Bajo,7.0,Bajo,5,0,2,0,"mitigar, vigilar",False
+INM-00658,ZD-03,Los Pinos,15.0,Bajo,7.5,Bajo,1,0,0,0,mitigar,False
+INM-00659,ZD-03,La Colina,32.6,Medio,14.5,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00660,ZD-03,La Colina,13.9,Bajo,6.6,Bajo,4,1,0,0,mitigar,False
+INM-00661,ZD-03,La Colina,19.9,Bajo,9.2,Bajo,2,1,0,0,mitigar,False
+INM-00662,ZD-03,La Colina,42.0,Alto,12.2,Bajo,10,1,0,1,"mitigar, mejorar, comunicar",True
+INM-00663,ZD-03,La Colina,29.5,Medio,12.5,Bajo,5,2,0,1,"mitigar, comunicar",True
+INM-00664,ZD-03,La Colina,50.9,Crítico,15.5,Bajo,7,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00665,ZD-03,Los Pinos,41.3,Alto,17.6,Bajo,15,2,3,0,"mitigar, comunicar",True
+INM-00666,ZD-03,La Colina,30.6,Medio,13.1,Bajo,5,0,3,0,"mitigar, comunicar",True
+INM-00667,ZD-03,La Colina,32.3,Medio,15.0,Bajo,5,0,2,0,"mitigar, comunicar",True
+INM-00668,ZD-03,La Colina,13.3,Bajo,6.6,Bajo,1,0,0,0,mitigar,False
+INM-00669,ZD-03,La Colina,25.7,Medio,10.9,Bajo,6,0,1,0,"mitigar, comunicar",True
+INM-00670,ZD-03,La Colina,29.8,Medio,13.1,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00671,ZD-03,Los Pinos,52.8,Crítico,17.8,Bajo,5,3,0,0,"mitigar, mejorar, comunicar",True
+INM-00672,ZD-03,La Colina,19.0,Bajo,8.9,Bajo,5,2,0,0,mitigar,False
+INM-00673,ZD-03,Los Pinos,23.3,Medio,10.6,Bajo,7,1,1,0,"mitigar, comunicar",True
+INM-00674,ZD-03,La Colina,51.0,Crítico,15.5,Bajo,6,2,0,1,"mitigar, mejorar, comunicar",True
+INM-00675,ZD-03,Los Pinos,21.5,Medio,9.4,Bajo,6,0,0,0,mitigar,True
+INM-00676,ZD-03,La Colina,16.2,Bajo,7.3,Bajo,2,0,0,0,mitigar,False
+INM-00677,ZD-03,Los Pinos,32.3,Medio,16.1,Bajo,1,0,0,0,mitigar,True
+INM-00678,ZD-03,Los Pinos,50.7,Crítico,15.7,Bajo,9,2,2,0,"mitigar, mejorar, comunicar",True
+INM-00679,ZD-03,Los Pinos,53.7,Crítico,18.1,Bajo,4,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00680,ZD-03,Los Pinos,15.0,Bajo,6.6,Bajo,1,0,0,0,mitigar,False
+INM-00681,ZD-03,Los Pinos,29.1,Medio,12.5,Bajo,6,0,2,0,"mitigar, comunicar",True
+INM-00682,ZD-03,Los Pinos,33.9,Medio,14.7,Bajo,6,1,0,0,"mitigar, comunicar",True
+INM-00683,ZD-03,Los Pinos,42.2,Alto,16.7,Bajo,9,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00684,ZD-03,La Colina,34.7,Medio,14.5,Bajo,2,0,1,1,"mitigar, comunicar",True
+INM-00685,ZD-03,La Colina,48.9,Alto,16.5,Bajo,10,4,0,0,"mitigar, mejorar, comunicar",True
+INM-00686,ZD-03,Los Pinos,29.9,Medio,12.4,Bajo,4,0,1,0,"mitigar, comunicar",True
+INM-00687,ZD-03,Los Pinos,17.8,Bajo,8.0,Bajo,5,1,0,0,mitigar,False
+INM-00688,ZD-03,La Colina,31.5,Medio,13.7,Bajo,3,1,1,0,"mitigar, comunicar",True
+INM-00689,ZD-03,Los Pinos,14.2,Bajo,7.1,Bajo,3,0,0,0,mitigar,False
+INM-00690,ZD-03,La Colina,43.2,Alto,12.9,Bajo,7,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00691,ZD-03,La Colina,22.9,Medio,11.5,Bajo,2,0,0,0,mitigar,True
+INM-00692,ZD-03,Los Pinos,19.0,Bajo,8.8,Bajo,2,0,0,0,mitigar,False
+INM-00693,ZD-03,Los Pinos,58.6,Crítico,18.8,Bajo,3,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00694,ZD-03,Los Pinos,28.9,Medio,12.6,Bajo,9,1,0,0,"mitigar, vigilar, comunicar",True
+INM-00695,ZD-03,La Colina,19.8,Bajo,9.3,Bajo,3,0,1,0,mitigar,False
+INM-00696,ZD-03,Los Pinos,16.8,Bajo,7.9,Bajo,3,1,0,0,mitigar,False
+INM-00697,ZD-03,La Colina,13.2,Bajo,6.0,Bajo,5,1,0,0,"mitigar, vigilar",False
+INM-00698,ZD-03,Los Pinos,48.3,Alto,20.4,Medio,5,2,0,0,"mitigar, vigilar, comunicar",True
+INM-00699,ZD-03,Los Pinos,30.9,Medio,14.5,Bajo,3,0,0,0,mitigar,True
+INM-00700,ZD-03,Los Pinos,17.9,Bajo,8.2,Bajo,2,0,0,0,mitigar,False
+INM-00701,ZD-03,La Colina,45.9,Alto,12.3,Bajo,9,0,1,0,"mitigar, mejorar, comunicar",True
+INM-00702,ZD-03,La Colina,37.1,Alto,15.1,Bajo,4,1,1,0,"mitigar, comunicar",True
+INM-00703,ZD-03,La Colina,20.8,Medio,9.7,Bajo,4,0,0,0,mitigar,True
+INM-00704,ZD-03,La Colina,16.3,Bajo,8.2,Bajo,0,0,0,0,mitigar,False
+INM-00705,ZD-03,Los Pinos,30.0,Medio,12.9,Bajo,7,2,0,0,"mitigar, comunicar",True
+INM-00706,ZD-04,El Mirador,12.9,Bajo,5.8,Bajo,2,0,0,0,mitigar,False
+INM-00707,ZD-04,El Mirador,42.2,Alto,14.3,Bajo,9,4,1,0,"mitigar, mejorar, comunicar",True
+INM-00708,ZD-04,Nueva Vida,21.4,Medio,9.7,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00709,ZD-04,El Mirador,22.2,Medio,9.7,Bajo,7,1,0,1,"mitigar, comunicar",True
+INM-00710,ZD-04,Nueva Vida,30.5,Medio,12.9,Bajo,6,1,0,0,"mitigar, comunicar",True
+INM-00711,ZD-04,El Mirador,30.5,Medio,15.3,Bajo,4,0,0,0,mitigar,True
+INM-00712,ZD-04,El Mirador,20.2,Medio,9.1,Bajo,1,1,0,0,"mitigar, comunicar",True
+INM-00713,ZD-04,El Mirador,24.0,Medio,10.5,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00716,ZD-04,El Mirador,26.1,Medio,12.0,Bajo,2,0,0,0,mitigar,True
+INM-00717,ZD-04,El Mirador,27.5,Medio,11.9,Bajo,7,2,0,0,"mitigar, comunicar",True
+INM-00718,ZD-04,Nueva Vida,29.6,Medio,13.7,Bajo,3,0,0,0,mitigar,True
+INM-00719,ZD-04,El Mirador,29.9,Medio,13.9,Bajo,5,1,1,0,"mitigar, comunicar",True
+INM-00720,ZD-04,El Mirador,32.4,Medio,14.2,Bajo,1,1,0,0,"mitigar, comunicar",True
+INM-00721,ZD-04,Nueva Vida,37.5,Alto,14.9,Bajo,5,4,1,0,"mitigar, mejorar, comunicar",True
+INM-00722,ZD-04,Nueva Vida,29.7,Medio,12.4,Bajo,9,3,1,1,"mitigar, comunicar",True
+INM-00723,ZD-04,El Mirador,3.9,Bajo,1.8,Bajo,0,0,0,0,mitigar,False
+INM-00724,ZD-04,Nueva Vida,28.7,Medio,12.7,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00725,ZD-04,El Mirador,48.8,Alto,14.7,Bajo,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00726,ZD-04,Nueva Vida,11.3,Bajo,5.2,Bajo,3,0,0,0,mitigar,False
+INM-00728,ZD-04,Nueva Vida,26.6,Medio,11.3,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00729,ZD-04,Nueva Vida,14.5,Bajo,6.8,Bajo,2,0,1,0,mitigar,False
+INM-00730,ZD-04,El Mirador,68.9,Crítico,22.7,Medio,7,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00731,ZD-04,Nueva Vida,54.5,Crítico,22.9,Medio,6,2,1,0,"mitigar, comunicar",True
+INM-00732,ZD-04,El Mirador,11.9,Bajo,5.4,Bajo,3,0,0,0,mitigar,False
+INM-00733,ZD-04,Nueva Vida,38.4,Alto,12.2,Bajo,12,3,2,1,"mitigar, mejorar, comunicar",True
+INM-00734,ZD-04,Nueva Vida,31.5,Medio,13.9,Bajo,4,2,1,0,"mitigar, comunicar",True
+INM-00735,ZD-04,El Mirador,32.6,Medio,13.7,Bajo,13,1,0,1,"mitigar, comunicar",True
+INM-00737,ZD-04,El Mirador,37.6,Alto,11.5,Bajo,5,3,0,0,"mitigar, mejorar, comunicar",True
+INM-00739,ZD-04,Nueva Vida,7.0,Bajo,3.1,Bajo,4,0,0,0,mitigar,False
+INM-00740,ZD-04,El Mirador,27.5,Medio,11.1,Bajo,11,1,0,0,"mitigar, comunicar",True
+INM-00741,ZD-04,El Mirador,45.9,Alto,15.7,Bajo,14,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00742,ZD-04,Nueva Vida,39.8,Alto,12.6,Bajo,3,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00743,ZD-04,Nueva Vida,29.0,Medio,14.5,Bajo,4,0,0,0,mitigar,True
+INM-00744,ZD-04,El Mirador,38.0,Alto,12.4,Bajo,6,1,0,1,"mitigar, mejorar, comunicar",True
+INM-00745,ZD-04,Nueva Vida,45.9,Alto,15.1,Bajo,14,3,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00746,ZD-04,El Mirador,27.2,Medio,12.0,Bajo,12,3,1,0,"mitigar, comunicar",True
+INM-00747,ZD-04,Nueva Vida,50.0,Crítico,23.8,Medio,9,1,3,1,"mitigar, mejorar, comunicar",True
+INM-00749,ZD-04,Nueva Vida,25.9,Medio,12.3,Bajo,3,0,0,0,mitigar,True
+INM-00751,ZD-04,El Mirador,27.5,Medio,13.7,Bajo,3,0,0,0,mitigar,True
+INM-00752,ZD-04,El Mirador,42.1,Alto,14.4,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00753,ZD-04,El Mirador,46.8,Alto,14.3,Bajo,7,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00754,ZD-04,El Mirador,5.8,Bajo,2.9,Bajo,0,0,0,0,mitigar,False
+INM-00755,ZD-04,El Mirador,22.8,Medio,14.4,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00756,ZD-04,El Mirador,47.0,Alto,13.3,Bajo,6,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00757,ZD-04,El Mirador,19.1,Bajo,9.5,Bajo,7,1,2,0,mitigar,False
+INM-00758,ZD-04,El Mirador,54.2,Crítico,17.2,Bajo,9,1,1,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00759,ZD-04,El Mirador,34.2,Medio,15.1,Bajo,4,1,0,0,"mitigar, vigilar, comunicar",True
+INM-00760,ZD-04,El Mirador,21.4,Medio,8.9,Bajo,6,2,0,0,"mitigar, comunicar",True
+INM-00762,ZD-04,Nueva Vida,45.5,Alto,12.7,Bajo,3,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00763,ZD-04,El Mirador,8.7,Bajo,3.9,Bajo,0,0,0,0,"mitigar, vigilar",False
+INM-00764,ZD-04,Nueva Vida,26.1,Medio,11.0,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00765,ZD-04,Nueva Vida,36.3,Alto,9.1,Bajo,2,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00766,ZD-04,El Mirador,7.9,Bajo,3.5,Bajo,6,0,0,0,mitigar,False
+INM-00767,ZD-04,El Mirador,24.1,Medio,10.4,Bajo,14,1,2,0,"mitigar, comunicar",True
+INM-00768,ZD-04,El Mirador,31.0,Medio,12.7,Bajo,7,1,0,0,"mitigar, comunicar",True
+INM-00769,ZD-04,El Mirador,31.3,Medio,14.5,Bajo,3,0,0,1,"mitigar, comunicar",True
+INM-00770,ZD-04,El Mirador,47.5,Alto,14.5,Bajo,5,3,0,0,"mitigar, mejorar, comunicar",True
+INM-00771,ZD-04,El Mirador,26.1,Medio,15.9,Bajo,4,2,0,0,"mitigar, comunicar",True
+INM-00772,ZD-04,Nueva Vida,38.5,Alto,13.0,Bajo,7,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00773,ZD-04,El Mirador,80.8,Crítico,27.0,Medio,8,2,1,0,"mitigar, mejorar, comunicar",True
+INM-00774,ZD-04,El Mirador,22.7,Medio,9.8,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00775,ZD-04,Nueva Vida,8.6,Bajo,3.9,Bajo,0,0,0,0,mitigar,False
+INM-00776,ZD-05,Las Palmas,45.2,Alto,19.7,Bajo,7,2,1,1,"mitigar, comunicar",True
+INM-00777,ZD-05,Las Palmas,46.5,Alto,15.4,Bajo,4,2,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00778,ZD-05,Las Palmas,19.0,Bajo,8.8,Bajo,4,0,0,1,mitigar,False
+INM-00779,ZD-05,Las Palmas,28.9,Medio,12.4,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00780,ZD-05,Las Palmas,15.3,Bajo,7.3,Bajo,3,0,1,0,mitigar,False
+INM-00781,ZD-05,Las Palmas,28.1,Medio,12.6,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00782,ZD-05,Las Palmas,18.7,Bajo,9.3,Bajo,8,2,0,0,mitigar,False
+INM-00783,ZD-05,Las Palmas,22.1,Medio,10.0,Bajo,11,2,1,0,"mitigar, comunicar",True
+INM-00784,ZD-05,Las Palmas,22.6,Medio,9.6,Bajo,4,0,1,0,"mitigar, comunicar",True
+INM-00785,ZD-05,Las Palmas,12.7,Bajo,6.0,Bajo,3,2,0,0,mitigar,False
+INM-00786,ZD-05,Las Palmas,82.1,Crítico,25.7,Medio,10,0,2,0,"mitigar, mejorar, comunicar",True
+INM-00787,ZD-05,Las Palmas,8.2,Bajo,4.1,Bajo,4,1,0,0,mitigar,False
+INM-00788,ZD-05,Las Palmas,32.6,Medio,13.5,Bajo,13,2,1,0,"mitigar, comunicar",True
+INM-00789,ZD-05,Las Palmas,41.1,Alto,14.2,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00790,ZD-05,Las Palmas,21.3,Medio,9.7,Bajo,1,0,0,0,mitigar,True
+INM-00791,ZD-05,Las Palmas,14.2,Bajo,6.5,Bajo,3,1,0,0,mitigar,False
+INM-00792,ZD-05,Las Palmas,39.1,Alto,11.0,Bajo,5,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00793,ZD-05,Las Palmas,12.0,Bajo,5.5,Bajo,6,1,0,0,mitigar,False
+INM-00794,ZD-05,Las Palmas,15.6,Bajo,7.3,Bajo,8,1,3,0,mitigar,False
+INM-00795,ZD-05,Las Palmas,28.0,Medio,13.1,Bajo,1,1,0,0,"mitigar, comunicar",True
+INM-00796,ZD-05,Las Palmas,37.8,Alto,16.1,Bajo,8,0,0,0,"mitigar, comunicar",True
+INM-00797,ZD-05,Las Palmas,21.1,Medio,8.6,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00798,ZD-05,Las Palmas,18.1,Bajo,8.6,Bajo,4,2,0,0,mitigar,False
+INM-00799,ZD-05,Las Palmas,12.2,Bajo,6.1,Bajo,0,0,0,0,mitigar,False
+INM-00800,ZD-05,Las Palmas,31.4,Medio,13.7,Bajo,7,2,1,0,"mitigar, comunicar",True
+INM-00801,ZD-05,Las Palmas,43.5,Alto,13.3,Bajo,2,0,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00802,ZD-05,Las Palmas,25.0,Medio,10.5,Bajo,3,0,1,1,"mitigar, comunicar",True
+INM-00803,ZD-05,Las Palmas,24.8,Medio,11.6,Bajo,3,0,0,0,mitigar,True
+INM-00804,ZD-05,Las Palmas,19.0,Bajo,8.8,Bajo,2,0,0,1,mitigar,False
+INM-00805,ZD-05,Las Palmas,24.2,Medio,10.7,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00806,ZD-05,Las Palmas,22.1,Medio,10.2,Bajo,3,0,0,0,mitigar,True
+INM-00807,ZD-05,Las Palmas,32.8,Medio,15.3,Bajo,6,0,0,0,mitigar,True
+INM-00808,ZD-05,Las Palmas,18.7,Bajo,8.6,Bajo,5,0,1,0,mitigar,False
+INM-00809,ZD-05,Las Palmas,17.3,Bajo,7.6,Bajo,3,0,0,0,mitigar,False
+INM-00810,ZD-05,Las Palmas,29.3,Medio,12.7,Bajo,4,1,1,0,"mitigar, comunicar",True
+INM-00811,ZD-05,Las Palmas,34.8,Medio,15.8,Bajo,1,0,0,0,"mitigar, vigilar",True
+INM-00812,ZD-05,Las Palmas,35.9,Alto,10.9,Bajo,3,1,1,1,"mitigar, mejorar, comunicar",True
+INM-00813,ZD-05,Las Palmas,12.6,Bajo,5.7,Bajo,1,1,0,0,mitigar,False
+INM-00814,ZD-05,Las Palmas,7.4,Bajo,3.4,Bajo,1,0,0,0,mitigar,False
+INM-00815,ZD-05,Las Palmas,36.7,Alto,15.3,Bajo,7,2,0,0,"mitigar, comunicar",True
+INM-00816,ZD-05,Las Palmas,25.4,Medio,12.7,Bajo,3,0,0,0,mitigar,True
+INM-00817,ZD-05,Las Palmas,17.3,Bajo,8.1,Bajo,2,0,1,0,mitigar,False
+INM-00818,ZD-05,Las Palmas,18.3,Bajo,8.5,Bajo,2,1,0,0,mitigar,False
+INM-00819,ZD-05,Las Palmas,27.0,Medio,12.8,Bajo,3,0,0,0,mitigar,True
+INM-00820,ZD-05,Las Palmas,23.8,Medio,10.6,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00821,ZF-01,Villa Linda,38.8,Alto,15.6,Bajo,10,1,2,0,"mitigar, mejorar, comunicar",True
+INM-00822,ZF-01,Villa Linda,18.8,Bajo,9.4,Bajo,2,0,1,0,mitigar,False
+INM-00823,ZF-01,Villa Linda,10.4,Bajo,5.2,Bajo,5,0,2,0,mitigar,False
+INM-00824,ZF-01,Villa Linda,5.4,Bajo,2.7,Bajo,5,0,0,0,mitigar,False
+INM-00825,ZF-01,Villa Linda,10.2,Bajo,5.1,Bajo,1,0,0,0,mitigar,False
+INM-00826,ZF-01,Villa Linda,13.3,Bajo,6.7,Bajo,8,1,0,0,mitigar,False
+INM-00827,ZF-01,Villa Linda,14.3,Bajo,7.1,Bajo,6,0,0,0,mitigar,False
+INM-00828,ZF-01,Villa Linda,20.5,Medio,9.3,Bajo,7,0,1,0,"mitigar, comunicar",True
+INM-00829,ZF-01,Villa Linda,45.8,Alto,15.0,Bajo,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00830,ZF-01,Villa Linda,27.5,Medio,12.7,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00831,ZF-01,Villa Linda,38.2,Alto,12.0,Bajo,6,3,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00832,ZF-01,Villa Linda,17.6,Bajo,8.8,Bajo,3,0,1,0,mitigar,False
+INM-00833,ZF-01,Villa Linda,16.5,Bajo,8.3,Bajo,3,0,0,0,mitigar,False
+INM-00834,ZF-01,Villa Linda,19.3,Bajo,9.6,Bajo,5,1,0,0,mitigar,False
+INM-00835,ZF-01,Villa Linda,34.2,Medio,15.4,Bajo,5,0,1,0,"mitigar, comunicar",True
+INM-00836,ZF-01,Villa Linda,18.1,Bajo,9.1,Bajo,3,0,0,0,mitigar,False
+INM-00837,ZF-01,Villa Linda,15.8,Bajo,7.9,Bajo,3,1,0,0,mitigar,False
+INM-00838,ZF-01,Villa Linda,11.8,Bajo,5.9,Bajo,2,0,0,0,mitigar,False
+INM-00839,ZF-01,Villa Linda,22.0,Medio,10.3,Bajo,5,1,1,0,"mitigar, comunicar",True
+INM-00840,ZF-01,Villa Linda,21.4,Medio,9.7,Bajo,3,1,1,0,"mitigar, comunicar",True
+INM-00841,ZF-01,Villa Linda,56.9,Crítico,25.6,Medio,10,1,1,0,"mitigar, comunicar",True
+INM-00842,ZF-01,Villa Linda,29.8,Medio,13.2,Bajo,8,1,1,1,"mitigar, comunicar",True
+INM-00843,ZF-01,Villa Linda,29.8,Medio,13.6,Bajo,4,1,0,0,"mitigar, comunicar",True
+INM-00844,ZF-01,Villa Linda,31.5,Medio,14.1,Bajo,5,1,1,0,"mitigar, comunicar",True
+INM-00845,ZF-01,Villa Linda,4.3,Bajo,2.1,Bajo,0,0,0,0,mitigar,False
+INM-00846,ZF-01,Villa Linda,10.4,Bajo,5.2,Bajo,3,1,0,0,mitigar,False
+INM-00847,ZF-01,Villa Linda,10.1,Bajo,5.1,Bajo,3,0,0,0,mitigar,False
+INM-00848,ZF-01,Villa Linda,12.4,Bajo,6.2,Bajo,2,0,0,0,mitigar,False
+INM-00849,ZF-01,Villa Linda,28.7,Medio,13.5,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00850,ZF-01,Villa Linda,39.5,Alto,12.2,Bajo,5,0,2,0,"mitigar, mejorar, comunicar",True
+INM-00851,ZF-01,Villa Linda,36.7,Alto,14.0,Bajo,6,1,1,0,"mitigar, mejorar, comunicar",True
+INM-00852,ZF-01,Villa Linda,25.6,Medio,11.8,Bajo,3,1,0,0,"mitigar, comunicar",True
+INM-00853,ZF-01,Villa Linda,47.2,Alto,15.1,Bajo,9,4,1,0,"mitigar, mejorar, comunicar",True
+INM-00854,ZF-01,Villa Linda,16.5,Bajo,8.2,Bajo,3,1,0,0,mitigar,False
+INM-00855,ZF-01,Villa Linda,24.6,Medio,11.4,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00856,ZF-01,Villa Linda,22.5,Medio,10.0,Bajo,4,0,1,0,"mitigar, comunicar",True
+INM-00857,ZF-01,Villa Linda,14.2,Bajo,7.1,Bajo,10,0,1,0,mitigar,False
+INM-00858,ZF-01,Villa Linda,20.0,Medio,8.9,Bajo,2,1,0,0,"mitigar, comunicar",True
+INM-00859,ZF-01,Villa Linda,26.7,Medio,13.3,Bajo,7,0,0,0,mitigar,True
+INM-00860,ZF-01,Villa Linda,12.9,Bajo,6.4,Bajo,3,0,0,0,mitigar,False
+INM-00861,ZF-01,Villa Linda,35.2,Alto,14.0,Bajo,10,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00862,ZF-01,Villa Linda,14.1,Bajo,7.1,Bajo,7,0,1,0,mitigar,False
+INM-00863,ZF-01,Villa Linda,29.0,Medio,12.8,Bajo,7,1,0,0,"mitigar, comunicar",True
+INM-00864,ZF-01,Villa Linda,12.0,Bajo,6.0,Bajo,4,0,0,0,mitigar,False
+INM-00865,ZF-01,Villa Linda,6.4,Bajo,3.2,Bajo,0,0,0,0,mitigar,False
+INM-00866,ZF-01,Villa Linda,9.7,Bajo,4.8,Bajo,1,0,0,0,mitigar,False
+INM-00867,ZF-01,Villa Linda,7.5,Bajo,3.7,Bajo,1,0,0,0,mitigar,False
+INM-00868,ZF-01,Villa Linda,20.7,Medio,9.3,Bajo,7,1,0,0,"mitigar, comunicar",True
+INM-00869,ZF-01,Villa Linda,31.4,Medio,14.1,Bajo,8,3,0,0,"mitigar, comunicar",True
+INM-00870,ZF-01,Villa Linda,30.5,Medio,15.3,Bajo,2,0,0,0,mitigar,True
+INM-00871,ZF-02,Las Garzas,10.6,Bajo,5.3,Bajo,1,1,0,0,mitigar,False
+INM-00872,ZF-02,Las Garzas,8.5,Bajo,4.3,Bajo,2,1,0,0,mitigar,False
+INM-00873,ZF-02,Las Garzas,12.0,Bajo,6.0,Bajo,4,1,0,0,mitigar,False
+INM-00874,ZF-02,Las Garzas,7.0,Bajo,3.5,Bajo,4,1,1,0,mitigar,False
+INM-00875,ZF-02,Puerto Nuevo,28.4,Medio,12.7,Bajo,6,2,0,0,"mitigar, comunicar",True
+INM-00876,ZF-02,Las Garzas,18.5,Bajo,9.3,Bajo,12,3,0,1,mitigar,False
+INM-00877,ZF-02,Puerto Nuevo,9.1,Bajo,4.6,Bajo,1,0,0,0,mitigar,False
+INM-00878,ZF-02,Puerto Nuevo,9.2,Bajo,4.6,Bajo,1,0,0,0,mitigar,False
+INM-00879,ZF-02,Puerto Nuevo,10.6,Bajo,5.3,Bajo,2,1,0,0,mitigar,False
+INM-00880,ZF-02,Las Garzas,33.0,Medio,14.9,Bajo,10,1,1,0,"mitigar, comunicar",True
+INM-00881,ZF-02,Las Garzas,27.5,Medio,12.9,Bajo,2,0,1,0,"mitigar, comunicar",True
+INM-00882,ZF-02,Puerto Nuevo,11.0,Bajo,5.5,Bajo,4,1,0,0,mitigar,False
+INM-00883,ZF-02,Puerto Nuevo,19.2,Bajo,9.6,Bajo,6,3,0,0,mitigar,False
+INM-00884,ZF-02,Las Garzas,5.6,Bajo,2.8,Bajo,2,0,1,0,mitigar,False
+INM-00885,ZF-02,Puerto Nuevo,8.7,Bajo,4.3,Bajo,4,0,0,0,mitigar,False
+INM-00886,ZF-02,Las Garzas,13.2,Bajo,6.6,Bajo,12,1,2,1,mitigar,False
+INM-00887,ZF-02,Puerto Nuevo,35.5,Alto,11.1,Bajo,9,4,1,0,"mitigar, mejorar, comunicar",True
+INM-00888,ZF-02,Puerto Nuevo,16.7,Bajo,8.3,Bajo,6,1,0,0,mitigar,False
+INM-00889,ZF-02,Las Garzas,39.9,Alto,14.5,Bajo,4,0,0,0,"mitigar, mejorar, vigilar, comunicar",True
+INM-00890,ZF-02,Las Garzas,15.0,Bajo,7.5,Bajo,5,1,0,0,mitigar,False
+INM-00891,ZF-02,Las Garzas,25.3,Medio,12.6,Bajo,5,0,0,0,mitigar,True
+INM-00892,ZF-02,Puerto Nuevo,18.9,Bajo,9.4,Bajo,4,0,0,0,mitigar,False
+INM-00893,ZF-02,Las Garzas,15.3,Bajo,7.6,Bajo,6,1,0,0,mitigar,False
+INM-00894,ZF-02,Puerto Nuevo,25.1,Medio,11.5,Bajo,7,2,0,0,"mitigar, comunicar",True
+INM-00895,ZF-02,Puerto Nuevo,18.3,Bajo,9.2,Bajo,6,1,0,0,mitigar,False
+INM-00896,ZF-02,Puerto Nuevo,27.7,Medio,12.6,Bajo,7,2,1,0,"mitigar, comunicar",True
+INM-00897,ZF-02,Las Garzas,18.9,Bajo,9.4,Bajo,6,1,1,0,mitigar,False
+INM-00898,ZF-02,Puerto Nuevo,7.5,Bajo,3.8,Bajo,3,0,1,1,mitigar,False
+INM-00899,ZF-02,Puerto Nuevo,10.8,Bajo,5.4,Bajo,4,0,1,0,mitigar,False
+INM-00900,ZF-02,Las Garzas,14.1,Bajo,7.0,Bajo,11,5,0,1,mitigar,False
+INM-00901,ZF-02,Las Garzas,8.2,Bajo,4.1,Bajo,4,1,0,0,mitigar,False
+INM-00902,ZF-02,Puerto Nuevo,28.2,Medio,12.9,Bajo,5,1,0,0,"mitigar, comunicar",True
+INM-00903,ZF-02,Las Garzas,25.5,Medio,12.0,Bajo,1,0,0,1,"mitigar, comunicar",True
+INM-00904,ZF-02,Puerto Nuevo,14.6,Bajo,7.3,Bajo,3,1,0,0,mitigar,False
+INM-00905,ZF-02,Las Garzas,4.6,Bajo,2.3,Bajo,2,1,0,0,mitigar,False
+INM-00906,ZF-02,Las Garzas,4.8,Bajo,2.4,Bajo,2,0,0,0,mitigar,False
+INM-00907,ZF-02,Las Garzas,31.8,Medio,14.7,Bajo,5,1,1,1,"mitigar, comunicar",True
+INM-00908,ZF-02,Las Garzas,46.4,Alto,20.2,Medio,10,4,0,0,"mitigar, comunicar",True
+INM-00909,ZF-02,Las Garzas,29.0,Medio,13.2,Bajo,4,1,0,1,"mitigar, comunicar",True
+INM-00910,ZF-02,Puerto Nuevo,11.2,Bajo,5.6,Bajo,7,0,1,0,mitigar,False
+INM-00714,ZD-04,El Mirador,27.4,Medio,20.4,Medio,6,1,0,0,"mitigar, comunicar",False
+INM-00715,ZD-04,El Mirador,38.9,Alto,21.4,Medio,4,1,0,0,"mitigar, mejorar, comunicar",True
+INM-00727,ZD-04,El Mirador,13.8,Bajo,11.1,Bajo,4,2,0,0,mitigar,False
+INM-00736,ZD-04,Nueva Vida,16.4,Bajo,13.1,Bajo,2,1,1,0,mitigar,False
+INM-00738,ZD-04,El Mirador,59.3,Crítico,33.7,Medio,11,2,0,0,"mitigar, mejorar, comunicar",True
+INM-00748,ZD-04,Nueva Vida,23.5,Medio,18.8,Bajo,3,0,0,0,mitigar,True
+INM-00750,ZD-04,El Mirador,36.8,Alto,21.9,Medio,2,0,0,0,"mitigar, mejorar, comunicar",True
+INM-00761,ZD-04,El Mirador,33.8,Medio,24.5,Medio,10,4,2,0,"mitigar, comunicar",False

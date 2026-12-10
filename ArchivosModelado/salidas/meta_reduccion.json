@@ -1,0 +1,33 @@
+{
+  "plan_completo": {
+    "criticos_antes": 93,
+    "criticos_que_bajan_de_nivel": 93,
+    "porcentaje_criticos_que_bajan": 100.0,
+    "personas_que_salen_de_critico": 783,
+    "menores_5_que_salen_de_critico": 159,
+    "adultos_mayores_que_salen_de_critico": 97,
+    "discapacidad_que_salen_de_critico": 15,
+    "inmuebles_que_bajan_de_nivel_total": 533,
+    "personas_que_bajan_de_nivel_total": 3089,
+    "riesgo_reducido_puntos": 13651.3,
+    "riesgo_reducido_pct": 51.9,
+    "costo_total": 35683000000,
+    "costo_por_critico_que_baja": 383688172
+  },
+  "solo_medidas_fisicas": {
+    "criticos_antes": 93,
+    "criticos_que_bajan_de_nivel": 93,
+    "porcentaje_criticos_que_bajan": 100.0,
+    "personas_que_salen_de_critico": 783,
+    "menores_5_que_salen_de_critico": 159,
+    "adultos_mayores_que_salen_de_critico": 97,
+    "discapacidad_que_salen_de_critico": 15,
+    "inmuebles_que_bajan_de_nivel_total": 497,
+    "personas_que_bajan_de_nivel_total": 2875,
+    "riesgo_reducido_puntos": 12628.2,
+    "riesgo_reducido_pct": 48.0,
+    "costo_total": 35418050000,
+    "costo_por_critico_que_baja": 380839247
+  },
+  "nota": "La meta principal se reporta con medidas físicas (reubicar, mitigar, mejorar). Comunicar y vigilar preparan a las familias, pero no hacen la casa más segura."
+}

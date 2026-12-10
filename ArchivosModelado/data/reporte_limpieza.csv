@@ -1,0 +1,15 @@
+archivo,problema,filas_afectadas,accion
+inmuebles,Filas duplicadas,5,Eliminadas (se conserva la primera)
+hogares,id_hogar duplicado,0,Eliminados
+inmuebles,Latitud/longitud invertidas,3,Intercambiadas
+inmuebles,Coordenadas fuera de Barranquilla (tras corregir),0,Ninguna
+eventos,Latitud/longitud invertidas,0,Intercambiadas
+eventos,Coordenadas fuera de Barranquilla (tras corregir),0,Ninguna
+inmuebles,Barrios en MAYÚSCULAS,6,Unificados al nombre correcto
+eventos,Barrios en MAYÚSCULAS,0,Unificados al nombre correcto
+inmuebles,Vacíos en material_predominante,15,Imputados con la moda del barrio (marcados)
+inmuebles,Vacíos en estado_estructural,22,Imputados con la moda del barrio (marcados)
+inmuebles,Construcciones 2026 en zona de amenaza,41,Marcadas para vigilar (30 sin visita técnica)
+hogares,Hogares sin inmueble válido,0,Ninguno
+inmuebles,Personas no coinciden con hogares,0,Coinciden
+inmuebles,Amenaza alta/media fuera del polígono de su zona,2,Marcado para revisar (se conserva)

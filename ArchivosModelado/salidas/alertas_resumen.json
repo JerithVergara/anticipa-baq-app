@@ -1,0 +1,25 @@
+{
+  "episodios": 56,
+  "episodios_por_nivel": {
+    "Naranja": 22,
+    "Amarilla": 17,
+    "Roja": 17
+  },
+  "emergencias_del_periodo": 5,
+  "emergencias_detectadas": 4,
+  "emergencias_detectadas_solo_intensidad": 2,
+  "hogares_notificados": 3144,
+  "hogares_sin_autorizacion": 736,
+  "umbrales_acumulado_mm": {
+    "inundacion": {
+      "1": 38.8,
+      "2": 49.9,
+      "3": 67.2
+    },
+    "deslizamiento": {
+      "1": 50.1,
+      "2": 64.7,
+      "3": 84.8
+    }
+  }
+}

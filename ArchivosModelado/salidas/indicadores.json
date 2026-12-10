@@ -1,0 +1,22 @@
+{
+  "inmuebles": 910,
+  "personas": 4560,
+  "inmuebles_por_nivel": {
+    "Crítico": 93,
+    "Alto": 178,
+    "Medio": 352,
+    "Bajo": 287
+  },
+  "personas_por_nivel": {
+    "Crítico": 783,
+    "Alto": 1091,
+    "Medio": 1694,
+    "Bajo": 992
+  },
+  "en_riesgo_critico": {
+    "menores_5": 159,
+    "adultos_mayores": 97,
+    "personas_discapacidad": 15
+  },
+  "requieren_visita": 39
+}

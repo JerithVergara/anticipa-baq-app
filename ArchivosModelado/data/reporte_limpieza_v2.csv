@@ -1,0 +1,22 @@
+archivo,problema,filas_afectadas,accion
+inmuebles,Filas duplicadas,5,Eliminadas (se conserva la primera)
+hogares,id_hogar duplicado,0,Eliminados
+inmuebles,Latitud/longitud invertidas,3,Intercambiadas
+inmuebles,Coordenadas fuera de Barranquilla (tras corregir),0,Ninguna
+eventos,Latitud/longitud invertidas,0,Intercambiadas
+eventos,Coordenadas fuera de Barranquilla (tras corregir),0,Ninguna
+inmuebles,Barrios en MAYÚSCULAS,6,Unificados al nombre correcto
+eventos,Barrios en MAYÚSCULAS,0,Unificados al nombre correcto
+inmuebles,Vacíos en material_predominante,15,Imputados con la moda del barrio (marcados)
+inmuebles,Vacíos en estado_estructural,22,Imputados con la moda del barrio (marcados)
+inmuebles,Construcciones 2026 en zona de amenaza,41,Marcadas para vigilar (30 sin visita técnica)
+hogares,Hogares sin inmueble válido,0,Ninguno
+inmuebles,Personas no coinciden con hogares,0,Coinciden
+inmuebles,Amenaza alta/media fuera del polígono de su zona,2,Marcado para revisar (se conserva)
+inmuebles,codigo_predial alterado al leerlo como número,500,Restaurado como texto desde el original
+inmuebles,nivel_amenaza no coincide con el polígono de su zona,7,Se usa el mayor de los dos (3 suben de nivel); marcados para revisar
+inmuebles,Inmuebles expuestos a una segunda amenaza (zonas traslapadas),19,Se calcula el riesgo de ambas amenazas y se usa el mayor
+inmuebles,Visita técnica anterior a la construcción del inmueble,27,No cuenta como visita válida
+inmuebles,Construcciones 2026 sin visita técnica válida,39,Marcadas requiere_visita (antes se contaban 30)
+hogares,Jefe de hogar '60+' con adultos_mayores = 0,148,Se conserva el campo: se asume jefe con 60 años exactos y el campo cuenta mayores de 60 (pendiente confirmar con la organización)
+eventos,"Evento con fecha futura (EVT-0133, 2026-12-13)",1,Se excluye del cálculo de emergencias por zona y de la validación
